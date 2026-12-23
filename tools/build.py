@@ -35,7 +35,7 @@ UI_ICONS = {
     "view": '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>',
     "download": '<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>',
     "share": '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>',
-    "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+    "globe": '<path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>',
     "arrow": '<path d="M9 5l7 7-7 7"/>',
     "off": '<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 6.5v7M9 11l3 3 3-3M10.5 18.5h3"/>', "ok": '<path d="M4.5 12.5l5 5L20 7"/>',
     "lupe": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 7.8v5.4M7.8 10.5h5.4"/>',
@@ -49,9 +49,7 @@ def svg(path, sw=1.8):
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{path}</svg>')
 
 
-KARTE = ('<svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="#1D1B2F" stroke-width="2.2" stroke-linejoin="round"><path d="M2.5 9.5l9-4v19l-9 4z" fill="#F2B200"/>'
-         '<path d="M11.5 5.5l9 4v19l-9-4z" fill="#FBF8F3"/><path d="M20.5 9.5l9-4v19l-9 4z" fill="#6A4BA6"/></g>'
-         '<path d="M16 22.5c-1-3.6-5-5.6-5-10a5 5 0 0 1 10 0c0 4.4-4 6.4-5 10z" fill="#CC4A2E" stroke="#fff" stroke-width="1.3"/><circle cx="16" cy="12.5" r="1.8" fill="#fff"/></svg>')
+LOGO = (ROOT / 'assets/favicon.svg').read_text().replace(' xmlns="http://www.w3.org/2000/svg"', ' aria-hidden="true"')
 
 
 def has_pdf(slug, lang):
@@ -86,7 +84,7 @@ def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kop
 </head>
 <body>
 <div class="bar">{bar}</div>
-<header class="top wrap"><a class="brand" href="{up}{lang + '/' if depth else ''}">{KARTE}{e(D['brand'])}</a>{lang_link}</header>
+<header class="top wrap"><a class="brand" href="{up}{lang + '/' if depth else ''}">{LOGO}{e(D['brand'])}</a>{lang_link}</header>
 <main>
 {kopf}
 <div class="wrap">
@@ -125,7 +123,7 @@ def anders(lang, ziel):
 def build_root():
     langs = "".join(f'<a class="lang" data-code="{l["code"]}" href="{l["code"]}/" lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}<small>{e(UI[l["code"]]["title"])}</small></a>'
                     for l in LANGS)
-    kopf = '<picture><source media="(min-width:900px)" srcset="assets/bilder/karte-b.webp" width="2560" height="512"><img class="karte" src="assets/bilder/karte-w.webp" alt="" width="1920" height="896"></picture>'
+    kopf = '<picture><source media="(min-width:900px)" srcset="assets/bilder/karte-pc.webp" width="2560" height="512"><img class="karte" src="assets/bilder/karte-a.webp" alt="" width="2400" height="700"></picture>'
     body = (f'<h1 style="margin:22px 0 4px">{e(UI["de"]["choose"])}</h1><p class="lead" lang="en" style="margin:0 0 18px">{e(UI["en"]["choose"])}</p>'
             f'<div class="langs">{langs}</div>'
             f'<a class="prolink" href="fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>Für Behandelnde</b>{e(UI["de"]["pro_sub"])}</span></a>')
@@ -138,7 +136,7 @@ def build_lang(lang):
     order = sorted(SHEETS, key=lambda s: not has_pdf(s["slug"], lang))
     tiles = "".join(tile(s, lang, f'{s["slug"]}/', ui, "../", i > 3) for i, s in enumerate(order))
     url = f"{BASE}/{lang}/"
-    kopf = (anders(lang, lambda c: f"../{c}/") + f'<div class="kopf"><div class="wrap"><img src="../assets/bilder/karte-frei.webp" alt="" width="800" height="747"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
+    kopf = (anders(lang, lambda c: f"../{c}/") + f'<div class="kopf"><div class="wrap"><img src="../assets/bilder/globus.svg" alt="" width="256" height="256"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
     body = (f'<div class="g">{tiles}</div>'
             f'<a class="prolink" href="../fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>{e(ui["pro"])}</b>{e(ui["pro_sub"])}</span></a>'
             f'<button class="pill sv" type="button" data-share="{url}" data-title="{e(D["brand"])} – {e(ui["title"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}{e(ui["share_all"])}</button>'

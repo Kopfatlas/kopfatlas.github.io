@@ -24,7 +24,8 @@ Schriften: Bricolage Grotesque, Atkinson Hyperlegible (SIL OFL 1.1, lokal in `as
 - `assets/bilder/`: je Blatt `<slug>-k.webp` (Kachel), `<slug>-w.webp` (Kopfbild), `<slug>.jpg` (Vorschau beim Teilen). Neuer Zettel: diese drei Bilder anlegen und in `data/site.json` `band` (Farbe des Kopfes) eintragen. Malskripte in `tools/bilder/` (Archiv).
 - Offline: `sw.js` + `assets/app.js`. Eingerichtet wird es nur auf Knopfdruck. `sw.js` nie löschen, nur ändern, sonst bleiben auf Geräten alte Fassungen hängen.
 
-## Karte statt Kompass (Dez 2026)
+## Karte und Logo (Dez 2026)
 
-- `tools/bilder/karte.py` malt `karte-w.webp` (Startseite Handy), `karte-b.webp` (Startseite PC), `karte-frei.webp` (Faltkarte in der Übersicht) und `karte.jpg` (Vorschau beim Teilen): Insel in Kopfform mit Weg und Ortsnadel.
-- Logo = gefaltete Karte mit Ortsnadel: `KARTE` in `tools/build.py` und `assets/favicon.svg` (gleich halten).
+- `tools/bilder/karte.py` malt die Startseite: `karte-a.webp` (Handy), `karte-pc.webp` (PC) und `karte.jpg` (Vorschau beim Teilen): ruhige Karte, Insel in Kopfform, Weg, Ortsnadel. Bewusst wenig Einzelheiten.
+- Logo = Globus mit gelbem Punkt: `assets/favicon.svg` (wird von `tools/build.py` auch in die Kopfzeile gesetzt). Helle Fassung für dunklen Grund: `assets/bilder/globus.svg` (Übersicht).
+- Sprachknopf hat ein Übersetzungssymbol, damit er nicht mit dem Logo verwechselt wird.

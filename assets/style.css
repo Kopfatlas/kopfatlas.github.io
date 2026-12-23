@@ -42,12 +42,11 @@ h2{font-size:1.3rem;font-weight:700;margin:30px 0 12px}
 
 /* Kopf der Übersicht: Farbfeld mit gefalteter Karte */
 .kopf{position:relative;overflow:hidden;background:#262F6E;color:#fff}
-.kopf::before{content:"";position:absolute;inset:0;background:url(bilder/linien.svg) center/max(760px,100%);opacity:.16}
 .kopf .wrap{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:clamp(156px,36vw,250px);padding-block:20px}
 .kopf h1,.kopf p{padding-inline-end:min(36vw,330px)}
 html:lang(ru) .kopf h1,html:lang(uk) .kopf h1{font-size:clamp(1.15rem,5.5vw,3rem);position:relative;z-index:1}
 .kopf p{margin:8px 0 0;line-height:1.4}
-.kopf img{position:absolute;inset-inline-end:10px;top:50%;translate:0 -50%;width:clamp(112px,34vw,256px);height:auto;filter:drop-shadow(0 8px 14px rgba(0,0,10,.45))}
+.kopf img{position:absolute;inset-inline-end:10px;top:50%;translate:0 -50%;width:clamp(96px,27vw,190px);height:auto}
 @media(min-width:760px){.kopf img{inset-inline-end:16px}}
 
 /* Bildkacheln */
@@ -69,7 +68,7 @@ html:lang(ru) .kopf h1,html:lang(uk) .kopf h1{font-size:clamp(1.15rem,5.5vw,3rem
 .anders span{display:flex}.anders svg{width:22px;height:22px}[dir=rtl] .pf{transform:scaleX(-1)}
 
 /* Startseite: Sprache wählen */
-.karte{display:block;width:100%;height:clamp(200px,52vw,430px);object-fit:cover;object-position:77% 50%}
+.karte{display:block;width:100%;height:clamp(200px,52vw,430px);object-fit:cover;object-position:59% 50%}
 .langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:720px){.langs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .lang{display:flex;flex-direction:column;justify-content:center;min-height:70px;padding:10px 16px;border-radius:14px;background:var(--grau);text-decoration:none;font:700 1.2rem/1.2 var(--head)}
@@ -136,7 +135,7 @@ footer{padding-block:16px 26px;margin-top:30px;font-size:.95rem;color:var(--mute
 /* Breite Bildschirme: alles auf einen Blick statt wischen */
 @media(min-width:900px){
  .wrap{max-width:1160px;padding-inline:28px}.zur{inset-inline-start:max(28px,calc(50% - 552px));top:16px}
- .karte{height:20vw;max-height:420px;object-position:62% 50%}
+ .karte{height:20vw;max-height:420px;object-position:50% 50%}
  /* Kopf: links Farbfeld mit Titel und Knöpfen, rechts das ganze Bild */
  .ban{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(270px,20.8vw,400px)}
  .ban>img{grid-area:1/2;height:100%;position:absolute;inset:0;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M2 0C5 6 6 11 4 18 2 25 0 30 2.6 40H100V0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M2 0C5 6 6 11 4 18 2 25 0 30 2.6 40H100V0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}.ban{grid-template-rows:1fr}
