@@ -103,7 +103,15 @@
    "off_list": "Diese Blätter sind auf dem Gerät gespeichert:",
    "off_none": "Auf diesem Gerät ist noch kein Blatt gespeichert.",
    "click": "Anklicken und lesen",
-   "wheel": "Mit dem Mausrad scrollen, mit + und − größer oder kleiner"
+   "wheel": "Mit dem Mausrad scrollen, mit + und − größer oder kleiner",
+   "h_t": "Hilfe in der Krise",
+   "h_wo": "Nummern in Deutschland",
+   "h_112": "Notruf, bei akuter Gefahr",
+   "h_ts": "TelefonSeelsorge, kostenlos, Tag und Nacht",
+   "h_med": "Ärztlicher Bereitschaftsdienst, Tag und Nacht",
+   "h_mehr": null,
+   "stand": "Stand",
+   "fehler": "Fehler gefunden?"
   },
   "en": {
    "choose": "Choose your language",
@@ -150,7 +158,15 @@
    "off_list": "These sheets are saved on this device:",
    "off_none": "No sheet is saved on this device yet.",
    "click": "Click to read",
-   "wheel": "Scroll with the mouse wheel, zoom with + and −"
+   "wheel": "Scroll with the mouse wheel, zoom with + and −",
+   "h_t": "Help in a crisis",
+   "h_wo": "Numbers in Germany",
+   "h_112": "Emergency, in acute danger",
+   "h_ts": "TelefonSeelsorge crisis line, free, day and night, in German",
+   "h_med": "Medical on-call service, day and night, in German",
+   "h_mehr": null,
+   "stand": "Updated",
+   "fehler": "Found a mistake?"
   },
   "pl": {
    "choose": "Wybierz język",
@@ -197,7 +213,15 @@
    "off_list": "Te karty są zapisane na urządzeniu:",
    "off_none": "Na tym urządzeniu nie zapisano jeszcze żadnej karty.",
    "click": "Kliknij i czytaj",
-   "wheel": "Przewijaj kółkiem myszy, powiększaj za pomocą + i −"
+   "wheel": "Przewijaj kółkiem myszy, powiększaj za pomocą + i −",
+   "h_t": "Pomoc w kryzysie",
+   "h_wo": "Numery w Niemczech",
+   "h_112": "Numer alarmowy, w nagłym zagrożeniu",
+   "h_ts": "TelefonSeelsorge, telefon zaufania, bezpłatnie, całą dobę, po niemiecku",
+   "h_med": "Dyżur lekarski, całą dobę, po niemiecku",
+   "h_mehr": null,
+   "stand": "Aktualizacja",
+   "fehler": "Znaleziono błąd?"
   },
   "es": {
    "choose": "Elige tu idioma",
@@ -244,7 +268,15 @@
    "off_list": "Estas hojas están guardadas en el dispositivo:",
    "off_none": "Todavía no hay ninguna hoja guardada en este dispositivo.",
    "click": "Haga clic para leer",
-   "wheel": "Desplácese con la rueda del ratón, amplíe con + y −"
+   "wheel": "Desplácese con la rueda del ratón, amplíe con + y −",
+   "h_t": "Ayuda en una crisis",
+   "h_wo": "Números en Alemania",
+   "h_112": "Emergencias, en peligro inmediato",
+   "h_ts": "TelefonSeelsorge, teléfono de ayuda, gratis, día y noche, en alemán",
+   "h_med": "Servicio médico de guardia, día y noche, en alemán",
+   "h_mehr": null,
+   "stand": "Actualizado",
+   "fehler": "¿Ha encontrado un error?"
   },
   "tr": {
    "choose": "Dilinizi seçin",
@@ -291,7 +323,19 @@
    "off_list": "Bu broşürler cihazda kayıtlı:",
    "off_none": "Bu cihazda henüz kayıtlı broşür yok.",
    "click": "Tıklayın ve okuyun",
-   "wheel": "Fare tekerleğiyle kaydırın, + ve − ile büyütüp küçültün"
+   "wheel": "Fare tekerleğiyle kaydırın, + ve − ile büyütüp küçültün",
+   "h_t": "Kriz anında yardım",
+   "h_wo": "Almanya’daki numaralar",
+   "h_112": "Acil çağrı, acil tehlikede",
+   "h_ts": "TelefonSeelsorge, destek hattı, ücretsiz, gece gündüz, Almanca",
+   "h_med": "Nöbetçi doktor servisi, gece gündüz, Almanca",
+   "h_mehr": [
+    "030443509821",
+    "030 443 509 821",
+    "MuTeS, Müslüman destek hattı, gece gündüz, istek üzerine Türkçe"
+   ],
+   "stand": "Güncelleme",
+   "fehler": "Hata mı buldunuz?"
   },
   "ar": {
    "choose": "اختر لغتك",
@@ -338,7 +382,19 @@
    "off_list": "هذه الأوراق محفوظة على الجهاز:",
    "off_none": "لا توجد أوراق محفوظة على هذا الجهاز بعد.",
    "click": "انقر للقراءة",
-   "wheel": "مرّر بعجلة الفأرة، وكبّر أو صغّر بالزرين + و −"
+   "wheel": "مرّر بعجلة الفأرة، وكبّر أو صغّر بالزرين + و −",
+   "h_t": "مساعدة في الأزمات",
+   "h_wo": "أرقام في ألمانيا",
+   "h_112": "الطوارئ، عند الخطر الشديد",
+   "h_ts": "TelefonSeelsorge، خط الدعم النفسي، مجانًا، ليلًا ونهارًا، بالألمانية",
+   "h_med": "خدمة الأطباء المناوبين، ليلًا ونهارًا، بالألمانية",
+   "h_mehr": [
+    "030443509821",
+    "030 443 509 821",
+    "MuTeS، خط الدعم الإسلامي، ليلًا ونهارًا، بالعربية عند الطلب"
+   ],
+   "stand": "آخر تحديث",
+   "fehler": "هل وجدت خطأ؟"
   },
   "ro": {
    "choose": "Alegeți limba",
@@ -385,7 +441,15 @@
    "off_list": "Aceste fișe sunt salvate pe dispozitiv:",
    "off_none": "Pe acest dispozitiv nu este salvată încă nicio fișă.",
    "click": "Faceți clic pentru a citi",
-   "wheel": "Derulați cu rotița mouse-ului, măriți cu + și −"
+   "wheel": "Derulați cu rotița mouse-ului, măriți cu + și −",
+   "h_t": "Ajutor în criză",
+   "h_wo": "Numere din Germania",
+   "h_112": "Urgențe, în pericol imediat",
+   "h_ts": "TelefonSeelsorge, linie de sprijin, gratuit, zi și noapte, în germană",
+   "h_med": "Serviciul medical de gardă, zi și noapte, în germană",
+   "h_mehr": null,
+   "stand": "Actualizat",
+   "fehler": "Ați găsit o greșeală?"
   },
   "ru": {
    "choose": "Выберите язык",
@@ -432,7 +496,19 @@
    "off_list": "Эти листки сохранены на устройстве:",
    "off_none": "На этом устройстве пока нет сохранённых листков.",
    "click": "Нажмите, чтобы читать",
-   "wheel": "Прокручивайте колёсиком мыши, масштаб – кнопками + и −"
+   "wheel": "Прокручивайте колёсиком мыши, масштаб – кнопками + и −",
+   "h_t": "Помощь в кризисе",
+   "h_wo": "Номера в Германии",
+   "h_112": "Экстренный вызов, при острой опасности",
+   "h_ts": "TelefonSeelsorge, телефон доверия, бесплатно, круглосуточно, на немецком",
+   "h_med": "Дежурная врачебная служба, круглосуточно, на немецком",
+   "h_mehr": [
+    "030440308454",
+    "030 440 308 454",
+    "«Доверие» (Doweria), круглосуточно, на русском"
+   ],
+   "stand": "Обновлено",
+   "fehler": "Нашли ошибку?"
   },
   "uk": {
    "choose": "Оберіть мову",
@@ -479,7 +555,19 @@
    "off_list": "Ці листки збережено на пристрої:",
    "off_none": "На цьому пристрої ще немає збережених листків.",
    "click": "Натисніть, щоб читати",
-   "wheel": "Гортайте коліщатком миші, масштаб – кнопками + і −"
+   "wheel": "Гортайте коліщатком миші, масштаб – кнопками + і −",
+   "h_t": "Допомога в кризі",
+   "h_wo": "Номери в Німеччині",
+   "h_112": "Екстрений виклик, при гострій небезпеці",
+   "h_ts": "TelefonSeelsorge, телефон довіри, безкоштовно, цілодобово, німецькою",
+   "h_med": "Чергова лікарська служба, цілодобово, німецькою",
+   "h_mehr": [
+    "030440308454",
+    "030 440 308 454",
+    "«Довіра» (Doweria), цілодобово, російською"
+   ],
+   "stand": "Оновлено",
+   "fehler": "Знайшли помилку?"
   }
  },
  "sheets": [
@@ -510,7 +598,8 @@
     "ru": "Лучше спать: маленькие шаги, которые помогают",
     "uk": "Краще спати: маленькі кроки, що допомагають"
    },
-   "band": "#262F6E"
+   "band": "#262F6E",
+   "stand": "12/2026"
   },
   {
    "slug": "lebenslinie",
@@ -539,7 +628,8 @@
     "ru": "Запишите важные события своей жизни",
     "uk": "Запишіть важливі події свого життя"
    },
-   "band": "#24566B"
+   "band": "#24566B",
+   "stand": "12/2026"
   },
   {
    "slug": "gruebeln",
@@ -568,7 +658,8 @@
     "ru": "Когда мысли ходят по кругу",
     "uk": "Коли думки ходять по колу"
    },
-   "band": "#8A3A22"
+   "band": "#8A3A22",
+   "stand": "12/2026"
   },
   {
    "slug": "skills",
@@ -597,7 +688,8 @@
     "ru": "Помощь при сильных чувствах, напряжении и боли",
     "uk": "Допомога при сильних почуттях, напрузі та болю"
    },
-   "band": "#175C76"
+   "band": "#175C76",
+   "stand": "12/2026"
   },
   {
    "slug": "angst",
@@ -626,7 +718,8 @@
     "ru": "Понять тревогу и панические атаки и шаг за шагом справляться с ними",
     "uk": "Зрозуміти тривогу й панічні атаки та крок за кроком долати їх"
    },
-   "band": "#B23E24"
+   "band": "#B23E24",
+   "stand": "12/2026"
   },
   {
    "slug": "achtsamkeit",
@@ -655,7 +748,8 @@
     "ru": "Тренируйте внимание, момент за моментом",
     "uk": "Тренуйте увагу, мить за миттю"
    },
-   "band": "#74552F"
+   "band": "#74552F",
+   "stand": "12/2026"
   },
   {
    "slug": "gefuehle",
@@ -684,7 +778,8 @@
     "ru": "Распознавать, называть и принимать чувства",
     "uk": "Розпізнавати, називати й приймати почуття"
    },
-   "band": "#8E3A78"
+   "band": "#8E3A78",
+   "stand": "12/2026"
   },
   {
    "slug": "stress",
@@ -713,7 +808,8 @@
     "ru": "Понять стресс и нажать на тормоз",
     "uk": "Зрозуміти стрес і натиснути на гальмо"
    },
-   "band": "#2F6440"
+   "band": "#2F6440",
+   "stand": "12/2026"
   },
   {
    "slug": "werte",
@@ -742,7 +838,9 @@
     "ru": "Понять, что для меня важно, и наметить маленький шаг",
     "uk": "Зрозуміти, що для мене важливо, і запланувати маленький крок"
    },
-   "band": "#7C4A12"
+   "band": "#7C4A12",
+   "stand": "12/2026"
   }
- ]
+ ],
+ "stand": "12/2026"
 }

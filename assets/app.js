@@ -125,6 +125,8 @@ window.KK = (function () {
     // Kleiner Hinweis neben dem Sprachknopf, wenn das Gerät eine andere Sprache hat als die Seite
     var a = q('.spr'); if (a) for (var j = 0; j < pref.length; j++) { if (pref[j] === document.documentElement.lang) break; var l = q('.tipp[lang="' + pref[j] + '"]', a); if (l) { l.hidden = false; a.classList.add('mit'); break; } }
     var d = q('.spr details'); if (d) { document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; }); document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.open) { d.open = false; q('summary', d).focus(); } }); window.addEventListener('pageshow', function () { d.open = false; }); }
+    // „Fehler gefunden?“: öffnet das Mailprogramm mit der Adresse der Seite (ohne JavaScript: Impressum)
+    var F = q('.fehler'); if (F) F.href = 'mailto:' + ['ndrexelius', 'gmail.com'].join('@') + '?subject=' + encodeURIComponent('KopfAtlas: Fehler / mistake') + '&body=' + encodeURIComponent(location.href.split('#')[0] + '\n\n');
     offline();
     // Blattseite
     car = q('.car'); v = q('.v'); if (!car || !v) { v = null; return; }

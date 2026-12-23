@@ -60,7 +60,7 @@ def has_pdf(slug, lang):
 VERSION = hashlib.sha1((ROOT / 'assets/style.css').read_bytes() + (ROOT / 'assets/app.js').read_bytes()).hexdigest()[:8]
 
 
-def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss="", blatt="", hinweis=False):
+def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss="", blatt="", hinweis=False, stand=""):
     """depth = Anzahl Ordnerebenen unter der Wurzel (für relative Pfade). kopf = Vollbreite über dem Inhalt, fuss = Leiste ganz unten."""
     up = "../" * depth
     l = L.get(lang, L["de"])
@@ -95,13 +95,23 @@ def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kop
 {body}
 </div>
 </main>
-<footer class="wrap"><div>{e(ui['free'])}</div><nav><a href="{up}fachleute/"><b>{e(ui['pro'])}</b></a><a href="{up}impressum/">{e(ui['imprint'])}</a><a href="{up}datenschutz/">{e(ui['privacy'])}</a></nav></footer>
+{hilfe(ui)}
+<footer class="wrap"><div>{e(ui['free'])}</div><div class="stand"><span>{e(ui['stand'])}: <bdi>{e(stand or D['stand'])}</bdi></span> <a class="fehler" href="{up}impressum/">{e(ui['fehler'])}</a></div><nav><a href="{up}fachleute/"><b>{e(ui['pro'])}</b></a><a href="{up}impressum/">{e(ui['imprint'])}</a><a href="{up}datenschutz/">{e(ui['privacy'])}</a></nav></footer>
 {fuss}
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="{up}assets/app.js?v={VERSION}" defer></script>{extra}
 </body>
 </html>
 """
+
+
+def hilfe(ui):
+    """Krisennummern auf jeder Seite. Vor Änderungen immer bei den Anbietern prüfen (zuletzt 23.12.2026)."""
+    N = [("112", "112", ui["h_112"]), ("116123", "116 123", ui["h_ts"]), ("116117", "116 117", ui["h_med"])] + ([ui["h_mehr"]] if ui["h_mehr"] else [])
+    if ui["h_mehr"]:
+        N.insert(1, N.pop())   # Hilfe in der eigenen Sprache gleich nach dem Notruf
+    return (f'<aside class="hilfe"><div class="wrap"><h2>{e(ui["h_t"])}<small>{e(ui["h_wo"])}</small></h2><div>'
+            + "".join(f'<a href="tel:{n}"{" class=rot" if n == "112" else " class=weit" if len(n) > 6 else ""}><b dir="ltr">{e(z)}</b><span>{e(x)}</span></a>' for n, z, x in N) + '</div></div></aside>')
 
 
 def write(rel, content):
@@ -191,7 +201,7 @@ def build_sheet(s, lang):
             + (f'<details class="sources"><summary>{e(ui["sources"])}</summary><ol dir="ltr">'
                + "".join(f'<li>{e(r)}</li>' for r in QUELLEN.get(slug, [])) + '</ol></details>' if QUELLEN.get(slug) else '')
             + f'<p class="note">{e(ui["note"])}</p>')
-    write(f"{lang}/{slug}/index.html", page(lang, f'{title} – {D["brand"]}', body, 2, s["desc"][lang], bild=slug, pfad=f"{lang}/{slug}/", kopf=kopf, fuss=fuss, blatt=slug, hinweis=True).replace("<body>", f'<body style="--c:{s["band"]}">'))
+    write(f"{lang}/{slug}/index.html", page(lang, f'{title} – {D["brand"]}', body, 2, s["desc"][lang], bild=slug, pfad=f"{lang}/{slug}/", kopf=kopf, fuss=fuss, blatt=slug, hinweis=True, stand=s["stand"]).replace("<body>", f'<body style="--c:{s["band"]}">'))
 
 
 # Frühere Zettel, die in einem anderen aufgegangen sind. Nie löschen: gedruckte QR-Codes zeigen noch auf den alten Slug.

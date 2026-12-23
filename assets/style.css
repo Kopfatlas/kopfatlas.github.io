@@ -166,3 +166,11 @@ footer{padding-block:16px 26px;margin-top:30px;font-size:.95rem;color:var(--mute
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .t h3{overflow-wrap:anywhere}
+
+/* Krisennummern, auf jeder Seite */
+.hilfe{margin-top:34px;background:var(--grau);padding-block:20px 22px}.hilfe h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;font-size:1.25rem;margin:0 0 12px}.hilfe small{font:400 .95rem/1.3 var(--body);letter-spacing:0;color:var(--muted)}
+.hilfe .wrap>div{display:grid;gap:8px}.hilfe a{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 14px;min-height:56px;padding:9px 16px;border-radius:14px;background:#fff;text-decoration:none;line-height:1.3}
+.hilfe b{font:800 1.2rem/1.1 var(--head);white-space:nowrap;min-width:4.4rem}.hilfe .rot b{color:#B3261E}.hilfe span{font-size:.97rem}.hilfe .weit{grid-template-columns:1fr}
+@media(min-width:760px){.hilfe .wrap>div{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.hilfe a{grid-template-columns:1fr;align-content:start;padding:13px 16px}}
+.hilfe+footer{margin-top:0}.stand{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}.stand a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
+@media(max-width:345px){html:lang(uk) .kopf h1,html:lang(ru) .kopf h1{font-size:1.02rem}}

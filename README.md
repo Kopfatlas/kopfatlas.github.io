@@ -29,3 +29,9 @@ Schriften: Bricolage Grotesque, Atkinson Hyperlegible (SIL OFL 1.1, lokal in `as
 - Symbol = Kopf-Atlas in zwei Fassungen. Gemalt: `assets/bilder/kopf-atlas.webp` (Übersicht), dazu `karte.jpg` (Vorschau beim Teilen), beide aus `tools/bilder/karte.py`. Einfach: `assets/favicon.svg` (Kopfzeile, Browser-Symbol, klein neben dem QR-Code der Blätter).
 - Die Hauptadresse zeigt direkt die deutsche Übersicht, keine Sprachauswahl vorab.
 - Sprachknopf = Klappmenü, führt zum gleichen Blatt in der anderen Sprache. Weicht die Gerätesprache ab, zeigt `app.js` daneben einen kleinen gelben Hinweis (`.tipp`). Nichts wird gespeichert oder automatisch umgeleitet.
+
+## Krisennummern, Stand, Rückmeldung (unten auf jeder Seite)
+
+- Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills und Grübeln (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).
+- `stand` je Blatt und allgemein in `data/site.json` bei inhaltlichen Änderungen anpassen.
+- Adresse für „Fehler gefunden?“: `assets/app.js` (Klasse `.fehler`), dazu Impressum und Datenschutz.
