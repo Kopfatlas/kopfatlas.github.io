@@ -60,13 +60,17 @@ def has_pdf(slug, lang):
 VERSION = hashlib.sha1((ROOT / 'assets/style.css').read_bytes() + (ROOT / 'assets/app.js').read_bytes()).hexdigest()[:8]
 
 
-def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss=""):
+def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss="", blatt="", hinweis=False):
     """depth = Anzahl Ordnerebenen unter der Wurzel (für relative Pfade). kopf = Vollbreite über dem Inhalt, fuss = Leiste ganz unten."""
     up = "../" * depth
     l = L.get(lang, L["de"])
     ui = UI.get(lang, UI["de"])
     bar = "".join(f'<i style="background:{c}"></i>' for c in PALETTE)
-    lang_link = (f'<a class="pill" href="{up}">{svg(UI_ICONS["globe"])}{e(l["name"])}</a>' if depth else "")
+    ziel = lambda c: f"{up}{c}/" + (f"{blatt}/" if blatt else "")   # andere Sprache: gleiches Blatt
+    menue = "".join(f'<a href="{ziel(x["code"])}" lang="{x["code"]}" dir="{x["dir"]}"{" aria-current=page" if x["code"] == lang else ""}>{e(x["name"])}</a>' for x in LANGS)
+    # Kleiner Hinweis neben dem Sprachknopf: app.js zeigt ihn nur, wenn das Gerät eine andere Sprache hat als die Seite
+    tipp = "".join(f'<a class="tipp" lang="{x["code"]}" href="{ziel(x["code"])}" aria-label="{e(UI[x["code"]]["read_in"])}" hidden>{e(x["name"])}</a>' for x in LANGS if x["code"] != lang) if hinweis else ""
+    lang_link = f'<div class="spr">{tipp}<details><summary class="pill" aria-label="{e(ui["other_lang"])}">{svg(UI_ICONS["globe"])}<span>{e(l["name"])}</span></summary><nav>{menue}</nav></details></div>'
     d = e(desc or ui["intro"])
     return f"""<!doctype html>
 <html lang="{lang}" dir="{l['dir']}">
@@ -84,7 +88,7 @@ def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kop
 </head>
 <body>
 <div class="bar">{bar}</div>
-<header class="top wrap"><a class="brand" href="{up}{lang + '/' if depth else ''}">{LOGO}{e(D['brand'])}</a>{lang_link}</header>
+<header class="top wrap"><a class="brand" href="{up}{lang}/">{LOGO}{e(D['brand'])}</a>{lang_link}</header>
 <main>
 {kopf}
 <div class="wrap">
@@ -113,35 +117,21 @@ def tile(s, lang, href, ui, up, faul=True):
             f'<h3>{e(s["title"][lang])}</h3><p>{e(s["desc"][lang])}</p>{badge}</a>')
 
 
-def anders(lang, ziel):
-    """Leiste „Auf … lesen“: app.js zeigt sie nur, wenn das Gerät eine andere Sprache hat als die Seite."""
-    links = "".join(f'<a lang="{l["code"]}" dir="{l["dir"]}" href="{ziel(l["code"])}" hidden>{e(UI[l["code"]]["read_in"])}<span class="pf">{svg(UI_ICONS["arrow"], 2.4)}</span></a>'
-                    for l in LANGS if l["code"] != lang)
-    return f'<div class="anders" hidden><div class="wrap">{links}</div></div>'
-
-
-def build_root():
-    langs = "".join(f'<a class="lang" data-code="{l["code"]}" href="{l["code"]}/" lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}<small>{e(UI[l["code"]]["title"])}</small></a>'
-                    for l in LANGS)
-    kopf = '<picture><source media="(min-width:900px)" srcset="assets/bilder/karte-pc.webp" width="2560" height="512"><img class="karte" src="assets/bilder/karte-a.webp" alt="" width="2400" height="700"></picture>'
-    body = (f'<h1 style="margin:22px 0 4px">{e(UI["de"]["choose"])}</h1><p class="lead" lang="en" style="margin:0 0 18px">{e(UI["en"]["choose"])}</p>'
-            f'<div class="langs">{langs}</div>'
-            f'<a class="prolink" href="fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>Für Behandelnde</b>{e(UI["de"]["pro_sub"])}</span></a>')
-    write("index.html", page("de", f'{D["brand"]} – Infoblätter · Information sheets', body, 0, kopf=kopf))
-
-
-def build_lang(lang):
+def build_lang(lang, start=False):
+    """start=True: dieselbe Übersicht als Startseite unter der Hauptadresse"""
+    up, hier = ("", f"{lang}/") if start else ("../", "")
     ui = UI[lang]
     # verfügbare zuerst
     order = sorted(SHEETS, key=lambda s: not has_pdf(s["slug"], lang))
-    tiles = "".join(tile(s, lang, f'{s["slug"]}/', ui, "../", i > 3) for i, s in enumerate(order))
+    tiles = "".join(tile(s, lang, f'{hier}{s["slug"]}/', ui, up, i > 3) for i, s in enumerate(order))
     url = f"{BASE}/{lang}/"
-    kopf = (anders(lang, lambda c: f"../{c}/") + f'<div class="kopf"><div class="wrap"><img src="../assets/bilder/globus.svg" alt="" width="256" height="256"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
+    kopf = (f'<div class="kopf"><div class="wrap"><img src="{up}assets/bilder/kopf-atlas.webp" alt="" width="553" height="640"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
     body = (f'<div class="g">{tiles}</div>'
-            f'<a class="prolink" href="../fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>{e(ui["pro"])}</b>{e(ui["pro_sub"])}</span></a>'
+            f'<a class="prolink" href="{up}fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>{e(ui["pro"])}</b>{e(ui["pro_sub"])}</span></a>'
             f'<button class="pill sv" type="button" data-share="{url}" data-title="{e(D["brand"])} – {e(ui["title"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}{e(ui["share_all"])}</button>'
             f'<p class="note">{e(ui["note"])}</p>')
-    write(f"{lang}/index.html", page(lang, f'{D["brand"]} – {ui["title"]}', body, 1, pfad=f"{lang}/", kopf=kopf))
+    s = page(lang, f'{D["brand"]} – {ui["title"]}', body, 0 if start else 1, pfad=f"{lang}/", kopf=kopf, hinweis=True)
+    write("index.html" if start else f"{lang}/index.html", s.replace("</title>", f'</title>\n<link rel="canonical" href="{url}">', 1) if start else s)
 
 
 QUELLEN = json.loads((ROOT / 'data' / 'quellen.json').read_text(encoding='utf-8')) if (ROOT / 'data' / 'quellen.json').exists() else {}
@@ -168,7 +158,7 @@ def build_sheet(s, lang):
     url = f"{BASE}/{lang}/{slug}/"
     S = seiten(slug, lang)
     nr = lambda n: ui["page"].format(n=n, m=len(S))
-    kopf = (anders(lang, lambda c: f"../../{c}/{slug}/") + f'<div class="ban"><img src="../../assets/bilder/{slug}-w.webp" alt="" width="1600" height="660">'
+    kopf = (f'<div class="ban"><img src="../../assets/bilder/{slug}-w.webp" alt="" width="1600" height="660">'
             f'<a class="zur" href="../"><span class="pf" style="display:flex">{svg(UI_ICONS["back"], 2.4)}</span>{e(ui["back"])}</a>{KANTE}'
             f'<div class="wrap"><div><h1>{e(title)}</h1><p>{e(s["desc"][lang])}</p></div>@@</div></div>')
     knoepfe = (f'<button class="b p lesen" type="button">{svg(UI_ICONS["lupe"], 2.2)}{e(ui["read"])}</button>'
@@ -201,7 +191,7 @@ def build_sheet(s, lang):
             + (f'<details class="sources"><summary>{e(ui["sources"])}</summary><ol dir="ltr">'
                + "".join(f'<li>{e(r)}</li>' for r in QUELLEN.get(slug, [])) + '</ol></details>' if QUELLEN.get(slug) else '')
             + f'<p class="note">{e(ui["note"])}</p>')
-    write(f"{lang}/{slug}/index.html", page(lang, f'{title} – {D["brand"]}', body, 2, s["desc"][lang], bild=slug, pfad=f"{lang}/{slug}/", kopf=kopf, fuss=fuss).replace("<body>", f'<body style="--c:{s["band"]}">'))
+    write(f"{lang}/{slug}/index.html", page(lang, f'{title} – {D["brand"]}', body, 2, s["desc"][lang], bild=slug, pfad=f"{lang}/{slug}/", kopf=kopf, fuss=fuss, blatt=slug, hinweis=True).replace("<body>", f'<body style="--c:{s["band"]}">'))
 
 
 # Frühere Zettel, die in einem anderen aufgegangen sind. Nie löschen: gedruckte QR-Codes zeigen noch auf den alten Slug.
@@ -388,7 +378,7 @@ def main():
     sys.path.insert(0, str(ROOT / "tools"))
     type3_bereinigen()
     seitenbilder()
-    build_root()
+    build_lang("de", start=True)
     build_redirects()
     for l in LANGS:
         build_lang(l["code"])

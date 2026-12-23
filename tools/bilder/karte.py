@@ -1,9 +1,9 @@
-# Ruhige Landkarte mit Insel in Kopfform: karte-a.webp (Handy), karte-pc.webp (PC), karte.jpg (Vorschau beim Teilen). Aufruf: python3 karte.py <Ausgabeordner>
+# Kopf-Atlas: kopf-atlas.webp (Symbol auf der Übersicht, freigestellt) und karte.jpg (Vorschau beim Teilen). Aufruf: python3 karte.py <Ausgabeordner>
 import sys; from lib import *
 from pathlib import Path
 O=Path(sys.argv[1] if len(sys.argv)>1 else '../../assets/bilder'); s=2
 KOPF=[(.27,.99),(.255,.86),(.17,.74),(.055,.58),(.03,.40),(.09,.20),(.26,.05),(.48,0),(.69,.045),(.83,.17),(.875,.30),(.868,.385),(.885,.45),(.985,.565),(.965,.60),(.89,.612),(.918,.655),(.922,.685),(.878,.705),(.908,.735),(.900,.768),(.866,.795),(.893,.845),(.868,.905),(.78,.925),(.665,.90),(.625,.93),(.63,1.0),(.45,1.03)]
-def karte(W,H,kx,ky,kh,weg,ziel,seed=11,inseln=(),nah=34):
+def karte(W,H,kx,ky,kh,weg,ziel,seed=11,inseln=(),nah=34,solo=False):
     w,h=W*s,H*s; Y,X=np.mgrid[0:h,0:w].astype(np.float32)/s; sk=lambda p:(kx+p[0]*kh*.92,ky+p[1]*kh)
     P=spline([sk(p) for p in KOPF+KOPF[:1]],14); m=np.zeros((h,w),np.uint8); cv2.fillPoly(m,[np.int32(P*s*16)],255,cv2.LINE_AA,4)
     for x,y,a,b in inseln:
@@ -46,7 +46,7 @@ def karte(W,H,kx,ky,kh,weg,ziel,seed=11,inseln=(),nah=34):
             g=r.uniform(1.25,1.6)*Q; c.set_source_rgba(.2,.3,.1,.22); c.save(); c.translate(x+5*g,y+1); c.scale(1,.35); c.arc(0,0,9*g,0,7); c.restore(); c.fill()
             for q in range(3): yy=y-q*8*g; b_=(11-q*2.6)*g; poly(c,[(x-b_,yy),(x,yy-15*g),(x+b_,yy)],1); c.set_source_rgb(*rgb(('#3f7a4a','#4f8f55','#66a562')[q])); c.fill()
     x,y=PF[0]; c.arc(x,y,12,0,7); c.set_source_rgb(1,1,1); c.fill(); c.arc(x,y,7.5,0,7); c.set_source_rgb(*rgb('#cc4a2e')); c.fill()
-    over(im,S); nadel(im,W,H,zx,zy,1.25*Q); return im
+    over(im,S); nadel(im,W,H,zx,zy,(1.7 if solo else 1.25)*Q); return (im,d) if solo else im
 def nadel(im,W,H,x,y,g):   # Ortsnadel
     S,c=surf(W,H); c.translate(x+10*g,y+2*g); c.rotate(.5); c.scale(1,.32); c.arc(0,0,20*g,0,7); c.fill(); _,a=arr(S); im*=1-blur(a[...,0],6)[...,None]*.42
     S,c=surf(W,H); c.translate(x,y); c.scale(g,g); c.move_to(0,0); c.curve_to(-6,-20,-25,-30,-25,-51); c.arc(0,-51,25,math.pi,0); c.curve_to(25,-30,6,-20,0,0); c.close_path()
@@ -54,6 +54,7 @@ def nadel(im,W,H,x,y,g):   # Ortsnadel
 if __name__=='__main__':
     u8=lambda im:(np.clip(im,0,1)*255+.5).astype(np.uint8)[...,::-1]; rs=lambda q,g:cv2.resize(q,g,interpolation=cv2.INTER_AREA); Z=(.60,.33)
     b=u8(karte(1920,560,1010,34,494,[(610,395),(720,350),(840,400),(950,390),(.16,.70),(.34,.66),(.46,.54),(.50,.42),Z],Z,inseln=[(610,395,84,50),(210,215,130,66),(1780,200,92,50)]))
-    cv2.imwrite(str(O/'karte-a.webp'),rs(b,(2400,700)),[64,86]); cv2.imwrite(str(O/'karte.jpg'),rs(b[:,2*506:2*1576],(1200,628)),[1,86])
-    b=u8(karte(2000,400,1150,18,368,[(610,285),(730,245),(860,290),(1010,285),(.12,.72),(.32,.67),(.46,.54),(.50,.42),Z],Z,inseln=[(610,285,72,40),(200,150,110,54),(1770,150,84,44)]))
-    cv2.imwrite(str(O/'karte-pc.webp'),rs(b,(2560,512)),[64,86])
+    cv2.imwrite(str(O/'karte.jpg'),rs(b[:,2*506:2*1576],(1200,628)),[1,86])
+    W,H=560,600; im,d=karte(W,H,34,34,528,[(.43,.90),(.40,.76),(.47,.60),(.58,.50),Z],Z,solo=True)   # Symbol: nur der Kopf, freigestellt mit weißem Rand
+    ran=ss(-1.5,0,blur(d.astype(np.float32),1)); al=ss(-11,-9,blur(d.astype(np.float32),5)); q=im*ran[...,None]+hx('#ffffff')*(1-ran[...,None]); S=np.dstack([np.clip(q,0,1)[...,::-1],al]); S=(S*255+.5).astype(np.uint8); ys,xs=np.where(S[...,3]>8); S=S[ys.min():ys.max()+1,xs.min():xs.max()+1]
+    cv2.imwrite(str(O/'kopf-atlas.webp'),rs(S,(round(640*S.shape[1]/S.shape[0]),640)),[64,90]); print(S.shape)

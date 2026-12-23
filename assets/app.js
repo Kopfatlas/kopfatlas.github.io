@@ -90,7 +90,7 @@ window.KK = (function () {
   }
   function ablegen(name) {
     var lang = document.documentElement.lang, blatt = qa('.car img').map(function (i) { return abs(i.getAttribute('src')); }).concat([abs(q('.ban>img').getAttribute('src')), abs(q('.car a').getAttribute('href'))]);
-    var huelle = [q('link[rel=stylesheet]').href, q('link[rel=icon]').href, ROOT + 'assets/bilder/globus.svg']
+    var huelle = [q('link[rel=stylesheet]').href, q('link[rel=icon]').href, ROOT + 'assets/bilder/kopf-atlas.webp']
       .concat(qa('script[src]').map(function (x) { return x.src; }), qa('.mehr img').map(function (i) { return abs(i.getAttribute('src')); }), [ROOT + 'assets/bilder/' + q('.off').getAttribute('data-slug') + '-k.webp'],
         performance.getEntriesByType('resource').map(function (r) { return r.name; }).filter(function (u) { return /\/fonts\/[^/]+\.woff2$/.test(u); }));
     huelle = huelle.filter(function (u, i) { return u.indexOf(location.origin) === 0 && huelle.indexOf(u) === i; });
@@ -122,11 +122,9 @@ window.KK = (function () {
   function start() {
     var pref = (navigator.languages || [navigator.language || '']).map(function (l) { return (l || '').slice(0, 2).toLowerCase(); });
     rtl = document.documentElement.dir === 'rtl';
-    // Startseite: Sprache des Geräts groß nach oben
-    for (var i = 0; i < pref.length; i++) { var h = q('.lang[data-code="' + pref[i] + '"]'); if (h) { h.classList.add('hint'); h.parentNode.prepend(h); break; } }
-    // Unterseiten: Fassung in der Sprache des Geräts anbieten (nur, wenn die Seite eine andere Sprache hat)
-    var a = q('.anders');
-    if (a) for (var j = 0; j < pref.length; j++) { if (pref[j] === document.documentElement.lang) break; var l = q('a[lang="' + pref[j] + '"]', a); if (l) { l.hidden = false; a.hidden = false; break; } }
+    // Kleiner Hinweis neben dem Sprachknopf, wenn das Gerät eine andere Sprache hat als die Seite
+    var a = q('.spr'); if (a) for (var j = 0; j < pref.length; j++) { if (pref[j] === document.documentElement.lang) break; var l = q('.tipp[lang="' + pref[j] + '"]', a); if (l) { l.hidden = false; a.classList.add('mit'); break; } }
+    var d = q('.spr details'); if (d) { document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; }); document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.open) { d.open = false; q('summary', d).focus(); } }); window.addEventListener('pageshow', function () { d.open = false; }); }
     offline();
     // Blattseite
     car = q('.car'); v = q('.v'); if (!car || !v) { v = null; return; }

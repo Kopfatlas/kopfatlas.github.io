@@ -24,8 +24,8 @@ Schriften: Bricolage Grotesque, Atkinson Hyperlegible (SIL OFL 1.1, lokal in `as
 - `assets/bilder/`: je Blatt `<slug>-k.webp` (Kachel), `<slug>-w.webp` (Kopfbild), `<slug>.jpg` (Vorschau beim Teilen). Neuer Zettel: diese drei Bilder anlegen und in `data/site.json` `band` (Farbe des Kopfes) eintragen. Malskripte in `tools/bilder/` (Archiv).
 - Offline: `sw.js` + `assets/app.js`. Eingerichtet wird es nur auf Knopfdruck. `sw.js` nie löschen, nur ändern, sonst bleiben auf Geräten alte Fassungen hängen.
 
-## Karte und Logo (Dez 2026)
+## Symbol und Sprachen (Dez 2026)
 
-- `tools/bilder/karte.py` malt die Startseite: `karte-a.webp` (Handy), `karte-pc.webp` (PC) und `karte.jpg` (Vorschau beim Teilen): ruhige Karte, Insel in Kopfform, Weg, Ortsnadel. Bewusst wenig Einzelheiten.
-- Logo = Globus mit gelbem Punkt: `assets/favicon.svg` (wird von `tools/build.py` auch in die Kopfzeile gesetzt). Helle Fassung für dunklen Grund: `assets/bilder/globus.svg` (Übersicht).
-- Sprachknopf hat ein Übersetzungssymbol, damit er nicht mit dem Logo verwechselt wird.
+- Symbol = Kopf-Atlas in zwei Fassungen. Gemalt: `assets/bilder/kopf-atlas.webp` (Übersicht), dazu `karte.jpg` (Vorschau beim Teilen), beide aus `tools/bilder/karte.py`. Einfach: `assets/favicon.svg` (Kopfzeile, Browser-Symbol, klein neben dem QR-Code der Blätter).
+- Die Hauptadresse zeigt direkt die deutsche Übersicht, keine Sprachauswahl vorab.
+- Sprachknopf = Klappmenü, führt zum gleichen Blatt in der anderen Sprache. Weicht die Gerätesprache ab, zeigt `app.js` daneben einen kleinen gelben Hinweis (`.tipp`). Nichts wird gespeichert oder automatisch umgeleitet.
