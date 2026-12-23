@@ -23,3 +23,8 @@ Schriften: Bricolage Grotesque, Atkinson Hyperlegible (SIL OFL 1.1, lokal in `as
 - `seiten/`: Seitenbilder zum Wischen und Zoomen, entstehen in `build.py` aus den PDFs (nur geänderte, Pakete: `pip install pymupdf opencv-python-headless`).
 - `assets/bilder/`: je Blatt `<slug>-k.webp` (Kachel), `<slug>-w.webp` (Kopfbild), `<slug>.jpg` (Vorschau beim Teilen). Neuer Zettel: diese drei Bilder anlegen und in `data/site.json` `band` (Farbe des Kopfes) eintragen. Malskripte in `tools/bilder/` (Archiv).
 - Offline: `sw.js` + `assets/app.js`. Eingerichtet wird es nur auf Knopfdruck. `sw.js` nie löschen, nur ändern, sonst bleiben auf Geräten alte Fassungen hängen.
+
+## Karte statt Kompass (Dez 2026)
+
+- `tools/bilder/karte.py` malt `karte-w.webp` (Startseite Handy), `karte-b.webp` (Startseite PC), `karte-frei.webp` (Faltkarte in der Übersicht) und `karte.jpg` (Vorschau beim Teilen): Insel in Kopfform mit Weg und Ortsnadel.
+- Logo = gefaltete Karte mit Ortsnadel: `KARTE` in `tools/build.py` und `assets/favicon.svg` (gleich halten).

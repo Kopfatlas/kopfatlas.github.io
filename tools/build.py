@@ -49,9 +49,9 @@ def svg(path, sw=1.8):
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{path}</svg>')
 
 
-COMPASS = ('<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" '
-           'stroke="#1D1B2F" stroke-width="2.2"/><path d="M16 5l4 11h-8z" fill="#CC4A2E"/>'
-           '<path d="M16 27l-4-11h8z" fill="#262F6E"/><circle cx="16" cy="16" r="2" fill="#F2B200"/></svg>')
+KARTE = ('<svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="#1D1B2F" stroke-width="2.2" stroke-linejoin="round"><path d="M2.5 9.5l9-4v19l-9 4z" fill="#F2B200"/>'
+         '<path d="M11.5 5.5l9 4v19l-9-4z" fill="#FBF8F3"/><path d="M20.5 9.5l9-4v19l-9 4z" fill="#6A4BA6"/></g>'
+         '<path d="M16 22.5c-1-3.6-5-5.6-5-10a5 5 0 0 1 10 0c0 4.4-4 6.4-5 10z" fill="#CC4A2E" stroke="#fff" stroke-width="1.3"/><circle cx="16" cy="12.5" r="1.8" fill="#fff"/></svg>')
 
 
 def has_pdf(slug, lang):
@@ -62,7 +62,7 @@ def has_pdf(slug, lang):
 VERSION = hashlib.sha1((ROOT / 'assets/style.css').read_bytes() + (ROOT / 'assets/app.js').read_bytes()).hexdigest()[:8]
 
 
-def page(lang, title, body, depth, desc="", extra="", bild="kompass", pfad="", kopf="", fuss=""):
+def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss=""):
     """depth = Anzahl Ordnerebenen unter der Wurzel (für relative Pfade). kopf = Vollbreite über dem Inhalt, fuss = Leiste ganz unten."""
     up = "../" * depth
     l = L.get(lang, L["de"])
@@ -86,7 +86,7 @@ def page(lang, title, body, depth, desc="", extra="", bild="kompass", pfad="", k
 </head>
 <body>
 <div class="bar">{bar}</div>
-<header class="top wrap"><a class="brand" href="{up}{lang + '/' if depth else ''}">{COMPASS}{e(D['brand'])}</a>{lang_link}</header>
+<header class="top wrap"><a class="brand" href="{up}{lang + '/' if depth else ''}">{KARTE}{e(D['brand'])}</a>{lang_link}</header>
 <main>
 {kopf}
 <div class="wrap">
@@ -125,7 +125,7 @@ def anders(lang, ziel):
 def build_root():
     langs = "".join(f'<a class="lang" data-code="{l["code"]}" href="{l["code"]}/" lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}<small>{e(UI[l["code"]]["title"])}</small></a>'
                     for l in LANGS)
-    kopf = '<img class="karte" src="assets/bilder/kompass-w.webp" alt="" width="1920" height="896">'
+    kopf = '<picture><source media="(min-width:900px)" srcset="assets/bilder/karte-b.webp" width="2560" height="512"><img class="karte" src="assets/bilder/karte-w.webp" alt="" width="1920" height="896"></picture>'
     body = (f'<h1 style="margin:22px 0 4px">{e(UI["de"]["choose"])}</h1><p class="lead" lang="en" style="margin:0 0 18px">{e(UI["en"]["choose"])}</p>'
             f'<div class="langs">{langs}</div>'
             f'<a class="prolink" href="fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>Für Behandelnde</b>{e(UI["de"]["pro_sub"])}</span></a>')
@@ -138,7 +138,7 @@ def build_lang(lang):
     order = sorted(SHEETS, key=lambda s: not has_pdf(s["slug"], lang))
     tiles = "".join(tile(s, lang, f'{s["slug"]}/', ui, "../", i > 3) for i, s in enumerate(order))
     url = f"{BASE}/{lang}/"
-    kopf = (anders(lang, lambda c: f"../{c}/") + f'<div class="kopf"><div class="wrap"><img src="../assets/bilder/kompass-frei.webp" alt="" width="640" height="640"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
+    kopf = (anders(lang, lambda c: f"../{c}/") + f'<div class="kopf"><div class="wrap"><img src="../assets/bilder/karte-frei.webp" alt="" width="800" height="747"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
     body = (f'<div class="g">{tiles}</div>'
             f'<a class="prolink" href="../fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>{e(ui["pro"])}</b>{e(ui["pro_sub"])}</span></a>'
             f'<button class="pill sv" type="button" data-share="{url}" data-title="{e(D["brand"])} – {e(ui["title"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}{e(ui["share_all"])}</button>'

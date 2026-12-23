@@ -1,4 +1,4 @@
-# Rauchmelder mit Toaster; Karte mit Kompass; Gefühlsrad; Ausschnitte
+# Rauchmelder mit Toaster; Karte mit Kompass (alt, jetzt karte.py); Gefühlsrad; Ausschnitte
 from lib import *
 O='/home/claude/web2/'; W,H,s=900,560,2; w,h=W*s,H*s; Y,X=np.mgrid[0:h,0:w].astype(np.float32)/s
 def lg(c,x0,y0,x1,y1,st):
