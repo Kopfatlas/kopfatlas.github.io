@@ -842,6 +842,36 @@
    "stand": "12/2026"
   },
   {
+   "slug": "aktivierung",
+   "file": "Depression_Stein_fuer_Stein",
+   "color": "#B3294E",
+   "icon": "mosaik",
+   "title": {
+    "de": "Stein für Stein",
+    "en": "Stone by stone",
+    "pl": "Kamyk po kamyku",
+    "es": "Piedra a piedra",
+    "tr": "Taş taş",
+    "ar": "حجرًا بعد حجر",
+    "ro": "Piatră cu piatră",
+    "ru": "Камешек за камешком",
+    "uk": "Камінчик за камінчиком"
+   },
+   "desc": {
+    "de": "Depression: mit kleinen Aktivitäten aus dem Teufelskreis",
+    "en": "Depression: small activities to break the vicious circle",
+    "pl": "Depresja: małe aktywności, które przerywają błędne koło",
+    "es": "Depresión: pequeñas actividades para romper el círculo vicioso",
+    "tr": "Depresyon: küçük etkinliklerle kısır döngüyü kırmak",
+    "ar": "الاكتئاب: أنشطة صغيرة لكسر الحلقة المفرغة",
+    "ro": "Depresie: activități mici care întrerup cercul vicios",
+    "ru": "Депрессия: небольшие дела, чтобы разорвать замкнутый круг",
+    "uk": "Депресія: невеликі справи, щоб розірвати замкнене коло"
+   },
+   "band": "#8F1F3E",
+   "stand": "12/2026"
+  },
+  {
    "slug": "stress",
    "file": "Stress",
    "color": "#3F7A4A",
