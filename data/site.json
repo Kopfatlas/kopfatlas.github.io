@@ -782,6 +782,36 @@
    "stand": "12/2026"
   },
   {
+   "slug": "gefuehlsrad",
+   "file": "Gefuehlsrad",
+   "color": "#0F8F88",
+   "icon": "wheel",
+   "title": {
+    "de": "Gefühlsrad",
+    "en": "Feelings wheel",
+    "pl": "Koło uczuć",
+    "es": "Rueda de las emociones",
+    "tr": "Duygu çarkı",
+    "ar": "عجلة المشاعر",
+    "ro": "Roata emoțiilor",
+    "ru": "Колесо чувств",
+    "uk": "Колесо почуттів"
+   },
+   "desc": {
+    "de": "Wie fühle ich mich gerade?",
+    "en": "How am I feeling right now?",
+    "pl": "Co teraz czuję?",
+    "es": "¿Cómo me siento ahora?",
+    "tr": "Şu anda ne hissediyorum?",
+    "ar": "بماذا أشعر الآن؟",
+    "ro": "Ce simt acum?",
+    "ru": "Что я сейчас чувствую?",
+    "uk": "Що я зараз відчуваю?"
+   },
+   "band": "#0D625E",
+   "stand": "12/2026"
+  },
+  {
    "slug": "gefuehlskurve",
    "file": "Gefuehlskurve",
    "color": "#2B4FA0",

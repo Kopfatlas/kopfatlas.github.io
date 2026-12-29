@@ -165,6 +165,7 @@ h1 em:after{{content:"";position:absolute;left:-1mm;right:-1mm;bottom:.6mm;heigh
 .g10 .ttl{{font-size:15pt;margin-bottom:1mm}}
 .g10 .ds{{font-size:8.8pt;line-height:1.25}}
 .g10 .url{{margin-top:1.2mm}}
+.g12{{gap:3mm}} .g12 .c{{gap:1.4mm;padding:2mm 2.5mm}} .g12 .st{{width:24mm;padding:2mm}} .g12 .lb{{font-size:4.6pt;letter-spacing:.2px}} .g12 .ttl{{font-size:12.5pt;margin-bottom:.4mm}} .g12 .ds{{font-size:7.9pt;line-height:1.2}}
 .ft{{flex:none;display:flex;align-items:center;gap:6mm;background:#1D1B2F;color:#FBF6EE;border-radius:6mm;padding:4mm 6mm}}
 .ft .t{{flex:1}} .lh{{font-family:"Bricolage Grotesque","Rubik","Cairo",sans-serif;font-weight:800;font-size:12.5pt}}
 .ft p{{font-size:9pt;line-height:1.45;opacity:.9;margin-top:1mm}} .ft .n{{margin-top:1.5mm}} .ft .n b{{color:#F2B200}}
@@ -174,7 +175,7 @@ h1 em:after{{content:"";position:absolute;left:-1mm;right:-1mm;bottom:.6mm;heigh
 .foot{{flex:none;display:flex;justify-content:space-between;gap:6mm;font-size:7.3pt;color:#6b6879;margin-top:-1mm}}
 </style></head><body>
 <header><div><div class="k">{e(t['kicker'])}</div><h1>{h1}</h1></div><p class="in">{e(t['intro'])}</p></header>
-<div class="g{' g10' if len(cards) == 10 else ' g9' if len(cards) > 8 else ''}">{''.join(cards)}</div>
+<div class="g{' g10' if len(cards) == 10 else ' g9 g12' if len(cards) > 10 else ' g9' if len(cards) > 8 else ''}">{''.join(cards)}</div>
 <div class="ft"><div class="t"><div class="lh">{e(t['lh'])}</div><p>{e(t['lt'])}</p><p class="n">{names}</p><p class="home" dir="ltr" style="{'text-align:right' if rtl else ''}">{SITE}</p></div>
  <div class="st" style="transform:rotate({'-' if not rtl else ''}2deg)"><div class="sti"><div class="qr">{qr_svg(f"https://{SITE}/")}</div></div></div></div>
 <div class="foot"><span>{e(t['foot'])}</span><span dir="ltr">{SITE}</span></div>
