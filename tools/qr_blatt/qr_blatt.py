@@ -21,7 +21,7 @@ T = {
  "de": dict(mark="Ratgeber", kicker="KOPFATLAS · QR-CODES", h1="Alle Ratgeber zum Scannen",
    intro="Handy-Kamera auf einen Code richten – das Blatt öffnet sich. Lesen, drucken, teilen. Kostenlos und ohne Anmeldung.",
    label="QR-Code zum Ratgeber", lh="Auch in anderen Sprachen",
-   lt="Alle Blätter gibt es in 9 Sprachen. Auf der Website oben die Sprache auswählen:",
+   lt="Fast alle Blätter gibt es in 9 Sprachen. Auf der Website oben die Sprache auswählen:",
    foot="Die Blätter ersetzen keine Behandlung. Bei Fragen: Ihr Behandlungsteam."),
  "en": dict(mark="guides", kicker="KOPFATLAS · QR CODES", h1="All guides – just scan",
    intro="Point your phone camera at a code and the sheet opens. Read, print, share. Free, no sign-up.",

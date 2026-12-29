@@ -782,6 +782,36 @@
    "stand": "12/2026"
   },
   {
+   "slug": "gefuehlskurve",
+   "file": "Gefuehlskurve",
+   "color": "#2B4FA0",
+   "icon": "wave",
+   "title": {
+    "de": "Gefühlskurve",
+    "en": "Feelings in waves",
+    "pl": "Fala uczuć",
+    "es": "La ola de las emociones",
+    "tr": "Duygu dalgası",
+    "ar": "موجة المشاعر",
+    "ro": "Valul emoțiilor",
+    "ru": "Волна чувств",
+    "uk": "Хвиля почуттів"
+   },
+   "desc": {
+    "de": "Gefühle kommen und gehen wie Wellen",
+    "en": "Feelings come and go like waves",
+    "pl": "Uczucia przychodzą i odchodzą jak fale",
+    "es": "Las emociones vienen y se van como las olas",
+    "tr": "Duygular dalgalar gibi gelir ve geçer",
+    "ar": "المشاعر تأتي وتذهب مثل الأمواج",
+    "ro": "Emoțiile vin și trec ca valurile",
+    "ru": "Чувства приходят и уходят, как волны",
+    "uk": "Почуття приходять і відходять, як хвилі"
+   },
+   "band": "#23408E",
+   "stand": "12/2026"
+  },
+  {
    "slug": "stress",
    "file": "Stress",
    "color": "#3F7A4A",
