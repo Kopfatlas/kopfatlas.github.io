@@ -97,7 +97,7 @@ def qr_svg(url):
 
 
 # Trennstellen für lange Wörter auf den schmalen Briefmarken
-TRENN = {'Verhaltensaktivierung': 'Verhaltens&shy;aktivierung', 'comportamentală': 'comporta&shy;mentală', 'Поведенческая': 'Поведен&shy;ческая', 'behawioralna': 'behawio&shy;ralna', 'Davranışsal': 'Davranış&shy;sal'}
+TRENN = {'Selbstfürsorge': 'Selbst&shy;fürsorge', 'Verhaltensaktivierung': 'Verhaltens&shy;aktivierung', 'comportamentală': 'comporta&shy;mentală', 'Поведенческая': 'Поведен&shy;ческая', 'behawioralna': 'behawio&shy;ralna', 'Davranışsal': 'Davranış&shy;sal'}
 
 
 def marke(s):
@@ -123,11 +123,15 @@ def page(lang):
         icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ICONS[s['icon']] + '</svg>'
         title = e(tval(s['title'], lang))
         cards.append(f'''<div class="c" style="--c:{s['color']}">
-  <div class="st" style="transform:rotate({rots[i]}deg)"><div class="sti"><div class="qr">{qr_svg(url)}</div><div class="lb">{marke(title)}</div></div></div>
-  <div class="tx"><div class="pm">{icon}</div><div class="ttl">{title}</div><div class="ds">{e(tval(s['desc'], lang))}</div>
-  <div class="url" dir="ltr">{SITE}/{lang}/{s['slug']}</div></div></div>''')
+  <div class="st" style="transform:rotate({rots[i % len(rots)]}deg)"><div class="sti"><div class="qr">{qr_svg(url)}</div><div class="lb">{marke(title)}</div></div></div>
+  <div class="tx"><div class="pm">{icon}</div><div class="ttl">{marke(title) if len(sheets) > 12 else title}</div><div class="ds">{e(tval(s['desc'], lang))}</div>
+  <div class="url" dir="ltr">{SITE}/<wbr>{lang}/{s['slug']}</div></div></div>''')
+    n = len(cards); rest = -n % 3   # freie Plätze in der letzten Reihe (3 Spalten)
+    if n > 10 and rest:
+        cards[-1] = cards[-1].replace('<div class="c" style="', f'<div class="c br" style="grid-column:span {rest + 1};', 1)
     names = " · ".join(f'<b>{e(l["name"])}</b>' if l["code"] == lang else e(l["name"]) for l in LANGS)
     rtl = L["dir"] == "rtl"
+    g12t = dict(ro="11.4pt", ru="10.3pt").get(lang, "12.5pt")
     h1 = e(t['h1']).replace(e(t['mark']), f'<em>{e(t["mark"])}</em>', 1)
     return f'''<!DOCTYPE html><html lang="{lang}" dir="{L['dir']}"><head><meta charset="utf-8"><style>
 {font_css()}
@@ -175,7 +179,10 @@ h1 em:after{{content:"";position:absolute;left:-1mm;right:-1mm;bottom:.6mm;heigh
 .g10 .ttl{{font-size:15pt;margin-bottom:1mm}}
 .g10 .ds{{font-size:8.8pt;line-height:1.25}}
 .g10 .url{{margin-top:1.2mm}}
-.g12{{gap:3mm}} .g12 .c{{gap:1.4mm;padding:2mm 2.5mm}} .g12 .st{{width:24mm;padding:2mm}} .g12 .lb{{font-size:4.6pt;letter-spacing:.2px}} .g12 .ttl{{font-size:12.5pt;margin-bottom:.4mm}} .g12 .ds{{font-size:7.9pt;line-height:1.2}}
+.g12{{gap:3mm}} .g12 .c{{gap:1.4mm;padding:2mm 2.5mm}} .g12 .st{{width:{'22.6mm' if lang == 'ro' else '24mm'};padding:2mm}} .g12 .lb{{font-size:{'4.1pt' if lang == 'ru' else '4.6pt'};letter-spacing:.2px}} .g12 .ttl{{font-size:{g12t};line-height:{'1.3' if rtl else '1.02'};margin-bottom:.4mm}} .g12 .ds{{font-size:7.9pt;line-height:1.2}}
+/* ab 13 Blättern: 3 Spalten, Karten quer; die letzte Karte füllt die freie Restbreite (auch bei 11) */
+.g13{{gap:3mm}} .g13 .c{{flex-direction:row;justify-content:flex-start;gap:2.6mm;padding:2mm 2.6mm;text-align:start}} .g13 .st{{width:25mm;padding:2mm}} .g13 .lb{{font-size:4.4pt;letter-spacing:.1px}} .g13 .ttl{{font-size:11.5pt;line-height:1.04;margin-bottom:.8mm}} .g13 .ds{{font-size:7.7pt;line-height:1.2}} .g13 .url{{font-size:5.6pt;text-align:start;margin-top:.8mm}}
+.g13 .c:last-child .ttl{{font-size:14pt}} .g13 .c:last-child .ds{{font-size:8.8pt}} .g13 .c:last-child .url{{font-size:6.6pt}} .g13 .c.br{{justify-content:center;gap:5mm}} .g13 .c.br .tx{{flex:0 1 auto}}
 .ft{{flex:none;display:flex;align-items:center;gap:6mm;background:#1D1B2F;color:#FBF6EE;border-radius:6mm;padding:4mm 6mm}}
 .ft .t{{flex:1}} .lh{{font-family:"Bricolage Grotesque","Rubik","Cairo",sans-serif;font-weight:800;font-size:12.5pt}}
 .ft p{{font-size:9pt;line-height:1.45;opacity:.9;margin-top:1mm}} .ft .n{{margin-top:1.5mm}} .ft .n b{{color:#F2B200}}
@@ -185,7 +192,7 @@ h1 em:after{{content:"";position:absolute;left:-1mm;right:-1mm;bottom:.6mm;heigh
 .foot{{flex:none;display:flex;justify-content:space-between;gap:6mm;font-size:7.3pt;color:#6b6879;margin-top:-1mm}}
 </style></head><body>
 <header><div><div class="k">{e(t['kicker'])}</div><h1>{h1}</h1></div><p class="in">{e(t['intro'])}</p></header>
-<div class="g{' g10' if len(cards) == 10 else ' g9 g12' if len(cards) > 10 else ' g9' if len(cards) > 8 else ''}">{''.join(cards)}</div>
+<div class="g{' g10' if len(cards) == 10 else ' g9 g13' if len(cards) > 12 else ' g9 g12' if len(cards) > 10 else ' g9' if len(cards) > 8 else ''}">{''.join(cards)}</div>
 <div class="ft"><div class="t"><div class="lh">{e(t['lh'])}</div><p>{e(t['lt'])}</p><p class="n">{names}</p><p class="home" dir="ltr" style="{'text-align:right' if rtl else ''}">{SITE}</p></div>
  <div class="st" style="transform:rotate({'-' if not rtl else ''}2deg)"><div class="sti"><div class="qr">{qr_svg(f"https://{SITE}/")}</div></div></div></div>
 <div class="foot"><span>{e(t['foot'])}</span><span dir="ltr">{SITE}</span></div>

@@ -29,6 +29,7 @@ ICONS = {
     "palette": '<path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.4-1.9-.4-1 .2-2.1 1.3-2.1H17a4 4 0 0 0 4-4c0-5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>',
     "gauge": '<path d="M4.5 17a8 8 0 1 1 15 0"/><path d="M12 16l4.5-5"/><circle cx="12" cy="16.5" r="1.6"/><path d="M7.5 9.5l1 1M12 6v1.4M16.5 9.5l-1 1"/>',
     "sprout": '<path d="M6.5 15h11l-1.4 6H7.9z"/><path d="M12 15V8"/><path d="M12 10.5C12 7 9.5 4.8 5.5 4.8c0 3.7 2.6 5.7 6.5 5.7zM12 8c0-3 2.2-5 6-5 0 3.3-2.3 5-6 5z"/>',
+    "tasse": '<path d="M4 9.5h12.5v4.2a5.3 5.3 0 0 1-5.3 5.3H9.3A5.3 5.3 0 0 1 4 13.700z"/><path d="M16.500 11h1.800a2.500 2.500 0 0 1 0 5H16"/><path d="M4 21.500h13"/><path d="M8 6.500c-1-1.300 1-2.200 0-3.700M12.300 6.500c-1-1.300 1-2.200 0-3.700"/>',
     "mosaik": '<rect x="3.5" y="3.5" width="7.4" height="7.4" rx="1.6"/><rect x="13.4" y="3.5" width="7.1" height="7.1" rx="1.6"/><rect x="3.5" y="13.4" width="7.1" height="7.1" rx="1.6"/><path d="M15 13.6l5.6 1.2-1 5.8-6-1.2z" fill="currentColor"/>',
     "wheel": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6"/><path d="M12 3v6.4M12 14.6V21M3 12h6.4M14.6 12H21M5.6 5.6l4.5 4.5M13.9 13.9l4.5 4.5M18.4 5.6l-4.5 4.5M10.1 13.9l-4.5 4.5"/>',
     "wave": '<path d="M2.5 15.5c3.5 0 4.5-8 9-8s5.5 8 10 8"/><path d="M3 19.5c2 0 2-1.2 4.5-1.2s2.5 1.2 4.5 1.2 2-1.2 4.5-1.2 2.5 1.2 4.5 1.2"/><circle cx="11.5" cy="4" r="1.5"/>',
@@ -171,7 +172,9 @@ def build_sheet(s, lang):
     url = f"{BASE}/{lang}/{slug}/"
     S = seiten(slug, lang)
     nr = lambda n: ui["page"].format(n=n, m=len(S))
-    kopf = (f'<div class="ban"><img src="../../assets/bilder/{slug}-w.webp" alt="" width="1600" height="660">'
+    # Arabisch: gespiegeltes Kopfbild, falls vorhanden (<slug>-w-rtl.webp), sonst verdeckt der Zurück-Knopf das Motiv
+    kb = f"{slug}-w-rtl" if lang == "ar" and (ROOT / "assets/bilder" / f"{slug}-w-rtl.webp").exists() else f"{slug}-w"
+    kopf = (f'<div class="ban"><img src="../../assets/bilder/{kb}.webp" alt="" width="1600" height="660">'
             f'<a class="zur" href="../"><span class="pf" style="display:flex">{svg(UI_ICONS["back"], 2.4)}</span>{e(ui["back"])}</a>{KANTE}'
             f'<div class="wrap"><div><h1>{e(title)}</h1><p>{e(s["desc"][lang])}</p></div>@@</div></div>')
     knoepfe = (f'<button class="b p lesen" type="button">{svg(UI_ICONS["lupe"], 2.2)}{e(ui["read"])}</button>'

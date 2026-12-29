@@ -902,6 +902,36 @@
    "stand": "12/2026"
   },
   {
+   "slug": "selbstfuersorge",
+   "file": "Selbstfuersorge",
+   "color": "#0D6367",
+   "icon": "tasse",
+   "title": {
+    "de": "Selbstfürsorge",
+    "en": "Self-care",
+    "pl": "Troska o siebie",
+    "es": "Autocuidado",
+    "tr": "Kendine iyi bakmak",
+    "ar": "العناية بالنفس",
+    "ro": "Grija de sine",
+    "ru": "Забота о себе",
+    "uk": "Турбота про себе"
+   },
+   "desc": {
+    "de": "Gut für mich sorgen: kleine gute Momente, mitten im Alltag",
+    "en": "Caring for myself: small good moments in everyday life",
+    "pl": "Dbam o siebie: małe dobre chwile w codziennym życiu",
+    "es": "Cuidar de mí: pequeños buenos momentos en el día a día",
+    "tr": "Günlük hayatın içinde küçük güzel anlar",
+    "ar": "أعتني بنفسي: لحظات صغيرة جميلة وسط الحياة اليومية",
+    "ro": "Am grijă de mine: mici momente bune, în viața de zi cu zi",
+    "ru": "Маленькие хорошие моменты посреди будней",
+    "uk": "Маленькі гарні миті посеред буднів"
+   },
+   "band": "#0B4A50",
+   "stand": "12/2026"
+  },
+  {
    "slug": "werte",
    "file": "Werte",
    "color": "#A9700F",
