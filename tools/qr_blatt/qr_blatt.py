@@ -96,6 +96,16 @@ def qr_svg(url):
     return f'<svg viewBox="0 0 {n} {n}" shape-rendering="crispEdges"><path d="{path}" fill="#1D1B2F"/></svg>'
 
 
+# Trennstellen für lange Wörter auf den schmalen Briefmarken
+TRENN = {'Verhaltensaktivierung': 'Verhaltens&shy;aktivierung', 'comportamentală': 'comporta&shy;mentală', 'Поведенческая': 'Поведен&shy;ческая', 'behawioralna': 'behawio&shy;ralna', 'Davranışsal': 'Davranış&shy;sal'}
+
+
+def marke(s):
+    for a, b in TRENN.items():
+        s = s.replace(a, b)
+    return s
+
+
 def tval(v, lang):
     return v.get(lang) or v.get("de") if isinstance(v, dict) else v
 
@@ -113,7 +123,7 @@ def page(lang):
         icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ICONS[s['icon']] + '</svg>'
         title = e(tval(s['title'], lang))
         cards.append(f'''<div class="c" style="--c:{s['color']}">
-  <div class="st" style="transform:rotate({rots[i]}deg)"><div class="sti"><div class="qr">{qr_svg(url)}</div><div class="lb">{title}</div></div></div>
+  <div class="st" style="transform:rotate({rots[i]}deg)"><div class="sti"><div class="qr">{qr_svg(url)}</div><div class="lb">{marke(title)}</div></div></div>
   <div class="tx"><div class="pm">{icon}</div><div class="ttl">{title}</div><div class="ds">{e(tval(s['desc'], lang))}</div>
   <div class="url" dir="ltr">{SITE}/{lang}/{s['slug']}</div></div></div>''')
     names = " · ".join(f'<b>{e(l["name"])}</b>' if l["code"] == lang else e(l["name"]) for l in LANGS)
