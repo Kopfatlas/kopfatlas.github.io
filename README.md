@@ -53,6 +53,18 @@ Drei Mitmach-Seiten in allen 9 Sprachen, Reihe oben auf der Startseite. Adressen
 - Die Stücke `data/lesen/<slug>/<sprache>.html` werden **aus den Blättern erzeugt** (Repo `quellen`, `tools/lesen/`, README dort). Nie von Hand ändern. Nach jeder Textänderung an einem Blatt neu erzeugen.
 - Fehlt eine Datei, erscheint der Knopf in dieser Sprache nicht. Aussehen: `assets/lesen.css`, Knopftexte: `txt…` in `ui` (alle 9 Sprachen).
 
+## Für Behandelnde: Wegweiser, Spickzettel, Gruppenstunden (Dez 2026, nur Deutsch)
+| Teil | Adresse | Quelle |
+|---|---|---|
+| Wegweiser „Welches Blatt passt?“ | `/fachleute/wegweiser/` | `weg` in `data/fachleute.json`, `assets/fach.js` |
+| Spickzettel und 50-Minuten-Stunde je Blatt | `/fachleute/<slug>/` | `spick` in `data/fachleute.json` |
+| dasselbe als A4 (vorne Spickzettel, hinten Stunde) | `pdf/fachleute/<slug>.pdf` | `python3 tools/spickzettel/spickzettel.py [slug …]`, danach `tools/build.py` |
+
+- **Seitenzahlen:** Die Texte nennen Seiten der Blätter. Ändert sich ein Blatt, hier mitprüfen (auch `weg.themen` und `weg.eine`).
+- **Neues Blatt:** Eintrag in `spick` und in `weg` (`themen`, `mit`, `eine`, `besonders`) ergänzen. Ohne Eintrag gibt es einfach keinen Spickzettel.
+- Die Zeiten einer Stunde ergeben immer genau 50 Minuten, die des Spickzettels 10. Jede Zahl unter „Was ist belegt?“ vorher nachschlagen.
+- Das PDF-Skript sucht je Seite die größte Schrift, die passt (13,2 bis 14,8 px). Meldet es „PASST NICHT“: Text kürzen, nicht kleiner setzen.
+
 ## Krisennummern, Stand, Rückmeldung (unten auf jeder Seite)
 
 - Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills und Grübeln (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).

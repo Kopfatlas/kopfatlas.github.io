@@ -1,0 +1,1761 @@
+{
+ "_hinweis": "Nur Deutsch, für Fachpersonen. Seitenzahlen beziehen sich auf die Blätter: bei Änderungen an einem Blatt hier mitprüfen. Zeiten der Stunden ergeben immer 50 Minuten.",
+ "allgemein": {
+  "regeln": [
+   "„Was hier gesagt wird, bleibt hier.“",
+   "„Jede Person darf passen.“",
+   "„Schwere Erlebnisse nur als Stichwort, nicht mit Einzelheiten.“"
+  ],
+  "tipps": [
+   [
+    "Vorher",
+    "Blätter in den Sprachen der Gruppe ausdrucken. Seite 1 hat einen QR-Code zur Fassung fürs Handy."
+   ],
+   [
+    "Mit Sprachmittlung",
+    "Kleinere Gruppe, kurze Sätze, einen Baustein weglassen. Alles dauert etwa eineinhalb Mal so lang."
+   ],
+   [
+    "Nur 25 Minuten",
+    "Ankommen, ein Baustein aus der Mitte, Abschluss."
+   ],
+   [
+    "Suizidgedanken",
+    "Nicht in der Gruppe vertiefen, die Person nicht allein lassen, direkt danach einzeln sprechen und das Team einbeziehen."
+   ]
+  ],
+  "belegt": [
+   [
+    "Wer zwischen den Terminen übt, profitiert mehr: r = 0,26 [0,19–0,33] (23 Studien, N = 2.183).",
+    "Mausbach et al. 2010, Cognitive Therapy and Research",
+    "https://pubmed.ncbi.nlm.nih.gov/20930925/"
+   ],
+   [
+    "Gruppen wirken bei vielen psychischen Erkrankungen ähnlich gut wie Einzeltherapie.",
+    "Rosendahl et al. 2021, American Journal of Psychotherapy",
+    "https://pubmed.ncbi.nlm.nih.gov/33745284/"
+   ]
+  ],
+  "hinweis": "Belegt sind die einzelnen Bausteine, nicht diese Stunden als Ganzes. Für Fachpersonen. Ersetzt keine eigene Einschätzung."
+ },
+ "spick": {
+  "schlaf": {
+   "wozu": "Vier wirksame Dinge einüben: feste Aufstehzeit, erst schläfrig ins Bett, nachts aufstehen, Gedanken über Schlaf lockern.",
+   "passt": [
+    "Ein- oder Durchschlafprobleme seit Wochen",
+    "schlechter Schlaf bei Depression, Angst, Stress",
+    "Schlafmittel reduzieren (ärztlich begleitet)"
+   ],
+   "vorsicht": [
+    "Schnarchen mit Atempausen, unruhige Beine: erst ärztlich klären",
+    "Bettzeit verkürzen: nicht ohne Absprache bei bipolarer Störung, Psychose, Epilepsie und bei Arbeit mit Unfallgefahr",
+    "Albträume nach Trauma: eigenes Vorgehen, Blatt reicht nicht"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Nachfragen",
+     "Einschlafen, Durchschlafen oder zu früh wach? Wann ins Bett, wann auf, wie viel davon geschlafen?"
+    ],
+    [
+     "2–5",
+     "Seite 1–2",
+     "Nur die Punkte mit rotem Zeichen zeigen. Den Rest darf man selbst entdecken."
+    ],
+    [
+     "5–8",
+     "Seite 3",
+     "Aufstehzeit gemeinsam festlegen, höchstens 3 Tipps eintragen."
+    ],
+    [
+     "8–10",
+     "Schlaftagebuch",
+     "Zeile für letzte Nacht zusammen ausfüllen. Dann sitzt es."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich bin so müde, also gehe ich um 9 ins Bett.“",
+     "Müde ist nicht schläfrig. Frage: Fallen die Augen zu?"
+    ],
+    [
+     "„Ich brauche 8 Stunden, sonst ist der Tag gelaufen.“",
+     "Der Bedarf ist verschieden, meist 7 bis 9 Stunden. Nach einer schlechten Nacht schläft man oft tiefer."
+    ],
+    [
+     "Bei „Meine Zeiten“ steht, wie es jetzt ist.",
+     "Dort steht der Plan ab heute, nicht der Ist-Zustand."
+    ],
+    [
+     "Nachts wird für das Tagebuch auf die Uhr geschaut.",
+     "Uhr wegdrehen. Morgens grob schätzen reicht."
+    ]
+   ],
+   "satz": "Schlaf lässt sich nicht erzwingen. Wir ändern nur die Bedingungen.",
+   "bis": "7 Tage dieselbe Aufstehzeit und das Schlaftagebuch. Danach rechnen: geschlafene Zeit geteilt durch Zeit im Bett. Deutlich unter 85 %: kürzere Bettzeit besprechen, nie unter 5 Stunden.",
+   "kultur": "Unterkunft oder Mehrbettzimmer: Aufstehzeit, Ohrstöpsel und Schlafmaske gehen trotzdem. Im Ramadan verschiebt sich der Schlaf: eigenen Plan für diese Wochen machen.",
+   "belegt": [
+    [
+     "Es wirken: Gedanken prüfen (OR 1,68 [1,28–2,20]), Bettzeit verkürzen (1,49 [1,04–2,13]), Stimuluskontrolle (1,43 [1,00–2,05]). Schlafhygiene allein ohne Zusatznutzen (1,01 [0,77–1,32]). 241 Studien.",
+     "Furukawa et al. 2024, JAMA Psychiatry",
+     "https://pubmed.ncbi.nlm.nih.gov/38231522/"
+    ],
+    [
+     "KVT-I ist Behandlung der ersten Wahl.",
+     "S3-Leitlinie Insomnie 2025",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Was hält mich wach?",
+    "ziel": "Jede Person geht mit einer festen Aufstehzeit und höchstens drei Tipps nach Hause.",
+    "groesse": "6–10 Personen",
+    "material": [
+     "Blatt Schlaf für alle, Stifte",
+     "Flipchart",
+     "3 Mythen auf Karten"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "Jede Person nennt eine Zahl: „Wie erholt bin ich heute, von 0 bis 10?“ Keine Erklärungen."
+     ],
+     [
+      "5–15",
+      "Mythen-Runde",
+      "Vorlesen, alle zeigen Daumen hoch oder runter, dann auflösen: „Jeder braucht 8 Stunden.“ (Der Bedarf ist verschieden.) „Wer schlecht schläft, geht besser früher ins Bett.“ (Eher später: erst schläfrig.) „Alkohol hilft beim Durchschlafen.“ (Er stört die zweite Nachthälfte.)"
+     ],
+     [
+      "15–24",
+      "Schlafdruck",
+      "Bild: Schlafdruck wächst wie Hunger. Nickerchen und langes Liegen sind wie Naschen vor dem Essen. Danach Seite 1–2, nur die roten Zeichen."
+     ],
+     [
+      "24–37",
+      "Mein Plan",
+      "Seite 3 einzeln ausfüllen: Aufstehzeit, Ritual, bis zu 3 Tipps. Dann zu zweit: „Was könnte dazwischenkommen?“"
+     ],
+     [
+      "37–45",
+      "Runde",
+      "Jede Person sagt ihren Plan in einem Satz."
+     ],
+     [
+      "45–50",
+      "Abschluss",
+      "Beispielzeile im Schlaftagebuch zeigen. Termin für den Rückblick nennen (1–2 Wochen)."
+     ]
+    ],
+    "fragen": [
+     "Was haben Sie schon probiert? Was davon war gut, was hat eher geschadet?",
+     "Was denken Sie nachts um drei über den nächsten Tag?",
+     "Welcher Tipp wäre bei Ihnen am leichtesten?"
+    ],
+    "achten": [
+     "Die Runde rutscht leicht ins Klagen über schlechte Nächte. Freundlich zurück zum Plan.",
+     "Schichtarbeit, kleine Kinder, Unterkunft: nur Tipps wählen, die dort möglich sind."
+    ],
+    "weiter": "Folgestunde: Tagebücher ansehen, Tipps behalten oder tauschen, Seite 4."
+   }
+  },
+  "gruebeln": {
+   "wozu": "Grübeln bemerken, von Nachdenken unterscheiden und auf eine feste Zeit verschieben.",
+   "passt": [
+    "Depression, generalisierte Angst, starke Sorgen",
+    "Gedankenkreisen im Bett",
+    "Nachgrübeln nach Streit oder Fehlern"
+   ],
+   "vorsicht": [
+    "Suizidgedanken: zuerst ansprechen und absichern",
+    "Seite 4 „Zu Ende denken“ nicht allein bei Trauma, realer Bedrohung oder psychotischem Erleben",
+    "Zwangsgedanken brauchen ein anderes Vorgehen (Exposition mit Reaktionsmanagement)"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Nachfragen",
+     "„Worum ging es gestern Abend? Kam etwas dabei heraus?“ Dann Seite 1: Nachdenken oder Grübeln?"
+    ],
+    [
+     "2–5",
+     "Seite 2",
+     "Nur zwei Tipps: Gedanken parken und feste Grübelzeit."
+    ],
+    [
+     "5–8",
+     "Grübelzeit",
+     "Auf Seite 4 eintragen: Uhrzeit, Ort (Tisch, nicht Bett), höchstens 30 Minuten."
+    ],
+    [
+     "8–10",
+     "Gleich üben",
+     "Einen Gedanken von heute in Stichworten aufschreiben und weglegen: geparkt."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich soll also nicht mehr grübeln.“",
+     "Doch, nur später. Wegdrücken macht Gedanken oft stärker."
+    ],
+    [
+     "Als Grübelzeit wird eingetragen, wann man sowieso grübelt.",
+     "Gemeint ist: Wann erlaube ich es mir?"
+    ],
+    [
+     "Auf Seite 3 stehen Tipps von Seite 2 statt eigener Gedanken.",
+     "Graue Beispielzeile zeigen, den ersten Gedanken gemeinsam eintragen."
+    ],
+    [
+     "„Aber das Problem ist doch echt!“",
+     "Dann ist es Problemlösen: Was ist der nächste kleine Schritt, und wer hilft dabei?"
+    ]
+   ],
+   "satz": "Der Gedanke darf wiederkommen. Um 17:30 Uhr hat er einen Termin.",
+   "bis": "Jeden Tag Grübelzeit, 15 bis 30 Minuten. Geparkte Gedanken zählen, nicht bewerten.",
+   "kultur": "Sorgen um Aufenthalt, Familie oder Geld sind oft berechtigt. Zuerst klären, was sich mit Sozialdienst oder Beratung lösen lässt.",
+   "belegt": [
+    [
+     "Kognitive Verhaltenstherapie verringert Grübeln und Sorgen mittelstark: g = 0,67 (55 Studien, N = 4.970).",
+     "Stenzel et al. 2025, Psychological Medicine",
+     "https://doi.org/10.1017/S0033291725000017"
+    ],
+    [
+     "Sorgen verschieben hilft klein: d = 0,31 für die Dauer, 0,19 für die Häufigkeit (7 Studien, N = 999).",
+     "Dippel et al. 2024",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Der Gedanken-Parkplatz",
+    "ziel": "Grübeln erkennen, einen Gedanken parken und eine Grübelzeit festlegen.",
+    "groesse": "6–10 Personen",
+    "material": [
+     "Blatt Grübeln für alle, Stifte",
+     "Klebezettel",
+     "Flipchart mit gemaltem Parkplatz"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Wie laut ist es heute in meinem Kopf, von 0 bis 10?“ Nur die Zahl."
+     ],
+     [
+      "5–12",
+      "Eisbär",
+      "Eine Minute lang NICHT an einen Eisbären denken. Wer ihn doch sieht, hebt kurz die Hand. Ergebnis: Wegdrücken klappt nicht."
+     ],
+     [
+      "12–20",
+      "Seite 1",
+      "Sätze zurufen und zuordnen. Grübeln: „Warum immer ich?“, „Was, wenn ich es nicht schaffe?“ Nachdenken: „Wen rufe ich morgen an?“, „Was ist der nächste Schritt?“"
+     ],
+     [
+      "20–30",
+      "Seite 3",
+      "Jede Person schreibt 3 eigene Gedanken als Stichwort auf und ordnet sie Themen zu. Eigene Sprache oder Symbole sind gut. Niemand liest vor."
+     ],
+     [
+      "30–38",
+      "Parken",
+      "Einen Gedanken auf einen Klebezettel, falten, auf den Parkplatz kleben. Dann die Grübelzeit festlegen (Seite 4)."
+     ],
+     [
+      "38–46",
+      "Runde",
+      "„Meine Grübelzeit ist um … am …“ und „Was mache ich, wenn der Gedanke vorher kommt?“"
+     ],
+     [
+      "46–50",
+      "Abschluss",
+      "Eine Minute nur Geräusche hören. Jede Person nimmt ihren Zettel wieder mit."
+     ]
+    ],
+    "fragen": [
+     "Woran merken Sie, dass aus Nachdenken Grübeln wird?",
+     "Was tun Ihre Hände, wenn der Kopf Pause hat?",
+     "Wer oder was unterbricht bei Ihnen die Schleife?"
+    ],
+    "achten": [
+     "Keine Inhalte besprechen, vor allem keine schlimmen Erlebnisse. Es geht um das Kreisen, nicht um das Thema.",
+     "Reale Sorgen anerkennen und Hilfen nennen."
+    ],
+    "weiter": "Folgestunde: Wie lief die Grübelzeit? Seite 4 an einem harmlosen Beispiel gemeinsam durchgehen."
+   }
+  },
+  "skills": {
+   "wozu": "Anspannung mit einer Zahl einschätzen und einen passenden Skill üben, bevor es stürmisch wird.",
+   "passt": [
+    "hohe Anspannung, Impulsivität, Wut",
+    "Angst, Schmerz, Suchtdruck, nachts wach",
+    "Neigung zum „Wegdriften“ (Sinne, Körper)"
+   ],
+   "vorsicht": [
+    "Suizidgedanken: zuerst Sicherheitsplan. Skills allein reichen nicht",
+    "Angstübungen (Exposition): Skills nicht als Fluchtweg nutzen",
+    "Herz-, Lungen- oder Gelenkerkrankung: sanfte Skills"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Seite 1",
+     "„Welche Zahl haben Sie jetzt?“ Hafen (0–3), Küste (4–6) oder hohe See (7–10)?"
+    ],
+    [
+     "2–6",
+     "Seite 3",
+     "Einen Skill aussuchen und sofort gemeinsam machen, zum Beispiel 1 Minute lange ausatmen."
+    ],
+    [
+     "6–8",
+     "Zahl danach",
+     "Vorher und nachher vergleichen. Ein Punkt weniger ist ein Erfolg."
+    ],
+    [
+     "8–10",
+     "Seite 4",
+     "Eine Zeile ausfüllen: Skill, wann, wo. Üben, wenn es gut geht."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Der Skill soll das Gefühl wegmachen.“",
+     "Er senkt die Anspannung. Das Gefühl darf bleiben."
+    ],
+    [
+     "Hafen, Küste und hohe See werden wörtlich verstanden.",
+     "Mit den Zahlen 0 bis 10 arbeiten, das Bild ist nur eine Hilfe."
+    ],
+    [
+     "„Ich probiere es, wenn es ganz schlimm ist.“",
+     "Dann ist es zu spät zum Lernen. Erst unter 7 üben."
+    ],
+    [
+     "„Bei mir hilft nichts.“",
+     "Zwei- bis dreimal testen, dann den nächsten nehmen. Kein Skill passt für alle."
+    ]
+   ],
+   "satz": "Segeln lernt man nicht auf hoher See.",
+   "bis": "Ein Skill, jeden Tag 3 bis 5 Minuten, mit Zahl vorher und nachher.",
+   "kultur": "Die Seefahrt ist nicht überall vertraut, bei manchen erinnert das Meer an eine gefährliche Flucht. Dann das Bild weglassen und nur mit Zahlen arbeiten.",
+   "belegt": [
+    [
+     "Bei Wut hilft, was beruhigt: g = −0,63 [−0,82; −0,43] (154 Studien, N = 10.189). Dampf ablassen hilft nicht.",
+     "Kjærvik & Bushman 2024, Clinical Psychology Review",
+     "https://pubmed.ncbi.nlm.nih.gov/38518585/"
+    ],
+    [
+     "Atemübungen senken Stress klein bis mittel: g = −0,35 [−0,55; −0,14] (12 RCTs, N = 785).",
+     "Fincham et al. 2023, Scientific Reports",
+     "https://doi.org/10.1038/s41598-022-27247-y"
+    ]
+   ],
+   "gruppe": {
+    "titel": "Skills-Stationen",
+    "ziel": "Vier Arten von Skills ausprobieren und einen für die Woche auswählen.",
+    "groesse": "6–12 Personen, gern in Kleingruppen",
+    "material": [
+     "Blatt Skills für alle, Stifte",
+     "4 Stationen: Atmen, Sinne, Körper, Kopf",
+     "Klebeband, Uhr"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Welche Zahl hat meine Anspannung, 0 bis 10?“ Nur die Zahl."
+     ],
+     [
+      "5–13",
+      "Seekarte",
+      "Drei Bereiche auf den Boden kleben: 0–3, 4–6, 7–10. „Wo stehen Sie im vollen Bus? Beim Amt? Abends zu Hause?“ Alle stellen sich auf."
+     ],
+     [
+      "13–33",
+      "Stationen",
+      "4 × 5 Minuten: 3 Minuten üben, 2 Minuten Zahl notieren und wechseln. Atmen: lange ausatmen. Sinne: 5-4-3-2-1. Körper: Wand wegdrücken, Schultern fallen lassen. Kopf: rückwärts zählen oder ABC-Spiel."
+     ],
+     [
+      "33–40",
+      "Seite 4",
+      "Einen Skill auswählen, eine Zeile ausfüllen: Welcher? Wann? Wo?"
+     ],
+     [
+      "40–46",
+      "Runde",
+      "„Mein Skill ist … Ich übe ihn, wenn …“"
+     ],
+     [
+      "46–50",
+      "Abschluss",
+      "Gemeinsam dreimal lange ausatmen. Zahl jetzt?"
+     ]
+    ],
+    "fragen": [
+     "Welche Station hat Sie überrascht?",
+     "Woran merken Sie als Erstes, dass Ihre Zahl steigt?",
+     "Welcher Skill geht unauffällig unter Menschen?"
+    ],
+    "achten": [
+     "Anspannung nie absichtlich erzeugen. Augen bleiben offen, wenn man möchte.",
+     "Wer „wegdriftet“: mit Namen ansprechen, Füße aufstellen und umschauen lassen, gemeinsam aufstehen.",
+     "Düfte vorher ankündigen, sie können Erinnerungen auslösen."
+    ],
+    "weiter": "Folgestunde: Was hat geholfen? Notfallkarte auf Seite 4 ausfüllen."
+   }
+  },
+  "angst": {
+   "wozu": "Angst als Alarm erklären, den Teufelskreis sichtbar machen und Übungen vorbereiten.",
+   "passt": [
+    "Panikattacken, Panikstörung, Agoraphobie",
+    "soziale und andere Ängste mit Vermeidung",
+    "Angst vor der Angst"
+   ],
+   "vorsicht": [
+    "Körperliche Ursachen vorher ärztlich prüfen",
+    "Körperübungen (Seite 6) nur nach ärztlicher Freigabe, besonders bei Herz-, Lungen-, Anfallserkrankung, Diabetes, Schwangerschaft",
+    "Reale Gefahr (Gewalt, Bedrohung) ist kein Fehlalarm",
+    "Traumafolgestörung: traumafokussiert behandeln"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Nachfragen",
+     "„Wann war es das letzte Mal? Was dachten Sie, was gleich passiert?“"
+    ],
+    [
+     "2–6",
+     "Seite 2",
+     "Den Teufelskreis mit genau diesem Beispiel auf ein leeres Blatt malen: Auslöser, Wahrnehmen, Gedanke, Angst, Körper."
+    ],
+    [
+     "6–9",
+     "Seite 3",
+     "In der Prüfliste ein oder zwei Dinge ankreuzen: Was tue ich, um mich abzusichern?"
+    ],
+    [
+     "9–10",
+     "Auftrag",
+     "Bis zum nächsten Mal nur beobachten, noch nichts weglassen."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Sie meinen, ich bilde mir das ein.“",
+     "Nein. Der Alarm ist echt. Nur die Gefahr fehlt."
+    ],
+    [
+     "„Die Angst muss bei der Übung weggehen.“",
+     "Muss sie nicht. Es zählt, ob das Befürchtete eintritt."
+    ],
+    [
+     "Seite 4 wird als Auftrag gelesen, allein loszulegen.",
+     "Erst gemeinsam planen, dann üben."
+    ],
+    [
+     "Atemtechnik wird zum neuen Rettungsanker.",
+     "Vor oder nach der Übung gern. Mittendrin: dabeibleiben, beobachten."
+    ]
+   ],
+   "satz": "Der Rauchmelder ist nicht kaputt. Er ist zu empfindlich eingestellt.",
+   "bis": "Eine Angst-Situation notieren: Was habe ich vorher befürchtet? Was ist wirklich passiert?",
+   "kultur": "Oft stehen Körperbeschwerden im Vordergrund. Mit dem Körper anfangen (Seite 1), nicht mit „das ist psychisch“.",
+   "belegt": [
+    [
+     "Panik: Körperübungen (interozeptive Exposition) machen KVT wirksamer, Muskelentspannung eher schwächer (72 Studien, N = 4.064).",
+     "Pompoli et al. 2018, Psychological Medicine",
+     "https://pubmed.ncbi.nlm.nih.gov/29368665/"
+    ],
+    [
+     "KVT hat den höchsten Empfehlungsgrad.",
+     "S3-Leitlinie Angststörungen 2021",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Der Fehlalarm",
+    "ziel": "Verstehen, warum Angst sich hochschaukelt und warum Vermeiden sie wach hält.",
+    "groesse": "6–8 Personen",
+    "material": [
+     "Blatt Angst (Seite 1–3) für alle, Stifte",
+     "Flipchart",
+     "Karten: 6 Körperzeichen und wofür sie gut sind"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Wie viel Angst ist heute dabei, von 0 bis 10?“ Nur die Zahl."
+     ],
+     [
+      "5–14",
+      "Rauchmelder",
+      "„Wann piept ein Rauchmelder, obwohl es nicht brennt?“ Beispiele sammeln, dann übertragen. Seite 1."
+     ],
+     [
+      "14–22",
+      "Wofür ist das gut?",
+      "Karten zuordnen: Herzklopfen = Blut für die Muskeln, schneller Atem = mehr Sauerstoff, Schwitzen = Kühlung …"
+     ],
+     [
+      "22–32",
+      "Teufelskreis",
+      "Gemeinsam am Flipchart mit einem harmlosen Beispiel (Treppe steigen, Herz klopft). Danach jede Person für sich in Stichworten."
+     ],
+     [
+      "32–41",
+      "Seite 3",
+      "Prüfliste einzeln ankreuzen. Dann zu zweit: „Was davon kennen Sie auch?“"
+     ],
+     [
+      "41–47",
+      "Runde",
+      "„Das möchte ich diese Woche bei mir beobachten: …“"
+     ],
+     [
+      "47–50",
+      "Abschluss",
+      "Umschauen und drei Dinge im Raum benennen. Zahl jetzt?"
+     ]
+    ],
+    "fragen": [
+     "Was tun Sie, damit es gerade so geht? Was befürchten Sie ohne dieses Hilfsmittel?",
+     "Wo ist Ihr Leben durch die Angst enger geworden?",
+     "Was möchten Sie wieder können?"
+    ],
+    "achten": [
+     "Keine Atem- oder Körperübungen zum Auslösen von Symptomen in der offenen Gruppe.",
+     "Panikattacke in der Stunde: ruhig bleiben, Person bleibt im Raum, wenn sie möchte. „Das ist Panik. Sie geht vorbei.“ Danach kurz loben, weitermachen.",
+     "Expositionsaufgaben nur einzeln planen."
+    ],
+    "weiter": "Folgestunde: Angst-Treppe (Seite 4) mit einem Beispiel aus der Gruppe bauen."
+   }
+  },
+  "achtsamkeit": {
+   "wozu": "Abschweifen bemerken und freundlich zurückkehren. Fünf Minuten am Tag.",
+   "passt": [
+    "Grübeln, Stress, leichte bis mittlere Anspannung",
+    "Rückfallvorbeugung bei Depression",
+    "als kurzer Einstieg vor anderen Übungen"
+   ],
+   "vorsicht": [
+    "Trauma, Dissoziation: Augen offen, Anker außen, kurz, jederzeit aufhören dürfen",
+    "akute Psychose, Manie, akute Krise: nicht damit beginnen",
+    "Es kann vorübergehend unangenehmer werden. Vorher sagen"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Seite 1",
+     "Das Wolkenbild: Gedanken ziehen vorbei, man muss nicht mitfliegen."
+    ],
+    [
+     "2–6",
+     "Übung 1",
+     "3 Minuten gemeinsam. Anker wählen lassen: Atem, Füße oder Geräusche."
+    ],
+    [
+     "6–8",
+     "Nachfragen",
+     "„Was haben Sie bemerkt?“ Nicht: „Hat es geklappt?“"
+    ],
+    [
+     "8–10",
+     "Seite 4",
+     "Feste Uhrzeit wählen, den ersten Stein ausmalen."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich kann das nicht, ich denke ständig an etwas.“",
+     "Genau das Bemerken ist die Übung."
+    ],
+    [
+     "„Ich war danach gar nicht entspannt.“",
+     "Entspannung ist möglich, aber nicht das Ziel."
+    ],
+    [
+     "„Stillsitzen macht mich verrückt.“",
+     "Im Gehen üben, Augen offen, eine Minute reicht zum Anfang."
+    ],
+    [
+     "„Passt das zu meiner Religion?“",
+     "Es ist Training für die Aufmerksamkeit, kein Gebet und kein Glaube."
+    ]
+   ],
+   "satz": "Zehnmal abgeschweift und zehnmal bemerkt: zehn Wiederholungen.",
+   "bis": "Woche 1 aus dem Trainingsplan: täglich 5 Minuten Atem-Anker. Timer: Website, „Üben“.",
+   "kultur": "Wer mag, nimmt einen vertrauten Anker, zum Beispiel den Duft von Tee oder das Gehen. Beim Schmecken ans Fasten und an Allergien denken.",
+   "belegt": [
+    [
+     "Kleine bis mittlere Wirkung auf Angst: d = 0,38 [0,12–0,64] nach 8 Wochen, 0,22 [0,02–0,43] nach 3–6 Monaten (Übersicht: 47 Studien, N = 3.515).",
+     "Goyal et al. 2014, JAMA Internal Medicine",
+     "https://pubmed.ncbi.nlm.nih.gov/24395196/"
+    ],
+    [
+     "Unerwünschte Wirkungen bei 8,3 % [5–12 %], meist Angst oder gedrückte Stimmung (83 Studien, N = 6.703).",
+     "Farias et al. 2020, Acta Psychiatrica Scandinavica",
+     "https://pubmed.ncbi.nlm.nih.gov/32820538/"
+    ]
+   ],
+   "gruppe": {
+    "titel": "Raus aus dem Autopiloten",
+    "ziel": "Achtsamkeit einmal schmecken und einmal üben, dann eine feste Zeit wählen.",
+    "groesse": "6–12 Personen",
+    "material": [
+     "Blatt Achtsamkeit für alle, Stifte",
+     "Tee, Obst oder etwas zum Riechen",
+     "Uhr mit leisem Ton"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "Füße spüren, drei Atemzüge. „Wo ist mein Kopf gerade: hier, gestern oder morgen?“"
+     ],
+     [
+      "5–12",
+      "Autopilot",
+      "„Was haben Sie heute getan, ohne es zu merken?“ Beispiele sammeln. Seite 1."
+     ],
+     [
+      "12–22",
+      "Sinnes-Pause",
+      "Übung 2 mit Tee oder Obst: ansehen, riechen, fühlen, langsam schmecken. Eine Minute still, dann ein Wort pro Person."
+     ],
+     [
+      "22–32",
+      "Atem-Anker",
+      "Übung 1: 4 Minuten. Vorher sagen: Augen dürfen offen bleiben, Aufhören ist erlaubt. Danach: „Wohin ist die Aufmerksamkeit gewandert?“"
+     ],
+     [
+      "32–40",
+      "Seite 3–4",
+      "Bild mit den Schleifen zeigen: Bemerken ist der Erfolg. Trainingsplan: Uhrzeit und Ort eintragen."
+     ],
+     [
+      "40–46",
+      "Runde",
+      "„Meine fünf Minuten sind …“"
+     ],
+     [
+      "46–50",
+      "Abschluss",
+      "Drei Geräusche im Raum finden. Ersten Stein ausmalen."
+     ]
+    ],
+    "fragen": [
+     "Was war anders als sonst beim Teetrinken?",
+     "Wie haben Sie mit sich gesprochen, als Sie abgeschweift sind?",
+     "Wann am Tag wäre es am leichtesten?"
+    ],
+    "achten": [
+     "Einladen, nicht drängen. In einer neuen Gruppe höchstens 5 Minuten Stille.",
+     "Wird jemand unruhig: Blick in den Raum, Füße, aufstehen und mitgehen dürfen."
+    ],
+    "weiter": "Folgestunde: Üben im Gehen, dann Übung 3 mit einem kleinen Gefühl."
+   }
+  },
+  "gefuehle": {
+   "wozu": "Ein Gefühl genauer benennen und erleben, dass es kommt und geht. Mit Gefühlsrad und Gefühlskurve.",
+   "passt": [
+    "„Ich weiß nicht, was ich fühle“",
+    "Gefühle wegdrücken oder nur Wut kennen",
+    "Depression mit gedämpften Gefühlen"
+   ],
+   "vorsicht": [
+    "Ab Stärke 7 zuerst Skills, dann Gefühle",
+    "Zulassen (Seite 5) nicht allein üben, wenn Trauma-Erinnerungen hochkommen",
+    "Akute Krise: Sicherheit geht vor"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Gefühlsrad",
+     "„Welche Farbe passt gerade?“ Von innen nach außen das genauere Wort suchen."
+    ],
+    [
+     "2–4",
+     "Thermometer",
+     "Wie stark, 0 bis 10? Es geht um Stärke, nicht um gut oder schlecht."
+    ],
+    [
+     "4–7",
+     "Seite 3",
+     "Körper, Gedanken, Handlungsdrang zu diesem einen Gefühl."
+    ],
+    [
+     "7–10",
+     "Seite 5 und 6",
+     "Die Welle zeigen. Beispiel im Tagebuch gemeinsam lesen."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich fühle, dass er mich nicht mag.“",
+     "Das ist ein Gedanke. Welches Gefühl macht er?"
+    ],
+    [
+     "Am Thermometer wird 10 als „sehr gut“ verstanden.",
+     "10 heißt sehr stark. Auch Freude kann eine 10 sein."
+    ],
+    [
+     "„Zulassen heißt alles rauslassen.“",
+     "Den Drang spüren, ihm aber nicht folgen müssen."
+    ],
+    [
+     "„Ich spüre gar nichts.“",
+     "Auch das gilt: Feld „Leere“. Nach dem Körper fragen."
+    ]
+   ],
+   "satz": "Wir suchen nicht das richtige Wort. Nur ein passenderes.",
+   "bis": "Drei Tage lang ein Erlebnis am Tag aufschreiben (Seite 6). Ein Wort reicht.",
+   "kultur": "Viele Sprachen beschreiben Gefühle über den Körper („das Herz ist eng“). Diese Worte übernehmen. Das Rad gibt es im Ratgeber auf Seite 2 in allen 9 Sprachen, das große Einzelblatt bisher auf Deutsch.",
+   "belegt": [
+    [
+     "Gefühle benennen dämpft die Alarmreaktion im Gehirn. Bisher vor allem kleine Laborstudien.",
+     "Lieberman et al. 2007; Kircanski et al. 2012, Psychological Science",
+     ""
+    ],
+    [
+     "Unterdrückte Gedanken kommen oft wieder. Unterdrückte Gefühle spannen den Körper an.",
+     "Abramowitz et al. 2001; Gross 2002",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Welches Gefühl ist das?",
+    "ziel": "Mehr Wörter für Gefühle finden und sie im Körper wiederentdecken.",
+    "groesse": "6–10 Personen",
+    "material": [
+     "Gefühlsrad für alle (oder Ratgeber Seite 2)",
+     "Körperkarte (Seite 3), Buntstifte",
+     "10 Karten mit Gefühlswörtern"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "Rad hinlegen. „Welche Farbe passt zu heute Morgen?“ Nur die Farbe."
+     ],
+     [
+      "5–13",
+      "Rad erklären",
+      "Innen stark, außen leicht. Alle suchen ein genaueres Wort für ihre Farbe."
+     ],
+     [
+      "13–25",
+      "Raten",
+      "Wer möchte, zieht eine Karte und zeigt das Gefühl nur mit Gesicht und Körper. Die anderen suchen das Wort im Rad. Danach: „Woran haben Sie es erkannt?“"
+     ],
+     [
+      "25–36",
+      "Körperkarte",
+      "Ein leichtes Gefühl wählen (höchstens Stärke 5) und die Stellen anmalen. Freiwillig zu zweit zeigen."
+     ],
+     [
+      "36–44",
+      "Die Welle",
+      "Gefühlskurve zeigen. „Wann war Ihre letzte Welle? Was hat sie kleiner gemacht?“"
+     ],
+     [
+      "44–50",
+      "Abschluss",
+      "Ein Wort und eine Zahl für jetzt."
+     ]
+    ],
+    "fragen": [
+     "Welches Gefühl durfte man bei Ihnen zu Hause zeigen, welches eher nicht?",
+     "Was steckt bei Ihnen manchmal unter der Wut?",
+     "Welches Gefühl hätten Sie gern öfter?"
+    ],
+    "achten": [
+     "Leichte Gefühle nehmen, nicht das schlimmste Erlebnis.",
+     "Darstellen und Zeigen ist immer freiwillig. Wie offen man Gefühle zeigt, ist verschieden. Nichts davon ist falsch.",
+     "Körperkarte bleibt privat, wenn jemand das möchte."
+    ],
+    "weiter": "Folgestunde: „Gefühl ist nicht gleich Fakt“ (Seite 4) und Tagebuch-Beispiele."
+   }
+  },
+  "aktivierung": {
+   "wozu": "Den Rückzugskreis erklären und eine sehr kleine Aktivität fest planen.",
+   "passt": [
+    "Depression, Rückzug, Antriebslosigkeit",
+    "nach Krankheit, Trennung, Verlust",
+    "Warten auf einen Therapieplatz"
+   ],
+   "vorsicht": [
+    "Suizidgedanken: zuerst ansprechen",
+    "Bipolare Störung: in (hypo)manischer Phase nicht steigern",
+    "Erschöpfung, die nach Belastung schlimmer wird (ME/CFS, Long Covid): Kräfte einteilen statt steigern"
+   ],
+   "zehn": [
+    [
+     "0–3",
+     "Seite 1",
+     "Den Kreis mit einem eigenen Beispiel durchgehen: „Was haben Sie zuerst weggelassen?“"
+    ],
+    [
+     "3–5",
+     "Seite 2",
+     "Fahrradlicht: Erst treten, dann leuchtet es."
+    ],
+    [
+     "5–9",
+     "Seite 3",
+     "Eine Idee einkreisen. Tag, Uhrzeit, Ort, 5 Minuten. Vorhersage (0–10) eintragen."
+    ],
+    [
+     "9–10",
+     "Absichern",
+     "„Was könnte dazwischenkommen?“ Kleinere Version aufschreiben."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich mache es, wenn ich wieder Lust habe.“",
+     "In der Depression kommt die Lust oft erst hinterher."
+    ],
+    [
+     "„Danach geht es mir ja doch wieder schlecht.“",
+     "Kann sein. Seite 2, die drei Kästchen: Auch 5 % bunt sind mehr als keine."
+    ],
+    [
+     "Der Plan heißt „wieder Sport machen“.",
+     "Halbieren, noch einmal halbieren. 5 Minuten rausgehen reicht."
+    ],
+    [
+     "„Es hat keinen Spaß gemacht, also kein Stein.“",
+     "Der Stein zählt immer. Gemacht ist gemacht."
+    ]
+   ],
+   "satz": "Nicht warten, bis die Lust kommt. Sie kommt oft hinterher.",
+   "bis": "Die eine Aktivität dreimal versuchen, Steine ausmalen (Seite 4), Vorhersage und Wirklichkeit vergleichen.",
+   "kultur": "Ideen wählen, die nichts kosten und auch in der Unterkunft gehen. Beten, für andere kochen oder jemandem helfen zählt genauso.",
+   "belegt": [
+    [
+     "Einzeln angeleitete Aktivierung wirkt stark: g = 0,85 [0,57–1,10] (22 RCTs, N = 819). In den sorgfältigsten Studien etwas weniger: g = 0,56 [0,09–1,03].",
+     "Cuijpers et al. 2023, Psychotherapy Research",
+     "https://doi.org/10.1080/10503307.2023.2197630"
+    ]
+   ],
+   "gruppe": {
+    "titel": "Der erste Stein",
+    "ziel": "Jede Person plant eine Aktivität von 5 Minuten mit Tag und Uhrzeit.",
+    "groesse": "6–10 Personen",
+    "material": [
+     "Blatt Verhaltensaktivierung für alle",
+     "Buntstifte",
+     "Flipchart, Musik"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Wie ist meine Stimmung, 0 bis 10?“ Zahl notieren, nicht erklären."
+     ],
+     [
+      "5–14",
+      "Der Kreis",
+      "„Was lässt man als Erstes weg, wenn es einem schlecht geht?“ Am Flipchart sammeln und in den Kreis von Seite 1 eintragen. Schnee vor der Tür."
+     ],
+     [
+      "14–21",
+      "Versuch",
+      "3 Minuten etwas tun: durch den Raum gehen, Fenster öffnen, dehnen oder ein Lied hören. Stimmung wieder notieren. Gleich geblieben ist auch ein Ergebnis."
+     ],
+     [
+      "21–34",
+      "Seite 3",
+      "Einzeln ankreuzen und planen. Dann zu zweit prüfen: Klein genug? Tag und Uhrzeit da? Hängt es nur von mir ab?"
+     ],
+     [
+      "34–44",
+      "Runde",
+      "„Am … um … mache ich … für … Minuten.“"
+     ],
+     [
+      "44–50",
+      "Abschluss",
+      "Auf Seite 4 den ersten Stein ausmalen. Die Gruppe heute zählt."
+     ]
+    ],
+    "fragen": [
+     "Was hat Ihnen früher gutgetan, auch wenn es heute weit weg ist?",
+     "Was wäre die Zwei-Minuten-Version?",
+     "Wem könnten Sie davon erzählen?"
+    ],
+    "achten": [
+     "Kein Wettbewerb. Duschen kann an einem Tag mehr sein als Joggen an einem anderen.",
+     "Wer nichts findet: Liste von Seite 3 vorlesen und eine Idee ausleihen."
+    ],
+    "weiter": "Folgestunde: Steine zählen, Vorhersage und Wirklichkeit vergleichen, nächste Aktivität."
+   }
+  },
+  "stress": {
+   "wozu": "Stress als Gas und Bremse erklären, zuerst den Auslöser prüfen, dann eine Übung festigen.",
+   "passt": [
+    "Überlastung, Anspannung, Reizbarkeit",
+    "Verspannung, Kopfschmerz, Magenbeschwerden (ärztlich abgeklärt)",
+    "Einstieg in Entspannung"
+   ],
+   "vorsicht": [
+    "Entspannung kann anfangs unruhig machen: kürzer, Augen offen, lieber Bewegung",
+    "Muskelübung: schmerzende oder verletzte Bereiche auslassen",
+    "Lässt sich der Auslöser ändern, reicht Entspannung nicht"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Seite 1",
+     "Gas und Bremse. „Woran merken Sie, dass Sie auf dem Gas stehen?“"
+    ],
+    [
+     "2–5",
+     "Seite 3",
+     "Zwei Fragen: Was stresst mich? Kann ich daran etwas ändern: ja, teilweise, gerade nicht?"
+    ],
+    [
+     "5–8",
+     "4-6-Atmen",
+     "Zwei Minuten gemeinsam (Seite 4). Anspannung vorher und nachher, 0 bis 10."
+    ],
+    [
+     "8–10",
+     "Seite 6",
+     "Übung, Uhrzeit und Ort für diese Woche eintragen."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich muss meinen Stress loswerden.“",
+     "Gesund ist der Wechsel, nicht „nie Stress“."
+    ],
+    [
+     "Es wird tief und kräftig eingeatmet, dann schwindelig.",
+     "Das lange Ausatmen zählt. Leise und klein atmen."
+    ],
+    [
+     "„Einmal gemacht, nichts gemerkt.“",
+     "Wirkung oft erst nach Wochen. In Ruhe üben, dann klappt es im Stress."
+    ],
+    [
+     "Seite 5: mit voller Kraft angespannt.",
+     "Halbe Kraft, 5 Sekunden, dann 20 bis 30 Sekunden nachspüren."
+    ]
+   ],
+   "satz": "Die Feuerwehr übt, wenn es nicht brennt.",
+   "bis": "Jeden Tag 5 Minuten 4-6-Atmen oder Muskelentspannung. Beides gibt es mit Timer auf der Website unter „Üben“.",
+   "kultur": "Behörden, Wohnung, Geld: Vieles lässt sich gerade nicht ändern. Das ist keine falsche Antwort. Sozialdienst und Beratung gehören zur Bremse dazu.",
+   "belegt": [
+    [
+     "Atemübungen senken Stress klein bis mittel: g = −0,35 [−0,55; −0,14] (12 RCTs, N = 785).",
+     "Fincham et al. 2023, Scientific Reports",
+     "https://doi.org/10.1038/s41598-022-27247-y"
+    ],
+    [
+     "Entspannungstraining senkt Angst im mittleren Bereich.",
+     "Manzoni et al. 2008, BMC Psychiatry",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Gas und Bremse",
+    "ziel": "Eigene Stresszeichen kennen, Auslöser sortieren, eine Übung erleben.",
+    "groesse": "6–12 Personen",
+    "material": [
+     "Blatt Stress für alle, Stifte",
+     "Flipchart mit drei Körben",
+     "Handy oder Tablet mit „Üben“ (Website)"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Wie angespannt bin ich, 0 bis 10?“ Zahl notieren."
+     ],
+     [
+      "5–14",
+      "Der Bär",
+      "„Ein Bär kommt. Was macht Ihr Körper?“ Zurufe in zwei Spalten: Gas und Bremse. Seite 1."
+     ],
+     [
+      "14–25",
+      "Drei Körbe",
+      "Auslöser auf Zettel, dann in Körbe: kann ich ändern, teilweise, gerade nicht. Zu einem Zettel aus Korb 1 gemeinsam den ersten Schritt finden (Seite 3)."
+     ],
+     [
+      "25–37",
+      "Übung",
+      "Muskelentspannung, Kurzform: Hände, Schultern, Gesicht, je zweimal (Seite 5, etwa 5 Minuten). Danach Zahl notieren und nachfragen."
+     ],
+     [
+      "37–45",
+      "Seite 6",
+      "Stresszeichen ankreuzen, Übungsplan für die Woche ausfüllen."
+     ],
+     [
+      "45–50",
+      "Abschluss",
+      "Runde: „Meine Bremse diese Woche ist …“"
+     ]
+    ],
+    "fragen": [
+     "Wo im Körper merken Sie Stress zuerst?",
+     "Welche kleine Bremse nutzen Sie schon?",
+     "Was drückt aufs Gas, obwohl gerade nichts passiert?"
+    ],
+    "achten": [
+     "Sitzen statt Liegen, Augen dürfen offen bleiben. Bei Traumafolgen vorher ankündigen, was kommt.",
+     "Wer unruhig wird: aufstehen, gehen, umschauen."
+    ],
+    "weiter": "Folgestunde: Gedanken prüfen (Seite 3) und eine zweite Übung ausprobieren."
+   }
+  },
+  "selbstfuersorge": {
+   "wozu": "Einen kleinen guten Moment am Tag fest einplanen und prüfen, ob die Grundlagen stimmen.",
+   "passt": [
+    "Erschöpfung, viel Sorge für andere",
+    "Eltern, pflegende Angehörige, helfende Berufe",
+    "Vorbereitung auf die Entlassung"
+   ],
+   "vorsicht": [
+    "Fehlen Essen, Trinken, Schlaf oder Medikamente seit Tagen: im Team klären, nicht nur Blatt mitgeben",
+    "Essstörung: Zeile „Essen“ auf Seite 3 nur im Behandlungsplan besprechen",
+    "Nein sagen kann gefährlich sein, wenn zu Hause Gewalt droht: zuerst Sicherheit"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Seite 1",
+     "„Wem schenken Sie den ganzen Tag ein? Was bleibt für Sie?“"
+    ],
+    [
+     "2–4",
+     "Seite 3",
+     "Die Kanne: Wo steht ein Kreuz bei „fehlt“? Zuerst nur eine Sache."
+    ],
+    [
+     "4–7",
+     "Seite 2",
+     "„Was brauchen Sie heute: Ruhe, Wärme, Bewegung, Menschen, Freude?“ Eine Idee wählen."
+    ],
+    [
+     "7–10",
+     "Seite 4",
+     "Einen Satz bilden: „Wenn ich …, dann …“"
+    ]
+   ],
+   "hoert": [
+    [
+     "„Das ist egoistisch.“",
+     "Aus einer leeren Kanne kann niemand einschenken."
+    ],
+    [
+     "„Dafür habe ich keine Zeit und kein Geld.“",
+     "5 Minuten, kostenlos. Zwei Lieder hören zählt."
+    ],
+    [
+     "Die Ideenliste wird abgearbeitet.",
+     "Eine Sache reicht. Lieber klein und oft."
+    ],
+    [
+     "„In der Ruhe werde ich erst recht unruhig.“",
+     "Kommt vor. Dann etwas mit Bewegung oder mit Menschen."
+    ]
+   ],
+   "satz": "Auch Sie bekommen eine Tasse.",
+   "bis": "Sieben Tage lang eine Tasse, direkt nach etwas, das man sowieso tut.",
+   "kultur": "Wo Fürsorge für die Familie an erster Stelle steht, klingt „an sich denken“ fremd. Besser: „Damit Sie weiter für andere da sein können.“ Während des Fastens passen Musik, Handcreme oder ein Spaziergang.",
+   "belegt": [
+    [
+     "Bis etwas zur Gewohnheit wird, dauert es im Mittel 66 Tage, bei manchen viel länger.",
+     "Lally et al. 2010, European Journal of Social Psychology",
+     ""
+    ],
+    [
+     "Wenn-dann-Pläne helfen auch bei psychischen Erkrankungen, Ziele umzusetzen.",
+     "Toli et al. 2016, British Journal of Clinical Psychology",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Teerunde",
+    "ziel": "Jede Person verlässt die Stunde mit einem Wenn-dann-Satz für einen kleinen guten Moment.",
+    "groesse": "5–10 Personen",
+    "material": [
+     "Blatt Selbstfürsorge für alle, Stifte",
+     "Tee oder Wasser, Tassen",
+     "Flipchart"
+    ],
+    "ablauf": [
+     [
+      "0–8",
+      "Ankommen",
+      "Jede Person schenkt der Person neben sich ein. „Wie ist es, etwas eingeschenkt zu bekommen?“"
+     ],
+     [
+      "8–16",
+      "Seite 1",
+      "„Wem schenke ich ein? Was bleibt für mich?“ Drei Gedanken, die oft im Weg stehen: Welcher kommt Ihnen bekannt vor?"
+     ],
+     [
+      "16–25",
+      "Die Kanne",
+      "Seite 3 einzeln ankreuzen. Jede Person wählt eine Sache, mit der sie anfängt."
+     ],
+     [
+      "25–34",
+      "Teeregal",
+      "Gemeinsam Ideen sammeln, die nichts kosten und höchstens 10 Minuten dauern. Seite 2 als Hilfe."
+     ],
+     [
+      "34–44",
+      "Mein Satz",
+      "Seite 4: „Wenn ich nach Hause komme, dann …“ Zu zweit vorlesen: Ist es klein genug? Klappt es auch an einem schweren Tag?"
+     ],
+     [
+      "44–50",
+      "Abschluss",
+      "Jeder Satz einmal in die Runde. Zusammen austrinken."
+     ]
+    ],
+    "fragen": [
+     "Wer hat sich früher gut um Sie gekümmert? Was hat diese Person getan?",
+     "Was würden Sie einer Freundin in Ihrer Lage raten?",
+     "Was darf diese Woche liegen bleiben?"
+    ],
+    "achten": [
+     "Keine Kommentare zu Essen und Gewicht.",
+     "Fastenzeiten vorher erfragen. Dann statt Tee ein Lied oder Handcreme."
+    ],
+    "weiter": "Folgestunde: freundlich Nein sagen üben (Seite 3), mit kurzen Rollenspielen."
+   }
+  },
+  "werte": {
+   "wozu": "Klären, was wichtig ist, und daraus einen Schritt von höchstens 15 Minuten machen.",
+   "passt": [
+    "Orientierung nach einer Krise oder Krankheit",
+    "wertebasierte Aktivierung, ACT",
+    "Entscheidungen, Reha, Entlassung"
+   ],
+   "vorsicht": [
+    "Schwere Depression, akute Krise: Die Lücke zwischen Wunsch und Alltag kann beschämen. Erst kleine Aktivitäten",
+    "Nach Flucht oder Verlust können Werte wie Familie und Heimat schmerzen: Zeit lassen"
+   ],
+   "zehn": [
+    [
+     "0–3",
+     "Seite 1",
+     "In Ruhe ankreuzen lassen, nicht mitreden."
+    ],
+    [
+     "3–5",
+     "Einkreisen",
+     "Höchstens 5. Hilfsfrage: „Was würde Ihnen selbst am meisten fehlen?“"
+    ],
+    [
+     "5–7",
+     "Nachfragen",
+     "Zu einem Wert: „Woran würde ich merken, dass er in Ihrem Alltag vorkommt?“"
+    ],
+    [
+     "7–10",
+     "Seite 3",
+     "Ein Schritt, höchstens 15 Minuten, mit Tag und Uhrzeit."
+    ]
+   ],
+   "hoert": [
+    [
+     "Als Wert steht dort „gesund werden“ oder „Arbeit finden“.",
+     "Das sind Ziele. Der Wert dahinter ist eine Richtung: Gesundheit, Unabhängigkeit, Sinn."
+    ],
+    [
+     "Angekreuzt wird, was man wichtig finden sollte.",
+     "„Und wenn niemand zuschaut?“"
+    ],
+    [
+     "Der Schritt heißt „Meine Tochter ruft mich an“.",
+     "Nur planen, was man selbst tun kann: „Ich rufe sie an.“"
+    ],
+    [
+     "„Bei mir steht überall wenig. Ich habe versagt.“",
+     "Krankheit nimmt Platz weg. Das zeigt, wo es sich lohnt, klein anzufangen."
+    ]
+   ],
+   "satz": "Ein Wert ist eine Himmelsrichtung. Man kommt nie an, aber man kann losgehen.",
+   "bis": "Den einen Schritt tun. Danach der kleine Rückblick auf Seite 4.",
+   "kultur": "Ehre, Glaube oder Respekt vor Älteren stehen gleichberechtigt in der Liste. Nicht bewerten, sondern fragen: „Was heißt das für Sie im Alltag?“",
+   "belegt": [
+    [
+     "Schritt für Schritt mehr zu tun, was wichtig ist, hilft bei Depression (Verhaltensaktivierung).",
+     "Ekers et al. 2014; Lejuez et al. 2011",
+     ""
+    ],
+    [
+     "Die Grundordnung der Werte ist in 49 untersuchten Kulturgruppen ähnlich.",
+     "Schwartz & Cieciuch 2022, Assessment",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Die Fensterbank",
+    "ziel": "Eigene Werte zeigen, andere respektieren, einen kleinen Schritt planen.",
+    "groesse": "6–12 Personen",
+    "material": [
+     "Blatt Werte für alle, Stifte",
+     "Klebezettel",
+     "Flipchart mit gemalter Fensterbank"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Was ist mir heute schon gelungen, auch etwas Kleines?“"
+     ],
+     [
+      "5–16",
+      "Seite 1",
+      "Einzeln ankreuzen, höchstens 5 einkreisen. Leise Musik."
+     ],
+     [
+      "16–25",
+      "Fensterbank",
+      "Je Person ein Wert auf einen Zettel, ohne Kommentar aufkleben. Dann gemeinsam schauen: „Was kommt oft vor? Was überrascht?“"
+     ],
+     [
+      "25–32",
+      "Seite 2",
+      "Auf die Töpfe schreiben und ankreuzen: wenig, etwas, viel."
+     ],
+     [
+      "32–43",
+      "Mein Schritt",
+      "Seite 3. Zu zweit prüfen: Hängt es nur von mir ab? Dauert es höchstens 15 Minuten? Steht ein Tag da?"
+     ],
+     [
+      "43–50",
+      "Abschluss",
+      "Runde: „Mein Wert ist … Mein Schritt ist …“"
+     ]
+    ],
+    "fragen": [
+     "Von wem haben Sie diesen Wert gelernt?",
+     "Wann haben Sie ihn zuletzt gelebt, auch nur kurz?",
+     "Welche zwei Werte streiten sich bei Ihnen manchmal?"
+    ],
+    "achten": [
+     "Keine Diskussion, welche Werte richtig sind. Politik und Religion nur als eigener Wert, nicht als Debatte.",
+     "Keine Spiele, bei denen Werte abgegeben werden müssen. Wer viel verloren hat, erlebt das nicht als Spiel."
+    ],
+    "weiter": "Folgestunde: Hindernisse (Seite 4) und was tun, wenn zwei Werte sich widersprechen (Seite 2)."
+   }
+  },
+  "lebenslinie": {
+   "wozu": "Prägende Ereignisse auf einen Blick, schöne und schwere, als Grundlage für das Gespräch.",
+   "passt": [
+    "Kennenlernen, Anamnese, Biografiearbeit",
+    "Beginn einer Therapie",
+    "Vorbereitung auf narrative Verfahren (NET)"
+   ],
+   "vorsicht": [
+    "Bei Trauma nicht als Hausaufgabe mitgeben, sondern gemeinsam beginnen",
+    "Akute Krise, Suizidgedanken, starke Dissoziation: verschieben",
+    "Nur Stichworte, keine Einzelheiten schwerer Erlebnisse"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Beispiel",
+     "Oben Schönes, unten Schweres. „Sie entscheiden, was auf die Linie kommt.“"
+    ],
+    [
+     "2–4",
+     "Anfang",
+     "Geburt und heute eintragen."
+    ],
+    [
+     "4–7",
+     "Kreuze",
+     "Zuerst zwei schöne Ereignisse, dann höchstens ein mittelschweres."
+    ],
+    [
+     "7–9",
+     "Kraftquellen",
+     "„Wer oder was hat Ihnen damals geholfen?“ Dazuschreiben."
+    ],
+    [
+     "9–10",
+     "Schluss",
+     "Mit einem guten Ereignis enden, dann zurück in den Raum."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Ich muss alles aufschreiben.“",
+     "Fünf bis zehn Kreuze reichen."
+    ],
+    [
+     "„Ich weiß die Jahre nicht mehr.“",
+     "Ungefähr genügt: vor der Schule, als ich klein war."
+    ],
+    [
+     "Es stehen nur schwere Ereignisse da.",
+     "Gezielt fragen: Wann haben Sie zuletzt gelacht? Wer war auf Ihrer Seite?"
+    ]
+   ],
+   "satz": "Sie entscheiden, was auf die Linie kommt.",
+   "bis": "Zu Hause nur schöne Ereignisse ergänzen. Schwere gemeinsam.",
+   "kultur": "Schreiben fällt schwer? Symbole, Farben oder die eigene Sprache reichen. Im Asylverfahren gilt: Das Blatt ist eine Therapiehilfe, kein Protokoll. Lücken und ungenaue Daten sind normal. Nicht ohne Absprache weitergeben.",
+   "belegt": [
+    [
+     "Die Lebenslinie stammt aus der Narrativen Expositionstherapie. Dort ist sie der Einstieg. Die Wirkung kommt vom begleiteten Erzählen, nicht vom Blatt.",
+     "Schauer, Neuner & Elbert 2011",
+     ""
+    ],
+    [
+     "Bei PTBS ist traumafokussierte Psychotherapie erste Wahl.",
+     "S3-Leitlinie PTBS 2026",
+     ""
+    ]
+   ],
+   "gruppe": {
+    "titel": "Meine guten Stationen",
+    "ziel": "Drei bis fünf stärkende Ereignisse sammeln. Schweres bleibt im Einzelgespräch.",
+    "groesse": "4–8 Personen",
+    "material": [
+     "Blatt Lebenslinie für alle",
+     "Stifte, Klebepunkte"
+    ],
+    "ablauf": [
+     [
+      "0–5",
+      "Ankommen",
+      "„Ein Geruch oder ein Lied, das ich mag.“"
+     ],
+     [
+      "5–12",
+      "Regel erklären",
+      "Heute sammeln wir nur Gutes und Stärkendes: Menschen, Orte, Gelungenes, Feste. Schwere Erlebnisse gehören ins Einzelgespräch."
+     ],
+     [
+      "12–27",
+      "Meine Linie",
+      "Einzeln 3–5 gute Stationen eintragen. Hilfen: Wer hat an Sie geglaubt? Worauf sind Sie stolz? Wo haben Sie sich wohlgefühlt?"
+     ],
+     [
+      "27–40",
+      "Zu zweit",
+      "Eine Station erzählen. Die andere Person fragt: „Was haben Sie dazu beigetragen?“ Dann wechseln."
+     ],
+     [
+      "40–46",
+      "Runde",
+      "Ein Wort: Welche Stärke habe ich heute wiederentdeckt?"
+     ],
+     [
+      "46–50",
+      "Abschluss",
+      "Füße spüren, drei Dinge im Raum nennen, heutiges Datum sagen."
+     ]
+    ],
+    "fragen": [
+     "Wer würde sich freuen, dass Sie das erzählen?",
+     "Was davon können Sie heute noch gebrauchen?"
+    ],
+    "achten": [
+     "Rutscht jemand in ein schweres Erlebnis: freundlich stoppen. „Das ist wichtig und gehört in Ihr Einzelgespräch. Wir kommen jetzt in diesen Raum zurück.“",
+     "Wem gar nichts Gutes einfällt: nicht drängen, kleine Dinge gelten (ein Tee, ein Tier, ein Mensch)."
+    ],
+    "weiter": "Einzeln weiterarbeiten: schwere Ereignisse nur begleitet."
+   }
+  }
+ },
+ "weg": {
+  "themen": {
+   "schlaf": [
+    "Schlafprobleme",
+    [
+     [
+      "schlaf",
+      1,
+      "Mit den Punkten mit rotem Zeichen anfangen."
+     ],
+     [
+      "gruebeln",
+      2,
+      "Wenn Gedanken wach halten: Grübelzeit am Tag."
+     ],
+     [
+      "stress",
+      5,
+      "Muskelentspannung für den Abend."
+     ]
+    ]
+   ],
+   "gruebeln": [
+    "Grübeln, Sorgen",
+    [
+     [
+      "gruebeln",
+      2,
+      "Zwei Tipps reichen: parken und Grübelzeit."
+     ],
+     [
+      "achtsamkeit",
+      3,
+      "Bemerken statt wegdrücken üben."
+     ],
+     [
+      "aktivierung",
+      3,
+      "Etwas tun unterbricht die Schleife."
+     ]
+    ]
+   ],
+   "angst": [
+    "Angst, Panik",
+    [
+     [
+      "angst",
+      2,
+      "Teufelskreis mit eigenem Beispiel."
+     ],
+     [
+      "skills",
+      3,
+      "Zum Dableiben, nicht zum Weglaufen."
+     ],
+     [
+      "stress",
+      4,
+      "Atmen als tägliche Übung, nicht als Rettungsanker."
+     ]
+    ]
+   ],
+   "depression": [
+    "Niedergeschlagen, Rückzug",
+    [
+     [
+      "aktivierung",
+      1,
+      "Kreis verstehen, dann eine 5-Minuten-Aktivität."
+     ],
+     [
+      "schlaf",
+      2,
+      "Feste Aufstehzeit gibt dem Tag Halt."
+     ],
+     [
+      "werte",
+      1,
+      "Sobald etwas Kraft da ist: Wofür lohnt es sich?"
+     ]
+    ]
+   ],
+   "anspannung": [
+    "Hohe Anspannung, Impulse",
+    [
+     [
+      "skills",
+      1,
+      "Zahl 0–10, dann der passende Skill."
+     ],
+     [
+      "gefuehlskurve",
+      1,
+      "Erst der Skill, dann das Gefühl."
+     ],
+     [
+      "stress",
+      4,
+      "Ruhig atmen als tägliche Grundlage."
+     ]
+    ]
+   ],
+   "wut": [
+    "Wut, Gereiztheit",
+    [
+     [
+      "skills",
+      2,
+      "Zeit gewinnen, runterfahren statt Dampf ablassen."
+     ],
+     [
+      "gefuehle",
+      3,
+      "Was liegt unter der Wut?"
+     ],
+     [
+      "stress",
+      3,
+      "Was drückt gerade aufs Gas?"
+     ]
+    ]
+   ],
+   "gefuehle": [
+    "Gefühle schwer benennbar",
+    [
+     [
+      "gefuehlsrad",
+      1,
+      "Farbe wählen, dann das genauere Wort."
+     ],
+     [
+      "gefuehle",
+      3,
+      "Körper, Gedanken und Drang."
+     ],
+     [
+      "gefuehlskurve",
+      1,
+      "Gefühle kommen und gehen."
+     ]
+    ]
+   ],
+   "stress": [
+    "Stress, Überlastung",
+    [
+     [
+      "stress",
+      3,
+      "Zuerst der Auslöser, dann die Bremse."
+     ],
+     [
+      "selbstfuersorge",
+      4,
+      "Ein kleiner fester Moment am Tag."
+     ],
+     [
+      "gruebeln",
+      2,
+      "Wenn der Feierabend im Kopf nicht ankommt."
+     ]
+    ]
+   ],
+   "erschoepfung": [
+    "Erschöpft, sorgt nur für andere",
+    [
+     [
+      "selbstfuersorge",
+      1,
+      "Auch ich bekomme eine Tasse."
+     ],
+     [
+      "stress",
+      3,
+      "Was lässt sich abgeben oder ändern?"
+     ],
+     [
+      "werte",
+      2,
+      "Wofür soll die Kraft reichen?"
+     ]
+    ]
+   ],
+   "sucht": [
+    "Suchtdruck",
+    [
+     [
+      "skills",
+      2,
+      "Den Drang wie eine Welle beobachten."
+     ],
+     [
+      "gefuehlskurve",
+      1,
+      "Die Welle als Bild."
+     ],
+     [
+      "aktivierung",
+      3,
+      "Etwas Eigenes für die leeren Stunden."
+     ]
+    ]
+   ],
+   "schmerz": [
+    "Schmerzen",
+    [
+     [
+      "skills",
+      2,
+      "Besser aushalten, nicht wegmachen."
+     ],
+     [
+      "stress",
+      5,
+      "Locker lassen, schmerzende Bereiche auslassen."
+     ],
+     [
+      "aktivierung",
+      3,
+      "Kleine Schritte mit Pausen."
+     ]
+    ]
+   ],
+   "sinn": [
+    "Orientierung, Sinn",
+    [
+     [
+      "werte",
+      1,
+      "Was ist mir wichtig?"
+     ],
+     [
+      "lebenslinie",
+      1,
+      "Was hat mich geprägt, was getragen?"
+     ],
+     [
+      "aktivierung",
+      3,
+      "Vom Wert zum ersten Schritt."
+     ]
+    ]
+   ],
+   "biografie": [
+    "Kennenlernen, Biografie",
+    [
+     [
+      "lebenslinie",
+      1,
+      "Überblick in Stichworten."
+     ],
+     [
+      "werte",
+      1,
+      "Was ist dieser Person wichtig?"
+     ],
+     [
+      "gefuehlsrad",
+      1,
+      "Gemeinsame Wörter für Gefühle."
+     ]
+    ]
+   ],
+   "trauma": [
+    "Traumafolgen",
+    [
+     [
+      "trauma",
+      1,
+      "Verstehen, was im Kopf und Körper passiert."
+     ],
+     [
+      "skills",
+      3,
+      "Sinne und Körper: zurück ins Hier und Jetzt."
+     ],
+     [
+      "schlaf",
+      1,
+      "Schlaf ist oft die erste gemeinsame Baustelle."
+     ]
+    ]
+   ]
+  },
+  "rahmen": {
+   "einzel": [
+    "Einzeln",
+    "10-Minuten-Ablauf"
+   ],
+   "gruppe": [
+    "Gruppe",
+    "50-Minuten-Stunde"
+   ],
+   "mit": [
+    "Nur mitgeben",
+    "Was allein geht"
+   ]
+  },
+  "mit": {
+   "schlaf": "Ja. Vorher Aufstehzeit gemeinsam festlegen.",
+   "gruebeln": "Seite 1 und 2 ja. Seite 3 und 4 erst nach einem Durchgang zu zweit.",
+   "skills": "Ja. Einen Skill vorher einmal zusammen üben.",
+   "angst": "Seite 1 bis 3 und 5 ja. Seite 4 und 6 nur gemeinsam planen.",
+   "achtsamkeit": "Ja. Nicht bei akuter Krise oder Psychose.",
+   "gefuehle": "Seite 1 bis 4 und 6 ja. Seite 5 lieber gemeinsam.",
+   "gefuehlsrad": "Ja, für den Kühlschrank.",
+   "gefuehlskurve": "Ja, reines Infoblatt.",
+   "aktivierung": "Ja. Den ersten Plan auf Seite 3 zusammen machen.",
+   "stress": "Ja.",
+   "selbstfuersorge": "Ja.",
+   "werte": "Ja. Den Schritt auf Seite 3 kurz nachbesprechen.",
+   "lebenslinie": "Eher nein. Gemeinsam beginnen, zu Hause nur Schönes ergänzen.",
+   "trauma": "Nur nach einem Gespräch darüber."
+  },
+  "eine": {
+   "schlaf": 1,
+   "gruebeln": 2,
+   "skills": 3,
+   "angst": 2,
+   "achtsamkeit": 3,
+   "gefuehle": 2,
+   "gefuehlsrad": 1,
+   "gefuehlskurve": 1,
+   "aktivierung": 3,
+   "stress": 4,
+   "selbstfuersorge": 4,
+   "werte": 3,
+   "lebenslinie": 1,
+   "trauma": 1
+  },
+  "besonders": {
+   "lesen": [
+    "Lesen oder Deutsch fällt schwer",
+    {}
+   ],
+   "konz": [
+    "Wenig Konzentration",
+    {}
+   ],
+   "trauma": [
+    "Traumafolgen, Dissoziation",
+    {
+     "achtsamkeit": "Augen offen, Anker außen (Füße, Geräusche), kurz halten.",
+     "stress": "Im Sitzen, Augen offen, jeden Schritt vorher ankündigen.",
+     "gruebeln": "„Zu Ende denken“ (Seite 4) nicht allein.",
+     "lebenslinie": "Nicht mitgeben. Gemeinsam beginnen, nur Stichworte.",
+     "gefuehle": "„Zulassen“ (Seite 5) nur begleitet.",
+     "angst": "Bei PTBS traumafokussiert behandeln, dieses Blatt nur zum Verstehen.",
+     "schlaf": "Albträume brauchen ein eigenes Vorgehen."
+    }
+   ],
+   "psychose": [
+    "Psychotisches Erleben",
+    {
+     "achtsamkeit": "Nicht in der akuten Phase. Sonst sehr kurz, Augen offen, Anker außen.",
+     "schlaf": "Bettzeit nicht verkürzen ohne Absprache.",
+     "gruebeln": "Seite 4 nur gemeinsam.",
+     "angst": "Zuerst klären: Angst oder Wahn?",
+     "lebenslinie": "Erst in stabiler Phase."
+    }
+   ],
+   "bipolar": [
+    "Bipolare Störung",
+    {
+     "schlaf": "Bettzeit nicht verkürzen: Schlafmangel kann eine Manie auslösen.",
+     "aktivierung": "In (hypo)manischer Phase nicht steigern."
+    }
+   ],
+   "koerper": [
+    "Herz, Lunge, Epilepsie, Schwangerschaft",
+    {
+     "angst": "Körperübungen (Seite 6) nur nach ärztlicher Freigabe.",
+     "skills": "Sanfte Skills, kein Auspowern ohne Freigabe.",
+     "stress": "Ruhig und klein atmen, Muskeln nur leicht anspannen.",
+     "schlaf": "Epilepsie: Bettzeit nicht verkürzen."
+    }
+   ],
+   "suizid": [
+    "Suizidgedanken",
+    {}
+   ]
+  },
+  "krise": {
+   "t": "Zuerst: Suizidalität klären",
+   "p": "Offen nachfragen, Risiko einschätzen, Sicherheitsplan machen, Team einbeziehen. Kein Blatt ersetzt das. Danach kann ein Blatt das Gespräch ergänzen."
+  }
+ }
+}

@@ -410,6 +410,60 @@ QR_ICON = '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" wid
 QR_BILD = svg(QR_ICON).replace('<svg ', '<svg width="32" height="32" ')
 
 
+# ---- Spickzettel, Gruppenstunden und Wegweiser für Behandelnde: nur Deutsch, /fachleute/<slug>/ und /fachleute/wegweiser/. Texte: data/fachleute.json, A4-PDF: tools/spickzettel/
+FACH = json.loads((ROOT / "data/fachleute.json").read_text(encoding="utf-8"))
+FI = {"ja": UI_ICONS["ok"], "acht": '<path d="M12 3.5L22 20.5H2z"/><path d="M12 10v5M12 17.8v.01"/>', "haus": '<path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/>', "welt": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+      "frage": '<path d="M5 4h14v11h-7l-5 5v-5H5z"/>', "weiter": '<path d="M5 12h14M13 6l6 6-6 6"/>', "box": '<path d="M4 8h16v12H4zM3 4h18v4H3zM10 12h4"/>', "zettel": '<path d="M7 4H5v17h14V4h-2M8 2.5h8v4H8zM8.5 11.5h7M8.5 15.5h5"/>'}
+
+
+def fach_seite(rel, titel, body, kopf, farbe, beschr, bild, fuss="", js=""):
+    """Seite unter /fachleute/ mit eigenem Aussehen (assets/fach.css)"""
+    v = stempel("assets/fach.css", "assets/fach.js"); up = "../../"
+    s = page("de", f'{titel} – {D["brand"]}', body, 2, beschr, js.replace("@@V", v), bild=bild, pfad=rel, kopf=kopf, fuss=fuss)
+    write(f"{rel}index.html", s.replace("</head>", f'<link rel="stylesheet" href="{up}assets/fach.css?v={v}">\n</head>', 1).replace("<body>", f'<body style="--c:{farbe}">', 1))
+
+
+def build_fachleute():
+    li = lambda L_: "<ul>" + "".join(f"<li>{e(a)}</li>" for a in L_) + "</ul>"
+    kt = lambda ic, h, inhalt, rot="": f'<div class="fk{rot}"><h3>{svg(FI[ic], 2.2)}{h}</h3>{inhalt}</div>'
+    beleg = lambda B: '<ul class="fb">' + "".join(f'<li>{e(a)}<em>' + (f'<a href="{e(u)}" target="_blank" rel="noopener">{e(q)}</a>' if u else e(q)) + "</em></li>" for a, q, u in B) + "</ul>"
+    for s in SHEETS:
+        slug = s["slug"]; x = FACH["spick"].get(slug)
+        if not x:
+            continue
+        g = x["gruppe"]; t = s["title"]["de"]; pdf = f"../../pdf/fachleute/{slug}.pdf"; dauer = [int(a.split("–")[1]) - int(a.split("–")[0]) for a, *_ in g["ablauf"]]
+        body = (f'<div class="fa"><nav class="fsp"><a href="#zehn">In 10 Minuten</a><a href="#gruppe">Gruppenstunde</a></nav>'
+                f'<h2 id="zehn">In 10 Minuten</h2><ul class="fz">' + "".join(f"<li><i>{a}</i><b>{e(b)}</b>{e(w)}</li>" for a, b, w in x["zehn"]) + f'</ul><p class="fs">„{e(x["satz"])}“</p>'
+                f'<div class="f2">{kt("ja", "Passt gut bei", li(x["passt"]))}{kt("acht", "Vorsicht", li(x["vorsicht"]), " rot")}</div>'
+                '<h2>Das kommt oft vor</h2><div class="fh">' + "".join(f"<div><b>{e(a)}</b><p>{svg(FI['weiter'], 2.4)}{e(b)}</p></div>" for a, b in x["hoert"]) + "</div>"
+                f'<div class="f2">{kt("haus", "Bis zum nächsten Mal", f"<p>{e(x['bis'])}</p>")}{kt("welt", "Sprache und Kultur", f"<p>{e(x['kultur'])}</p>")}</div>'
+                f'<h2>Was ist belegt?</h2>{beleg(x["belegt"])}'
+                f'<section class="fgr" id="gruppe"><small>Gruppenstunde · 50 Minuten</small><h2>{e(g["titel"])}</h2><p>{e(g["ziel"])}</p>'
+                f'<div class="f2">{kt("box", "Gruppe und Material", f"<p>{e(g['groesse'])}</p>" + li(g["material"]))}{kt("frage", "Zu Beginn sagen", li(FACH["allgemein"]["regeln"]))}</div>'
+                '<div class="fba" aria-hidden="true">' + "".join(f'<span style="flex:{n}">{i}</span>' for i, n in enumerate(dauer, 1)) + '</div><div class="fsk"><span>0 Min.</span><span>50 Min.</span></div><ul class="fg">'
+                + "".join(f"<li><i>{i}</i><u>{a} Min.</u><b>{e(b)}</b>{e(w)}</li>" for i, (a, b, w) in enumerate(g["ablauf"], 1)) + "</ul>"
+                f'<div class="f2">{kt("frage", "Fragen für die Runde", li(g["fragen"]))}{kt("acht", "Worauf achten", li(g["achten"]), " rot")}</div>'
+                f'{kt("weiter", "So geht es weiter", "<p>" + e(re.sub("^Folgestunde: ", "", g["weiter"])) + "</p>")}</section><p class="note">{e(FACH["allgemein"]["hinweis"])}</p></div>')
+        url = f"{BASE}/fachleute/{slug}/"
+        fuss = (f'<div class="act"><div class="wrap"><a class="b p" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}Drucken (A4)</a><a class="b" href="../../de/{slug}/">{svg(UI_ICONS["lupe"], 2)}Blatt</a>'
+                f'<button class="b" type="button" data-share="{url}" data-title="Spickzettel {e(t)} – {e(D["brand"])}" data-copied="{e(UI["de"]["copied"])}">{svg(UI_ICONS["share"], 2)}{e(UI["de"]["share"])}</button></div></div>')
+        fach_seite(f"fachleute/{slug}/", f"Spickzettel {t}", body, kopfbild(f"{slug}-w", t, x["wozu"], "Für Behandelnde", "../", "../../"), s["band"], f'Spickzettel und fertige Gruppenstunde zum Blatt {t}, für Behandelnde.', slug, fuss)
+    # Wegweiser
+    W = FACH["weg"]; da = {s["slug"] for s in SHEETS}
+    themen = {k: [n, [b for b in B if b[0] in da]] for k, (n, B) in W["themen"].items()}
+    chip = lambda a, k, n: f'<button type="button" class="c" data-{a}="{k}" aria-pressed="false">{e(n)}</button>'
+    body = (f'<div class="fa wf"><section><h2 tabindex="-1" id="f1">Worum geht es?</h2><p class="hi2">Bis zu drei Themen antippen.</p><div class="wch">{"".join(chip("t", k, v[0]) for k, v in themen.items())}</div></section>'
+            f'<section><h2>In welchem Rahmen?</h2><div class="w3">' + "".join(f'<button type="button" data-r="{k}" aria-pressed="false">{e(v[0])}</button>' for k, v in W["rahmen"].items()) + "</div></section>"
+            f'<section><h2>Etwas zu beachten?</h2><div class="wch">{"".join(chip("b", k, v[0]) for k, v in W["besonders"].items())}</div></section>'
+            '<section><h2><label for="wsp">Sprache der Person</label></h2><select id="wsp">' + "".join(f'<option value="{l["code"]}">{e(l["name"])}</option>' for l in LANGS) + "</select></section>"
+            f'<section id="erg" hidden aria-live="polite"><h2 tabindex="-1">Das passt</h2><div class="we2"></div><button class="pill sv" type="button" data-neu="1" style="margin-top:18px">Neu auswählen</button></section></div><p class="note">{e(FACH["allgemein"]["hinweis"])} Nichts wird gespeichert.</p>')
+    dat = {"themen": themen, "mit": W["mit"], "eine": W["eine"], "besonders": {k: v[1] for k, v in W["besonders"].items()}, "krise": W["krise"], "titel": {s["slug"]: s["title"]["de"] for s in SHEETS},
+           "da": {s["slug"]: [l["code"] for l in LANGS if has_pdf(s["slug"], l["code"])] for s in SHEETS}, "text": {s["slug"]: [l["code"] for l in LANGS if lesen_da(s["slug"], l["code"])] for s in SHEETS}, "sp": {l["code"]: l["name"] for l in LANGS},
+           "spick": {s["slug"]: s["slug"] if s["slug"] in FACH["spick"] else "gefuehle" for s in SHEETS if s["slug"] in FACH["spick"] or s["slug"].startswith("gefuehls")}, "i": {"a": svg(FI["acht"], 2.2), "w": svg(FI["weiter"], 2.4)}}
+    fach_seite("fachleute/wegweiser/", "Wegweiser für Behandelnde", body, kopfbild("wegweiser-w", "Welches Blatt passt?", "Thema und Rahmen antippen, dann erscheinen Blatt, Seite und Spickzettel.", "Für Behandelnde", "../", "../../"), "#2C6A35",
+               "Wegweiser für Behandelnde: Thema und Rahmen wählen, passendes Blatt mit Spickzettel und Gruppenstunde finden.", "wegweiser", js=f'<script>window.KA_FACH={json.dumps(dat, ensure_ascii=False)}</script><script src="../../assets/fach.js?v=@@V" defer></script>')
+
+
 def build_pro():
     files = []
     for s in SHEETS:
@@ -425,13 +479,19 @@ def build_pro():
             files.append({"s": "qr-uebersicht", "l": l["code"], "size": p.stat().st_size,
                           "path": f'pdf/qr-uebersicht/{l["code"]}.pdf',
                           "name": f'{D["brand"]}/QR-Uebersicht/{D["brand"]}_QR-Uebersicht_{l["file"]}.pdf'})
+    for s in SHEETS:
+        p = ROOT / "pdf/fachleute" / f'{s["slug"]}.pdf'
+        if p.exists() and s["slug"] in FACH["spick"]:
+            files.append({"s": "spickzettel", "l": "de", "size": p.stat().st_size, "path": f'pdf/fachleute/{s["slug"]}.pdf', "name": f'{D["brand"]}/Spickzettel/{D["brand"]}_Spickzettel_{s["file"]}.pdf'})
     have_s = {f["s"] for f in files}; have_l = {f["l"] for f in files}
     sheets = "".join(
         f'<label class="opt" style="--c:{s["color"]}"><input type="checkbox" name="s" value="{s["slug"]}" checked>'
         f'<img src="../assets/bilder/{s["slug"]}-k.webp" alt="" width="960" height="672"><span>{e(s["title"]["de"])}</span></label>'
         for s in SHEETS if s["slug"] in have_s) + (
         '<label class="opt"><input type="checkbox" name="s" value="qr-uebersicht" checked>'
-        f'{QR_BILD}<span>QR-Übersicht (A4)</span></label>' if "qr-uebersicht" in have_s else "")
+        f'{QR_BILD}<span>QR-Übersicht (A4)</span></label>' if "qr-uebersicht" in have_s else "") + (
+        '<label class="opt"><input type="checkbox" name="s" value="spickzettel" checked>'
+        f'{svg(FI["zettel"]).replace("<svg ", '<svg width="32" height="32" ')}<span>Spickzettel (Deutsch)</span></label>' if "spickzettel" in have_s else "")
     langs = "".join(
         f'<label class="opt"><input type="checkbox" name="l" value="{l["code"]}" checked>'
         f'<span lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}</span></label>'
@@ -439,8 +499,20 @@ def build_pro():
     qrlinks = "".join(
         f'<a class="chip" href="../pdf/qr-uebersicht/{l["code"]}.pdf" lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}</a>'
         for l in LANGS if (ROOT / "pdf" / "qr-uebersicht" / f'{l["code"]}.pdf').exists())
+    spick = "".join(f'<a class="t" href="{s["slug"]}/"><span><img src="../assets/bilder/{s["slug"]}-k.webp" alt="" width="960" height="672"{" loading=lazy" if i > 3 else ""}></span><h3>{e(s["title"]["de"])}</h3><p>Gruppe: {e(FACH["spick"][s["slug"]]["gruppe"]["titel"])}</p></a>'
+                    for i, s in enumerate(s for s in SHEETS if s["slug"] in FACH["spick"]))
+    AL = FACH["allgemein"]
     body = f"""<h1>Für Behandelnde</h1>
-<p class="lead">Alle Infoblätter gebündelt als ZIP – zum Ausdrucken, für die Gruppe oder fürs Klinik-Laufwerk. Kostenlos, ohne Anmeldung.</p>
+<p class="lead">Passendes Blatt finden, in 10 Minuten einführen, fertige Gruppenstunden nutzen, alles ausdrucken. Kostenlos, ohne Anmeldung.</p>
+<div class="fa" style="--c:#1D1B2F">
+<a class="fw" href="wegweiser/"><img src="../assets/bilder/wegweiser-k.webp" alt="" width="960" height="672"><span><b>Welches Blatt passt?</b>Thema und Rahmen antippen, zum Beispiel „Grübeln“ und „Gruppe“.</span></a>
+<h2>Spickzettel und Gruppenstunden</h2>
+<p>Zu jedem Blatt: Ablauf in 10 Minuten, typische Missverständnisse, wann es nicht passt, und eine fertige Stunde mit 50 Minuten. Als Seite fürs Handy und als A4 zum Ausdrucken.</p>
+<div class="fo">{spick}</div>
+<details><summary>Tipps für jede Gruppenstunde</summary><div><ul>{"".join(f"<li><b>{e(a)}:</b> {e(b)}</li>" for a, b in AL["tipps"])}</ul><ul class="fb">{"".join(f'<li>{e(a)}<em><a href="{e(u)}" target="_blank" rel="noopener">{e(q)}</a></em></li>' for a, q, u in AL["belegt"])}</ul><p class="note" style="margin:0">{e(AL["hinweis"])}</p></div></details>
+</div>
+<h2 id="zip" style="font-size:1.55rem;font-weight:800;margin-top:44px">Alles herunterladen</h2>
+<p>Alle Infoblätter gebündelt als ZIP: zum Ausdrucken, für die Gruppe oder fürs Klinik-Laufwerk.</p>
 <div class="chips" style="margin-bottom:8px">
 <button type="button" class="chip" data-preset="all">Alles</button>
 <button type="button" class="chip" data-preset="de">Nur Deutsch</button>
@@ -463,7 +535,7 @@ def build_pro():
 <script>window.KK_FILES={data};window.KK_LANGFILE={json.dumps({l["code"]: l["file"] for l in LANGS})};</script>
 <script src="../assets/bundle.js" defer></script>"""
     write("fachleute/index.html", page("de", f'Für Behandelnde – {D["brand"]}', f'<div class="text">{body}</div>', 1,
-          "Alle Infoblätter von KopfAtlas gebündelt als ZIP herunterladen.", extra))
+          "Wegweiser, Spickzettel, fertige Gruppenstunden und alle Infoblätter von KopfAtlas als ZIP.", extra).replace("</head>", f'<link rel="stylesheet" href="../assets/fach.css?v={stempel("assets/fach.css", "assets/fach.js")}">\n</head>', 1))
 
 
 def build_offline():
@@ -519,6 +591,7 @@ def main():
         build_ueben(l["code"]); build_quiz(l["code"]); build_wegweiser(l["code"])
         for s in SHEETS:
             build_sheet(s, l["code"]); build_lesen(s, l["code"])
+    build_fachleute()
     build_pro()
     build_offline()
     for slug in ("impressum", "datenschutz"):
