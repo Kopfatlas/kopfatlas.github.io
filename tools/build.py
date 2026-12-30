@@ -286,6 +286,8 @@ def build_lesen(s, lang):
     t = re.sub(r"@@BILD\|(\d+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)@@", bild, t)
     t = re.sub(r"@@SEITE\|(\d+)@@", lambda m: f'<small>{e(ui["page"].format(n=m[1], m=len(S)))}</small>' if len(S) > 1 else "", t)
     t = re.sub(r"@@AUS\|(\d+)@@", lambda m: f'<div class="au"><p>{e(ui["txt_aus"])}</p><a class="pill" href="../#seite-{m[1]}">{svg(UI_ICONS["lupe"], 2)}{e(ui["txt_seite"])}</a><a class="pill" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}{e(ui["print"])}</a></div>', t)
+    # Hilfenummern antippbar und nie umbrechen
+    t = re.sub(r"<b>(112|110|116 ?\d{3}|0[\d ]{8,})</b>", lambda m: f'<a class="tel" dir="ltr" href="tel:{m[1].replace(" ", "")}">{m[1]}</a>', t)
     t = t.replace("@@WICHTIG@@", e(ui["txt_wichtig"])).replace("@@BSP@@", e(ui["txt_bsp"]))
     assert "@@" not in t, (slug, lang)
     kap = re.findall(r'<section class="ls" id="s(\d+)">.*?<h2>(.*?)</h2>', t, re.S)
