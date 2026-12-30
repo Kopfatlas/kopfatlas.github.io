@@ -249,14 +249,12 @@ def build_wegweiser(lang):
     haken = svg(UI_ICONS["ok"], 3)
     opt = "".join(f'<button type="button" data-o="{k}" aria-pressed="false"><img src="{up}assets/bilder/{ziele[k]["b"][0][0]}-k.webp" alt="" width="960" height="672"{" loading=lazy" if i > 5 else ""}><span>{e(t)}</span>{haken}</button>' for i, (k, t) in enumerate((k, t) for k, t in T["o"].items() if k in ziele))
     opt += f'<button type="button" class="kr" data-o="krise" aria-pressed="false"><i>112</i><span>{e(T["o"]["krise"])}</span>{haken}</button>'
-    akku = lambda n: "<i>" + "".join(f'<b{" class=an" if j <= n else ""}></b>' for j in range(3)) + "</i>"
-    kraft = "".join(f'<button type="button" data-k="{i}" aria-pressed="false">{akku(i)}{e(t)}</button>' for i, t in enumerate(T["k"]))
     body = (f'<div class="wg"><section id="w1"><h2 tabindex="-1">{e(T["f1"])}</h2><p class="wh">{e(T["f1h"])}</p><div class="wo">{opt}</div></section>'
             f'<section id="wkr" class="wkrise" hidden><h2 tabindex="-1">{e(T["kt"])}</h2><p>{e(T["kp"])}</p><div>{nummern(ui)}</div></section>'
-            f'<section id="w2" hidden><h2>{e(T["f2"])}</h2><p class="wh"></p><div class="wk">{kraft}</div></section><button class="wz" type="button" hidden>{e(T["zeig"])}</button>'
+            f'<button class="wz" type="button" hidden>{e(T["zeig"])}</button>'
             f'<section id="w3" hidden><h2 tabindex="-1">{e(T["erg"])}</h2><p class="wh">{e(T["hin"])}</p><div class="we"></div><div id="wu"><h2>{e(T["ueb"])}</h2><div class="quer mehr" style="margin-top:12px"></div></div><button class="pill sv" type="button" data-neu="1">{e(T["neu"])}</button></section></div>'
             f'<p class="note">{e(ui["note"])}</p>')
-    D_ = {"z": ziele, "s": {b[0]: titel_von(b[0], lang) for z in ziele.values() for b in z["b"]}, "u": {k: [UEBEN[lang][k]["t"], b] for k, (_, _, b) in UEBUNG.items()}, "t": {k: T[k] for k in ("w1", "w2", "w3", "auf")}, "pfeil": svg(UI_ICONS["lupe"], 2.2)}
+    D_ = {"z": ziele, "s": {b[0]: titel_von(b[0], lang) for z in ziele.values() for b in z["b"]}, "u": {k: [UEBEN[lang][k]["t"], b] for k, (_, _, b) in UEBUNG.items()}, "t": {k: T[k] for k in ("w2", "auf")}, "pfeil": svg(UI_ICONS["lupe"], 2.2)}
     v = stempel("assets/wegweiser.js", "assets/wegweiser.css")
     extra = f'<script>window.KA_WEG={json.dumps(D_, ensure_ascii=False)}</script><script src="{up}assets/wegweiser.js?v={v}" defer></script>'
     s = page(lang, f'{T["t"]} – {D["brand"]}', body, 2, T["lead"], extra, bild="wegweiser", pfad=f"{lang}/wegweiser/",
