@@ -178,6 +178,7 @@ def kopfbild(bild, titel, text, zurueck, ziel, up, knoepfe=""):
 UEBEN = json.loads((ROOT / "data/ueben.json").read_text(encoding="utf-8"))
 UEBUNG = {"atmen": ("stress", 4, "bilder/gefuehlskurve-k.webp"), "muskeln": ("stress", 5, "ueben/muskeln.webp"),
           "anker": ("achtsamkeit", 3, "bilder/achtsamkeit-k.webp"), "sinne": ("skills", 3, "bilder/skills-k.webp")}
+UEBEN_QR = {"atmen": "atmen", "pmr": "muskeln", "anker": "anker", "sinne": "sinne"}   # gedruckte QR-Codes neben den Übungen: /<sprache>/ueben/<pfad> -> Übung. Pfade nie ändern, höchstens ergänzen!
 UEBEN_ZU = {"stress": ["atmen", "muskeln"], "achtsamkeit": ["anker", "sinne"], "skills": ["sinne", "atmen"]}   # auf diesen Blattseiten verlinkt
 
 
@@ -193,10 +194,31 @@ def build_ueben(lang):
             f'<button class="up" id="uto" type="button" aria-pressed="true">{e(T["ton"][0])}</button></div><div id="ui"></div>'
             f'<div id="ul" hidden><div id="uwo"><h2 aria-live="polite"></h2><p></p><div id="uz" aria-hidden="true"></div></div><div id="ub"></div><div id="uf"></div></div></section>')
     v = stempel("assets/ueben.js", "assets/ueben.css")
-    extra = f'<script>window.KA_UEBEN={json.dumps({**T, "vom": vom}, ensure_ascii=False)}</script><script src="{up}assets/ueben.js?v={v}" defer></script>'
+    da = sorted((ROOT / "assets/ueben/stimme" / lang).glob("*.mp3")); st = hashlib.sha1(b"".join(x.read_bytes() for x in da)).hexdigest()[:8] if da else ""   # Aufnahmen je Sprache, sonst nur Töne
+    extra = f'<script>window.KA_UEBEN={json.dumps({**T, "vom": vom, "stimme": st}, ensure_ascii=False)}</script><script src="{up}assets/ueben.js?v={v}" defer></script>'
     s = page(lang, f'{T["t"]} – {D["brand"]}', f'<div class="uel">{liste}</div><p class="note">{e(ui["note"])}</p>', 2, T["lead"], extra, bild="ueben", pfad=f"{lang}/ueben/",
              kopf=kopfbild("ueben-w", T["t"], T["lead"], ui["back"], "../", up), fuss=fuss, blatt="ueben", hinweis=True)
     write(f"{lang}/ueben/index.html", s.replace("</head>", f'<link rel="stylesheet" href="{up}assets/ueben.css?v={v}">\n</head>', 1).replace("<body>", '<body style="--c:#1D5E72">', 1))
+
+
+def build_ueben_links(lang, rtl):
+    """Kurze feste Adressen für die QR-Codes auf Papier. Leiten sofort zur Übung weiter."""
+    for pfad, k in UEBEN_QR.items():
+        t = f'{UEBEN[lang][k]["t"]} – {D["brand"]}'; z = f"../#{k}"
+        write(f"{lang}/ueben/{pfad}/index.html", f"""<!doctype html>
+<html lang="{lang}" dir="{rtl}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(t)}</title>
+<script>location.replace("{z}")</script>
+<meta http-equiv="refresh" content="0; url={z}">
+<link rel="canonical" href="{BASE}/{lang}/ueben/">
+<meta name="robots" content="noindex">
+</head>
+<body><p><a href="{z}">{e(t)}</a></p></body>
+</html>
+""")
 
 
 # ---- Quiz „Mythos oder Fakt?“ (assets/quiz.js). Eine Frage erscheint nur, wenn es das Blatt gibt.
@@ -402,6 +424,10 @@ def qrcodes():
             qr.make(fit=True)
             qr.make_image(image_factory=qrcode.image.svg.SvgPathImage).save(out / f'{s["slug"]}.svg')
             qr.make_image(fill_color="#1D1B2F", back_color="white").save(out / f'{s["slug"]}.png')
+    for l in LANGS:   # kleine Codes direkt neben den Übungen; ohne Schrägstrich am Ende, damit sie klein bleiben (29 x 29 Kästchen)
+        for pfad in UEBEN_QR:
+            qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=2, box_size=20); qr.add_data(f'{BASE}/{l["code"]}/ueben/{pfad}'); qr.make(fit=True); assert qr.version == 3, (pfad, qr.version)
+            qr.make_image(image_factory=qrcode.image.svg.SvgPathImage).save(ROOT / "qr" / l["code"] / f"ueben-{pfad}.svg")
 
 
 QR_ICON = '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/>'
@@ -588,7 +614,7 @@ def main():
     build_redirects()
     for l in LANGS:
         build_lang(l["code"])
-        build_ueben(l["code"]); build_quiz(l["code"]); build_wegweiser(l["code"])
+        build_ueben(l["code"]); build_ueben_links(l["code"], l["dir"]); build_quiz(l["code"]); build_wegweiser(l["code"])
         for s in SHEETS:
             build_sheet(s, l["code"]); build_lesen(s, l["code"])
     build_fachleute()

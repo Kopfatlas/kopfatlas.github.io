@@ -44,7 +44,9 @@ Drei Mitmach-Seiten in allen 9 Sprachen, Reihe oben auf der Startseite. Adressen
 - Begriffe sind dieselben wie auf den Blättern. Wer ein Blatt ändert (z. B. Zeiten der Muskelübung), prüft auch `ueben.json` und `ueben.js`.
 - Quizfragen und Wegweiser-Ziele zu einem Blatt, das es noch nicht gibt (z. B. `trauma`), erscheinen von selbst, sobald das Blatt in `site.json` steht.
 - Der Wegweiser ist kein Test. „Ich möchte nicht mehr leben“ zeigt immer zuerst die Krisennummern, nie Blätter. So lassen.
-- Die Stimme bei „Muskeln entspannen“ erscheint nur, wenn auf dem Gerät eine eigene Stimme für die Sprache liegt (`localService`), damit kein Text ins Internet geht.
+- Die Stimme bei „Muskeln entspannen“ sind fertige Aufnahmen in `assets/ueben/stimme/<sprache>/` (Sprechtext: `data/stimme.json`, Pausen als `|1.6|`). Neu erzeugen: `tools/stimme/stimme.py` (läuft ohne Internet, prüft Länge und Verständlichkeit selbst). Sprachen ohne Aufnahmen laufen nur mit Tönen. Eigene Aufnahmen gehen genauso: gleiche Dateinamen als MP3 ablegen.
+- Tempo beim Atmen: 4–6 ist Standard (wie auf dem Blatt), 3–5 leichter, 5–7 und 6–9 für Geübte. Am besten untersucht sind etwa 5 bis 7 Atemzüge pro Minute, länger ist nicht belegt besser. Deshalb steht dort „Länger ist nicht besser“.
+- **Adressen für gedruckte QR-Codes nie ändern:** `/<sprache>/ueben/atmen`, `…/pmr`, `…/anker`, `…/sinne` (`UEBEN_QR` in `tools/build.py`).
 - Direktlink auf eine Blattseite: `/<sprache>/<slug>/#seite-3` öffnet die große Ansicht auf Seite 3.
 - Bilder mit der gelben Figur: `quellen/gefuehlskurve/web_extras.py`.
 

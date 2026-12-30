@@ -9,13 +9,13 @@
   // Lage der Körperbereiche auf koerper.svg: Mitte x, y und Breite in %, Höhe/Breite
   var ORT = [[[18.6, 72.6, 27, 1], [81.4, 72.6, 27, 1]], [[17, 60, 25, 1.9], [83, 60, 25, 1.9]], [[29, 47.5, 32, 1], [71, 47.5, 32, 1]], [[50, 25, 76, .86]], [[50, 66, 52, .9]], [[50, 87, 54, 1.05]]];
   var A = { atmen: { bg: '#FBE3A6', fg: '#1B2A5A' }, muskeln: { bg: '#DCEFE8', fg: '#1F4A35' }, anker: { bg: '#EAD8B4', fg: '#3B2A18' }, sinne: { bg: '#2C7F97', fg: '#fff' } };
-  var akt = null, W = {}, raf = 0, ton = true, ac = null, wach = null, alt = document.title, sprecher = null;
+  var akt = null, W = {}, raf = 0, ton = true, ac = null, wach = null, alt = document.title;
 
-  // ---- Stimme: nur Stimmen, die auf dem Gerät selbst liegen (localService), damit kein Text ins Netz geht
-  function stimme() { try { return (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(function (v) { return v.localService && v.lang.slice(0, 2).toLowerCase() === LANG; })[0] || null; } catch (e) { return null; } }
-  if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', function () { if (akt === 'muskeln' && !$('#ui').hidden && !$('#ui [data-w=ansage]') && stimme()) info('muskeln'); });
-  stimme();
-  function sprich(t) { if (!ton || !sprecher || W.ansage !== 'stimme') return; var u = new SpeechSynthesisUtterance(t); u.voice = sprecher; u.lang = sprecher.lang; u.rate = .92; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+  // ---- Stimme: fertige Aufnahmen aus assets/ueben/stimme/<sprache>/ (Texte: data/stimme.json, erzeugt mit tools/stimme). Gibt es keine, laufen nur die Töne.
+  var ST = T.stimme, va = ST ? new Audio() : null, vName = '', vVoll = false; if (va) { va.preload = 'auto'; va.onended = function () { vVoll = true; }; }
+  var vUrl = function (n) { return B + 'stimme/' + LANG + '/' + n + '.mp3?v=' + ST; };
+  function sprich(n) { if (!va || W.ansage !== 'stimme' || n === vName) return; vName = n; vVoll = false; va.muted = !ton; va.src = vUrl(n); va.play().catch(function () { }); }
+  function schweig(aus) { if (!va || !vName) return; if (aus) va.pause(); else if (!vVoll) va.play().catch(function () { }); }
   function klang(f, d, v) {
     if (!ton || !ac) return;
     [[1, 1], [2.01, .35], [2.99, .12]].forEach(function (p) { var o = ac.createOscillator(), n = ac.createGain(), t = ac.currentTime; o.frequency.value = f * p[0]; n.gain.setValueAtTime(0, t); n.gain.linearRampToValueAtTime(v * p[1], t + .02); n.gain.exponentialRampToValueAtTime(.0001, t + d / p[0]); o.connect(n).connect(ac.destination); o.start(); o.stop(t + d); });
@@ -27,35 +27,35 @@
   function wahl() {
     var m = function (n) { return fuell(T.min, { n: n }); };
     return {
-      atmen: [['dauer', T.dauer, [[60, m(1)], [180, m(3)], [300, m(5)]], 180], ['tempo', T.tempo, [['4-6', T.atmen.t46], ['3-5', T.atmen.t35]], '4-6']],
-      muskeln: [['bereiche', T.bereiche, [['kurz', T.muskeln.kurz], ['lang', T.muskeln.lang]], 'kurz']].concat(stimme() ? [['ansage', T.ansage, [['stimme', T.muskeln.stimme], ['toene', T.muskeln.toene]], 'stimme']] : []),
+      atmen: [['dauer', T.dauer, [[60, m(1)], [180, m(3)], [300, m(5)], [600, m(10)]], 180], ['tempo', T.tempo, [['4-6', T.atmen.t46], ['3-5', T.atmen.t35]], '4-6'], ['tempo', T.atmen.geuebt, [['5-7', T.atmen.t57], ['6-9', T.atmen.t69]], null, T.atmen.laenger]],
+      muskeln: [['bereiche', T.bereiche, [['kurz', T.muskeln.kurz], ['lang', T.muskeln.lang]], 'kurz']].concat(ST ? [['ansage', T.ansage, [['stimme', T.muskeln.stimme], ['toene', T.muskeln.toene]], 'stimme']] : []),
       anker: [['dauer', T.dauer, [[60, m(1)], [300, m(5)], [600, m(10)]], 300]], sinne: []
     }[akt];
   }
   function info(id) {
-    var x = T[id], w; stopp(); akt = id; w = wahl(); W = {}; w.forEach(function (o) { W[o[0]] = o[3]; });
+    var x = T[id], w; stopp(); akt = id; w = wahl(); W = {}; w.forEach(function (o) { if (o[3] !== null) W[o[0]] = o[3]; });
     var u = $('#u'); u.hidden = false; u.style.setProperty('--bg', A[id].bg); u.style.setProperty('--fg', A[id].fg); document.documentElement.style.overflow = 'hidden'; document.title = x.t + ' – KopfAtlas';
     $('#ul').hidden = true; var n = $('#ui'); n.hidden = false; u.scrollTop = 0;
     n.innerHTML = '<h2 tabindex="-1">' + esc(x.t) + '</h2><ul>' + x.x.concat(id === 'muskeln' ? [T.muskeln.toni] : []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
-      w.map(function (o) { return '<div><b>' + esc(o[1]) + '</b><div class="uw">' + o[2].map(function (q) { return '<button class="up" type="button" data-w="' + o[0] + '" data-v="' + q[0] + '" aria-pressed="' + (q[0] === o[3]) + '">' + esc(q[1]) + '</button>'; }).join('') + '</div></div>'; }).join('') +
+      w.map(function (o) { return '<div><b>' + esc(o[1]) + '</b><div class="uw">' + o[2].map(function (q) { return '<button class="up" type="button" data-w="' + o[0] + '" data-v="' + q[0] + '" aria-pressed="' + (q[0] === o[3]) + '">' + esc(q[1]) + '</button>'; }).join('') + '</div>' + (o[4] ? '<small>' + esc(o[4]) + '</small>' : '') + '</div>'; }).join('') +
       '<div class="uh">' + esc(x.hin) + '</div>' + (id === 'atmen' || id === 'muskeln' ? '<div class="uh">' + esc(T.panik) + '</div>' : '') +
       '<button class="ulos" type="button">' + esc(T.los) + '</button><small>' + esc(T.vom[id]) + '</small>';
     n.firstChild.focus({ preventScroll: true });
   }
   $('#ui').onclick = function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.w) { var v = b.dataset.v; W[b.dataset.w] = /^\d+$/.test(v) ? +v : v; Array.prototype.forEach.call(b.parentNode.children, function (c) { c.setAttribute('aria-pressed', c === b); }); return; }
+    if (b.dataset.w) { var v = b.dataset.v; W[b.dataset.w] = /^\d+$/.test(v) ? +v : v; Array.prototype.forEach.call(document.querySelectorAll('#ui [data-w=' + b.dataset.w + ']'), function (c) { c.setAttribute('aria-pressed', c === b); }); return; }
     if (b.dataset.ende) { heim(); return; }
     try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); } catch (f) { }
-    sprecher = stimme(); start();
+    start(); if (akt === 'muskeln') sprich('an');   // erster Satz direkt im Tippen, sonst sperren iPhones den Ton
   };
   function weg() { stopp(); akt = null; $('#u').hidden = true; document.documentElement.style.overflow = ''; document.title = alt; }
   var vonHier = false;
   function heim() { if (vonHier) { vonHier = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); weg(); } }
   $('#uzu').onclick = function () { if ($('#ul').hidden) heim(); else info(akt); };
-  $('#uto').onclick = function () { ton = !ton; this.textContent = T.ton[ton ? 0 : 1]; this.setAttribute('aria-pressed', ton); if (!ton && window.speechSynthesis) speechSynthesis.cancel(); };
+  $('#uto').onclick = function () { ton = !ton; this.textContent = T.ton[ton ? 0 : 1]; this.setAttribute('aria-pressed', ton); if (va) va.muted = !ton; };
   addEventListener('keydown', function (e) { if (e.key === 'Escape' && akt) $('#uzu').click(); });
-  function stopp() { cancelAnimationFrame(raf); raf = 0; if (window.speechSynthesis) speechSynthesis.cancel(); if (wach) { wach.release().catch(function () { }); wach = null; } }
+  function stopp() { cancelAnimationFrame(raf); raf = 0; if (va) { va.pause(); vName = ''; } if (wach) { wach.release().catch(function () { }); wach = null; } }
   function fertig(extra) {
     stopp(); klang(528, 3.5, .16); $('#ul').hidden = true; var n = $('#ui'); n.hidden = false; $('#u').scrollTop = 0;
     n.innerHTML = '<img src="' + B + 'froh.webp" alt="" width="280" height="260"><h2 tabindex="-1">' + esc(T.fertig) + '</h2><p>' + esc(extra || T.f1) + '</p><div class="uh">' + esc(T.f2) + '</div><button class="ulos" type="button">' + esc(T.noch) + '</button><button class="up" type="button" data-ende="1">' + esc(T.andere) + '</button>';
@@ -64,7 +64,7 @@
   // Gemeinsame Uhr mit Pause: bild(t) läuft je Einzelbild, t = vergangene Sekunden
   function lauf(gesamt, bild, ende) {
     var vor = performance.now(), t = 0, p = false, r = document.createElement('span'), b = document.createElement('button'); r.className = 'ur'; b.className = 'up'; b.type = 'button'; b.id = 'upa'; b.textContent = T.pause[0]; $('#uf').append(r, b);
-    b.onclick = function () { p = !p; b.textContent = T.pause[p ? 1 : 0]; if (window.speechSynthesis && p) speechSynthesis.cancel(); };
+    b.onclick = function () { p = !p; b.textContent = T.pause[p ? 1 : 0]; schweig(p); };
     (function f(j) { var d = Math.max(0, (j - vor) / 1000); vor = j; if (!p) t += d; if (t >= gesamt) { ende(); return; } r.textContent = fuell(T.rest, { t: uhr(Math.ceil(gesamt - t)) }); bild(t); raf = requestAnimationFrame(f); })(vor);
   }
   function start() {
@@ -89,12 +89,13 @@
 
   // Jeder Bereich zweimal, wie auf dem Blatt Stress, Seite 5: 5 Sekunden anspannen, 30 Sekunden loslassen
   function muskeln() {
-    var M = T.muskeln, S = [[20, M.an, M.anp, -1, 0, M.anp]];
+    var M = T.muskeln, S = [[20, M.an, M.anp, -1, 0, 'an']];
     (W.bereiche === 'kurz' ? [0, 2, 3] : [0, 1, 2, 3, 4, 5]).forEach(function (n) {
       var b = M.b[n], p = fuell(M.spannp, { x: b[1] });
-      S.push([8, fuell(M.gleich, { x: b[0] }), b[1] + '.', n, 0, b[0] + '. ' + b[1] + '.'], [5, M.spann, p, n, 1, M.spann + '.'], [30, M.lass, M.lassp, n, 2, M.lass + '. ' + M.lassp], [5, M.noch, p, n, 1, M.noch + '.'], [30, M.lass, M.lassp, n, 2, M.lass + '.']);
+      S.push([11, fuell(M.gleich, { x: b[0] }), b[1] + '.', n, 0, n + '-gleich'], [5, M.spann, p, n, 1, n + '-spann'], [30, M.lass, M.lassp, n, 2, n + '-los'], [5, M.noch, p, n, 1, n + '-noch'], [30, M.lass, M.lassp, n, 2, n + '-ruhe']);
     });
-    S.push([20, M.zur, M.zurp, -1, 0, M.zurp]);
+    S.push([20, M.zur, M.zurp, -1, 0, 'zur']);
+    if (va && W.ansage === 'stimme') S.forEach(function (s) { fetch(vUrl(s[5])).catch(function () { }); });   // vorladen, damit nichts stockt
     $('#ub').innerHTML = '<div class="uk"><img src="' + B + 'koerper.svg" alt="" width="140" height="300"><span></span></div>';
     var k = $('.uk'), letzt = -1, G = S.reduce(function (a, s) { return a + s[0]; }, 0);
     lauf(G, function (t) {
@@ -116,11 +117,13 @@
   }
 
   function sinne() {
-    var N = T.sinne, i = 0; $('#ub').style.background = 'url(' + B + 'see.webp) center/cover';
-    (function zeig() {
+    var N = T.sinne, i = 0, w = document.createElement('button'); $('#ub').style.background = 'url(' + B + 'see.webp) center/cover';
+    w.className = 'up'; w.type = 'button'; w.style.minWidth = '180px'; w.textContent = N.weiter; $('#uf').append(w); w.onclick = function () { if (++i < 5) zeig(); else fertig(N.end); };
+    function zeig() {
       var n = 5 - i, da = 0, hier = i, h = ''; sag(N.s[i][0], N.s[i][1]); for (var k = 1; k <= n; k++) h += '<button type="button" aria-pressed="false">' + k + '</button>'; $('#ub').innerHTML = '<div class="upk">' + h + '</div>';
-      $('.upk').onclick = function (e) { var b = e.target.closest('button'); if (!b || b.classList.contains('an')) return; b.classList.add('an'); b.setAttribute('aria-pressed', 'true'); klang(380 + da * 50, .9, .08); if (++da === n) setTimeout(function () { if (i !== hier || $('#ul').hidden || !b.isConnected) return; i++; if (i < 5) zeig(); else fertig(N.end); }, 700); };
-    })();
+      $('.upk').onclick = function (e) { var b = e.target.closest('button'); if (!b || b.classList.contains('an')) return; b.classList.add('an'); b.setAttribute('aria-pressed', 'true'); klang(380 + da * 50, .9, .08); if (++da === n) setTimeout(function () { if (i !== hier || $('#ul').hidden || !b.isConnected) return; w.click(); }, 700); };
+    }
+    zeig();
   }
 
   function adresse() { var h = location.hash.slice(1); if (A[h]) { if (akt !== h) info(h); } else if (akt) weg(); }

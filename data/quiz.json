@@ -116,16 +116,9 @@
    "m": "Mythos",
    "f": "Fakt",
    "nr": "Frage {n} von {m}",
-   "ja": [
-    "Richtig!",
-    "Genau.",
-    "Gut gewusst."
-   ],
-   "nein": [
-    "Das denken viele.",
-    "Knapp daneben.",
-    "Fast. Viele glauben das."
-   ],
+   "ok": "Richtig!",
+   "ko": "Leider falsch.",
+   "trost": "Das denken viele.",
    "am": "Das ist ein Mythos.",
    "af": "Das ist ein Fakt.",
    "mehr": "Mehr dazu: {b}",
@@ -218,16 +211,9 @@
    "m": "Myth",
    "f": "Fact",
    "nr": "Question {n} of {m}",
-   "ja": [
-    "Correct!",
-    "Exactly.",
-    "Well spotted."
-   ],
-   "nein": [
-    "Many people think that.",
-    "Close, but no.",
-    "Almost. Many believe that."
-   ],
+   "ok": "Correct!",
+   "ko": "Not correct.",
+   "trost": "Many people think that.",
    "am": "This is a myth.",
    "af": "This is a fact.",
    "mehr": "More about this: {b}",
@@ -320,16 +306,9 @@
    "m": "Mit",
    "f": "Fakt",
    "nr": "Pytanie {n} z {m}",
-   "ja": [
-    "Dobrze!",
-    "Właśnie tak.",
-    "Zgadza się."
-   ],
-   "nein": [
-    "Wiele osób tak myśli.",
-    "Blisko, ale nie.",
-    "Prawie. Wielu w to wierzy."
-   ],
+   "ok": "Poprawnie!",
+   "ko": "Niepoprawnie.",
+   "trost": "Wiele osób tak myśli.",
    "am": "To mit.",
    "af": "To fakt.",
    "mehr": "Więcej: {b}",
@@ -422,16 +401,9 @@
    "m": "Mito",
    "f": "Verdad",
    "nr": "Pregunta {n} de {m}",
-   "ja": [
-    "¡Correcto!",
-    "Exacto.",
-    "Muy bien."
-   ],
-   "nein": [
-    "Mucha gente lo cree.",
-    "Casi.",
-    "Por poco. Muchos lo creen."
-   ],
+   "ok": "¡Correcto!",
+   "ko": "Incorrecto.",
+   "trost": "Mucha gente lo cree.",
    "am": "Es un mito.",
    "af": "Es verdad.",
    "mehr": "Más sobre esto: {b}",
@@ -524,16 +496,9 @@
    "m": "Efsane",
    "f": "Gerçek",
    "nr": "Soru {n} / {m}",
-   "ja": [
-    "Doğru!",
-    "Aynen öyle.",
-    "Güzel bildiniz."
-   ],
-   "nein": [
-    "Çoğu kişi öyle düşünür.",
-    "Az kaldı.",
-    "Neredeyse. Buna çok kişi inanır."
-   ],
+   "ok": "Doğru!",
+   "ko": "Maalesef yanlış.",
+   "trost": "Çoğu kişi öyle düşünür.",
    "am": "Bu bir efsane.",
    "af": "Bu bir gerçek.",
    "mehr": "Daha fazlası: {b}",
@@ -626,16 +591,9 @@
    "m": "خرافة",
    "f": "حقيقة",
    "nr": "السؤال {n} من {m}",
-   "ja": [
-    "صحيح!",
-    "بالضبط.",
-    "أحسنتم."
-   ],
-   "nein": [
-    "كثيرون يظنّون ذلك.",
-    "قريب، لكن لا.",
-    "تقريبًا. كثيرون يصدّقون ذلك."
-   ],
+   "ok": "إجابة صحيحة!",
+   "ko": "إجابة غير صحيحة.",
+   "trost": "كثيرون يظنّون ذلك.",
    "am": "هذه خرافة.",
    "af": "هذه حقيقة.",
    "mehr": "المزيد: {b}",
@@ -728,16 +686,9 @@
    "m": "Mit",
    "f": "Adevăr",
    "nr": "Întrebarea {n} din {m}",
-   "ja": [
-    "Corect!",
-    "Exact.",
-    "Foarte bine."
-   ],
-   "nein": [
-    "Mulți cred asta.",
-    "Aproape.",
-    "Pe aproape. Mulți cred asta."
-   ],
+   "ok": "Corect!",
+   "ko": "Din păcate, greșit.",
+   "trost": "Mulți cred asta.",
    "am": "Este un mit.",
    "af": "Este adevărat.",
    "mehr": "Mai mult: {b}",
@@ -830,16 +781,9 @@
    "m": "Миф",
    "f": "Факт",
    "nr": "Вопрос {n} из {m}",
-   "ja": [
-    "Верно!",
-    "Именно так.",
-    "Отлично."
-   ],
-   "nein": [
-    "Многие так думают.",
-    "Близко, но нет.",
-    "Почти. Многие в это верят."
-   ],
+   "ok": "Верно!",
+   "ko": "К сожалению, неверно.",
+   "trost": "Многие так думают.",
    "am": "Это миф.",
    "af": "Это факт.",
    "mehr": "Подробнее: {b}",
@@ -932,16 +876,9 @@
    "m": "Міф",
    "f": "Факт",
    "nr": "Питання {n} з {m}",
-   "ja": [
-    "Правильно!",
-    "Саме так.",
-    "Чудово."
-   ],
-   "nein": [
-    "Багато хто так думає.",
-    "Близько, але ні.",
-    "Майже. Багато хто в це вірить."
-   ],
+   "ok": "Правильно!",
+   "ko": "На жаль, неправильно.",
+   "trost": "Багато хто так думає.",
    "am": "Це міф.",
    "af": "Це факт.",
    "mehr": "Докладніше: {b}",

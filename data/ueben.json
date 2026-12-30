@@ -39,7 +39,11 @@
    "ein": "Einatmen",
    "einp": "Die Welle steigt",
    "aus": "Ausatmen",
-   "ausp": "Langsam, die Welle sinkt"
+   "ausp": "Langsam, die Welle sinkt",
+   "t57": "5 ein, 7 aus",
+   "t69": "6 ein, 9 aus",
+   "geuebt": "Für Geübte",
+   "laenger": "Länger ist nicht besser. Wählen Sie, was sich leicht anfühlt."
   },
   "muskeln": {
    "t": "Muskeln entspannen",
@@ -96,14 +100,15 @@
    "u": "Bemerken, wenn die Gedanken wandern",
    "x": [
     "Spüren Sie den Atem an einer Stelle: Nase, Brust oder Bauch. Nichts verändern.",
-    "Gedanken weg? Das ist normal. Tippen Sie auf den Knopf. Dann freundlich zurück zum Atem."
+    "Irgendwann denken Sie an etwas anderes, z. B. an den Einkauf oder ein Gespräch. Das passiert allen. Es ist normal und gut.",
+    "Sobald Sie es merken, tippen Sie auf „Ich war in Gedanken“. Ein Stein kommt in den Sand. Dann freundlich zurück zum Atem."
    ],
    "hin": "Unangenehme Bilder oder Gefühle? Augen auf, Füße spüren. Aufhören ist erlaubt.",
-   "knopf": "Gedanken waren weg",
+   "knopf": "Ich war in Gedanken",
    "bem": "Bemerkt!",
-   "bemp": "Das ist der Erfolg. Freundlich zurück zum Atem.",
+   "bemp": "Das ist normal und gut. Freundlich zurück zum Atem.",
    "run": "Beim Atem",
-   "runp": "Spüren, wie er ein- und ausströmt.",
+   "runp": "Spüren, wie er ein- und ausströmt. An etwas anderes gedacht? Dann unten tippen.",
    "endn": "Bemerkt: {n}-mal. Jedes Bemerken ist Übung, kein Fehler.",
    "end0": "Heute kein Stein? Auch gut. Manchmal merkt man das Abschweifen erst später."
   },
@@ -112,7 +117,7 @@
    "u": "Mit den Sinnen ins Hier und Jetzt",
    "x": [
     "Schauen Sie sich um. Für jede Sache, die Sie finden, tippen Sie auf einen Kreis.",
-    "Ohne Zeitdruck. Sie bestimmen das Tempo."
+    "Ohne Zeitdruck. Mit „Weiter“ können Sie jeden Schritt überspringen."
    ],
    "hin": "Augen offen lassen. Es gibt kein Richtig oder Falsch.",
    "s": [
@@ -130,14 +135,15 @@
     ],
     [
      "2 Dinge riechen",
-     "Was riechen Sie? Nichts? Einfach weitertippen."
+     "Was riechen Sie? Nichts? Dann einfach „Weiter“."
     ],
     [
      "1 Sache schmecken",
      "Was schmecken Sie gerade?"
     ]
    ],
-   "end": "Sie sind hier. Schauen Sie sich noch einmal um."
+   "end": "Sie sind hier. Schauen Sie sich noch einmal um.",
+   "weiter": "Weiter"
   }
  },
  "en": {
@@ -180,7 +186,11 @@
    "ein": "Breathe in",
    "einp": "The wave rises",
    "aus": "Breathe out",
-   "ausp": "Slowly, the wave falls"
+   "ausp": "Slowly, the wave falls",
+   "t57": "5 in, 7 out",
+   "t69": "6 in, 9 out",
+   "geuebt": "With some practice",
+   "laenger": "Longer is not better. Choose what feels easy."
   },
   "muskeln": {
    "t": "Relax your muscles",
@@ -237,14 +247,15 @@
    "u": "Noticing when your thoughts wander",
    "x": [
     "Feel the breath in one place: nose, chest or belly. Don’t change anything.",
-    "Drifted off? That is normal. Tap the button. Then kindly back to the breath."
+    "Sooner or later you will think of something else, such as shopping or a conversation. That happens to everyone. It is normal and good.",
+    "As soon as you notice, tap “I was lost in thought”. A stone appears in the sand. Then kindly back to the breath."
    ],
    "hin": "Unpleasant images or feelings? Open your eyes, feel your feet. You are allowed to stop.",
-   "knopf": "My thoughts drifted off",
+   "knopf": "I was lost in thought",
    "bem": "You noticed!",
-   "bemp": "That is the success. Kindly back to the breath.",
+   "bemp": "That is normal and good. Kindly back to the breath.",
    "run": "With the breath",
-   "runp": "Feel it flowing in and out.",
+   "runp": "Feel it flowing in and out. Thought of something else? Then tap below.",
    "endn": "Noticed: {n}×. Each time is practice, not a mistake.",
    "end0": "No stone today? That is fine too. Sometimes we only notice later that we drifted off."
   },
@@ -253,7 +264,7 @@
    "u": "Into the here and now with your senses",
    "x": [
     "Look around. For each thing you find, tap a circle.",
-    "No rush. You set the pace."
+    "No rush. With “Next” you can skip any step."
    ],
    "hin": "Keep your eyes open. There is no right or wrong.",
    "s": [
@@ -271,14 +282,15 @@
     ],
     [
      "Smell 2 things",
-     "What do you smell? Nothing? Just keep tapping."
+     "What do you smell? Nothing? Then just tap “Next”."
     ],
     [
      "Taste 1 thing",
      "What do you taste right now?"
     ]
    ],
-   "end": "You are here. Look around once more."
+   "end": "You are here. Look around once more.",
+   "weiter": "Next"
   }
  },
  "pl": {
@@ -321,7 +333,11 @@
    "ein": "Wdech",
    "einp": "Fala się wznosi",
    "aus": "Wydech",
-   "ausp": "Powoli, fala opada"
+   "ausp": "Powoli, fala opada",
+   "t57": "5 wdech, 7 wydech",
+   "t69": "6 wdech, 9 wydech",
+   "geuebt": "Dla wprawionych",
+   "laenger": "Dłużej nie znaczy lepiej. Wybierz to, co przychodzi lekko."
   },
   "muskeln": {
    "t": "Rozluźnianie mięśni",
@@ -378,14 +394,15 @@
    "u": "Zauważyć, kiedy myśli odpływają",
    "x": [
     "Poczuj oddech w jednym miejscu: nos, klatka piersiowa albo brzuch. Niczego nie zmieniaj.",
-    "Myśli odpłynęły? To normalne. Dotknij przycisku. Potem życzliwie wróć do oddechu."
+    "Po chwili pomyślisz o czymś innym, np. o zakupach albo rozmowie. To zdarza się każdemu. To normalne i dobre.",
+    "Gdy to zauważysz, dotknij „Myśli były gdzie indziej”. Na piasku pojawi się kamyk. Potem życzliwie wróć do oddechu."
    ],
    "hin": "Nieprzyjemne obrazy albo uczucia? Otwórz oczy, poczuj stopy. Możesz przerwać.",
-   "knopf": "Myśli odpłynęły",
+   "knopf": "Myśli były gdzie indziej",
    "bem": "Zauważone!",
-   "bemp": "To jest sukces. Życzliwie wróć do oddechu.",
+   "bemp": "To normalne i dobre. Życzliwie wróć do oddechu.",
    "run": "Przy oddechu",
-   "runp": "Poczuj, jak powietrze wpływa i wypływa.",
+   "runp": "Poczuj, jak powietrze wpływa i wypływa. Myśl o czymś innym? Dotknij przycisku na dole.",
    "endn": "Zauważone: {n}×. Każde zauważenie to ćwiczenie, nie błąd.",
    "end0": "Dziś bez kamyka? Też dobrze. Czasem dopiero później widać, że myśli odpłynęły."
   },
@@ -394,7 +411,7 @@
    "u": "Zmysłami tu i teraz",
    "x": [
     "Rozejrzyj się. Za każdą rzecz, którą znajdziesz, dotknij kółka.",
-    "Bez pośpiechu. Ty decydujesz o tempie."
+    "Bez pośpiechu. Przyciskiem „Dalej” możesz pominąć każdy krok."
    ],
    "hin": "Oczy zostają otwarte. Nie ma dobrze ani źle.",
    "s": [
@@ -412,14 +429,15 @@
     ],
     [
      "Powąchaj 2 rzeczy",
-     "Jaki czujesz zapach? Żadnego? Dotykaj dalej."
+     "Jaki czujesz zapach? Żadnego? Po prostu „Dalej”."
     ],
     [
      "Posmakuj 1 rzecz",
      "Jaki czujesz teraz smak?"
     ]
    ],
-   "end": "Jesteś tutaj. Rozejrzyj się jeszcze raz."
+   "end": "Jesteś tutaj. Rozejrzyj się jeszcze raz.",
+   "weiter": "Dalej"
   }
  },
  "es": {
@@ -462,7 +480,11 @@
    "ein": "Tomar aire",
    "einp": "La ola sube",
    "aus": "Soltar aire",
-   "ausp": "Despacio, la ola baja"
+   "ausp": "Despacio, la ola baja",
+   "t57": "5 tomar, 7 soltar",
+   "t69": "6 tomar, 9 soltar",
+   "geuebt": "Con práctica",
+   "laenger": "Más largo no es mejor. Elija lo que le resulte fácil."
   },
   "muskeln": {
    "t": "Relajar los músculos",
@@ -519,14 +541,15 @@
    "u": "Darse cuenta cuando los pensamientos se van",
    "x": [
     "Sienta la respiración en un solo lugar: nariz, pecho o vientre. No cambie nada.",
-    "¿Los pensamientos se fueron? Es normal. Toque el botón. Luego vuelva con amabilidad a la respiración."
+    "En algún momento pensará en otra cosa, p. ej., en la compra o en una conversación. Le pasa a todo el mundo. Es normal y está bien.",
+    "En cuanto se dé cuenta, toque «Estaba pensando en otra cosa». Aparece una piedra en la arena. Luego vuelva con amabilidad a la respiración."
    ],
    "hin": "¿Imágenes o sensaciones desagradables? Abra los ojos, sienta los pies. Puede parar.",
-   "knopf": "Mis pensamientos se fueron",
+   "knopf": "Estaba pensando en otra cosa",
    "bem": "¡Se dio cuenta!",
-   "bemp": "Ese es el éxito. Vuelva con amabilidad a la respiración.",
+   "bemp": "Es normal y está bien. Vuelva con amabilidad a la respiración.",
    "run": "Con la respiración",
-   "runp": "Sienta cómo el aire entra y sale.",
+   "runp": "Sienta cómo el aire entra y sale. ¿Pensó en otra cosa? Toque el botón de abajo.",
    "endn": "Veces que se dio cuenta: {n}. Cada vez es práctica, no un error.",
    "end0": "¿Hoy ninguna piedra? También está bien. A veces uno se da cuenta más tarde."
   },
@@ -535,7 +558,7 @@
    "u": "Con los sentidos, aquí y ahora",
    "x": [
     "Mire a su alrededor. Por cada cosa que encuentre, toque un círculo.",
-    "Sin prisa. Usted decide el ritmo."
+    "Sin prisa. Con «Siguiente» puede saltarse cualquier paso."
    ],
    "hin": "Ojos abiertos. No hay correcto ni incorrecto.",
    "s": [
@@ -553,14 +576,15 @@
     ],
     [
      "Oler 2 cosas",
-     "¿Qué huele? ¿Nada? Siga tocando."
+     "¿Qué huele? ¿Nada? Toque «Siguiente»."
     ],
     [
      "Saborear 1 cosa",
      "¿Qué saborea ahora?"
     ]
    ],
-   "end": "Usted está aquí. Mire a su alrededor una vez más."
+   "end": "Usted está aquí. Mire a su alrededor una vez más.",
+   "weiter": "Siguiente"
   }
  },
  "tr": {
@@ -603,7 +627,11 @@
    "ein": "Nefes al",
    "einp": "Dalga yükseliyor",
    "aus": "Nefes ver",
-   "ausp": "Yavaşça, dalga iniyor"
+   "ausp": "Yavaşça, dalga iniyor",
+   "t57": "5 al, 7 ver",
+   "t69": "6 al, 9 ver",
+   "geuebt": "Alışkın olanlar için",
+   "laenger": "Daha uzun, daha iyi demek değildir. Size kolay geleni seçin."
   },
   "muskeln": {
    "t": "Kasları gevşetmek",
@@ -660,14 +688,15 @@
    "u": "Düşüncelerin daldığını fark etmek",
    "x": [
     "Nefesi tek bir yerde hissedin: burun, göğüs ya da karın. Hiçbir şeyi değiştirmeyin.",
-    "Daldınız mı? Bu normal. Düğmeye dokunun. Sonra nazikçe nefese dönün."
+    "Bir süre sonra aklınıza başka bir şey gelir, örneğin alışveriş ya da bir konuşma. Bu herkese olur. Normaldir ve iyidir.",
+    "Fark ettiğiniz an “Aklım başka yerdeydi” düğmesine dokunun. Kuma bir taş gelir. Sonra nazikçe nefese dönün."
    ],
    "hin": "Rahatsız edici görüntüler ya da duygular mı? Gözlerinizi açın, ayaklarınızı hissedin. Bırakabilirsiniz.",
-   "knopf": "Dalmışım",
+   "knopf": "Aklım başka yerdeydi",
    "bem": "Fark ettiniz!",
-   "bemp": "Başarı budur. Nazikçe nefese geri dönün.",
+   "bemp": "Bu normal ve iyi. Nazikçe nefese geri dönün.",
    "run": "Nefeste",
-   "runp": "Nefesin girip çıktığını hissedin.",
+   "runp": "Nefesin girip çıktığını hissedin. Başka bir şey mi düşündünüz? Alttaki düğmeye dokunun.",
    "endn": "Fark etme: {n} kez. Her fark ediş bir alıştırmadır, hata değil.",
    "end0": "Bugün hiç taş yok mu? Bu da iyi. Bazen daldığımızı sonradan fark ederiz."
   },
@@ -676,7 +705,7 @@
    "u": "Duyularla şimdi ve burada",
    "x": [
     "Etrafınıza bakın. Bulduğunuz her şey için bir daireye dokunun.",
-    "Acele yok. Hızı siz belirlersiniz."
+    "Acele yok. “Devam” ile her adımı atlayabilirsiniz."
    ],
    "hin": "Gözler açık kalsın. Doğru ya da yanlış yok.",
    "s": [
@@ -694,14 +723,15 @@
     ],
     [
      "2 şey koklayın",
-     "Hangi kokuyu alıyorsunuz? Hiç mi? Dokunup devam edin."
+     "Hangi kokuyu alıyorsunuz? Hiç mi? “Devam” düğmesine dokunun."
     ],
     [
      "1 şey tadın",
      "Şu an ağzınızda hangi tat var?"
     ]
    ],
-   "end": "Buradasınız. Bir kez daha etrafınıza bakın."
+   "end": "Buradasınız. Bir kez daha etrafınıza bakın.",
+   "weiter": "Devam"
   }
  },
  "ar": {
@@ -744,7 +774,11 @@
    "ein": "شهيق",
    "einp": "الموجة ترتفع",
    "aus": "زفير",
-   "ausp": "ببطء، الموجة تنخفض"
+   "ausp": "ببطء، الموجة تنخفض",
+   "t57": "5 شهيق، 7 زفير",
+   "t69": "6 شهيق، 9 زفير",
+   "geuebt": "لمن لديهم خبرة",
+   "laenger": "الأطول ليس أفضل. اختاروا ما يبدو لكم سهلًا."
   },
   "muskeln": {
    "t": "إرخاء العضلات",
@@ -801,14 +835,15 @@
    "u": "ملاحظة شرود الأفكار",
    "x": [
     "اشعروا بالتنفّس في موضع واحد: الأنف أو الصدر أو البطن. لا تغيّروا شيئًا.",
-    "شردت الأفكار؟ هذا طبيعي. اضغطوا على الزر. ثم عودوا بلطف إلى التنفّس."
+    "بعد قليل ستفكّرون في شيء آخر، مثل التسوّق أو حديث ما. هذا يحدث للجميع. إنه طبيعي وجيد.",
+    "عندما تلاحظون ذلك، اضغطوا على «كنت أفكّر في شيء آخر». يظهر حجر على الرمل. ثم عودوا بلطف إلى التنفّس."
    ],
    "hin": "صور أو مشاعر مزعجة؟ افتحوا العينين، اشعروا بالقدمين. يمكنكم التوقّف.",
-   "knopf": "شردت أفكاري",
+   "knopf": "كنت أفكّر في شيء آخر",
    "bem": "لاحظتم!",
-   "bemp": "هذا هو النجاح. عودوا بلطف إلى التنفّس.",
+   "bemp": "هذا طبيعي وجيد. عودوا بلطف إلى التنفّس.",
    "run": "مع التنفّس",
-   "runp": "اشعروا بالنفَس وهو يدخل ويخرج.",
+   "runp": "اشعروا بالنفَس وهو يدخل ويخرج. فكّرتم في شيء آخر؟ اضغطوا على الزر في الأسفل.",
    "endn": "عدد المرّات التي لاحظتم فيها الشرود: {n}. كل ملاحظة هي تدريب، وليست خطأ.",
    "end0": "لا حجر اليوم؟ هذا جيد أيضًا. أحيانًا نلاحظ الشرود لاحقًا."
   },
@@ -817,7 +852,7 @@
    "u": "بالحواس إلى هنا والآن",
    "x": [
     "انظروا حولكم. اضغطوا على دائرة لكل شيء تجدونه.",
-    "بلا استعجال. أنتم تحدّدون السرعة."
+    "بلا استعجال. بزر «التالي» يمكنكم تخطّي أي خطوة."
    ],
    "hin": "أبقوا العينين مفتوحتين. لا يوجد صواب أو خطأ.",
    "s": [
@@ -835,14 +870,15 @@
     ],
     [
      "شيئان تشمّونهما",
-     "ماذا تشمّون؟ لا شيء؟ تابعوا الضغط."
+     "ماذا تشمّون؟ لا شيء؟ اضغطوا على «التالي»."
     ],
     [
      "شيء واحد تتذوّقونه",
      "ماذا تتذوّقون الآن؟"
     ]
    ],
-   "end": "أنتم هنا. انظروا حولكم مرّة أخرى."
+   "end": "أنتم هنا. انظروا حولكم مرّة أخرى.",
+   "weiter": "التالي"
   }
  },
  "ro": {
@@ -885,7 +921,11 @@
    "ein": "Inspirați",
    "einp": "Valul urcă",
    "aus": "Expirați",
-   "ausp": "Încet, valul coboară"
+   "ausp": "Încet, valul coboară",
+   "t57": "5 inspir, 7 expir",
+   "t69": "6 inspir, 9 expir",
+   "geuebt": "Pentru cei cu exercițiu",
+   "laenger": "Mai lung nu înseamnă mai bine. Alegeți ce vi se pare ușor."
   },
   "muskeln": {
    "t": "Relaxarea mușchilor",
@@ -942,14 +982,15 @@
    "u": "Să observați când pleacă gândurile",
    "x": [
     "Simțiți respirația într-un singur loc: nas, piept sau burtă. Nu schimbați nimic.",
-    "Au plecat gândurile? Este normal. Atingeți butonul. Apoi, cu blândețe, înapoi la respirație."
+    "La un moment dat vă veți gândi la altceva, de ex. la cumpărături sau la o discuție. Li se întâmplă tuturor. Este normal și bine.",
+    "Când observați asta, atingeți „Mă gândeam la altceva”. Pe nisip apare o piatră. Apoi, cu blândețe, înapoi la respirație."
    ],
    "hin": "Imagini sau emoții neplăcute? Deschideți ochii, simțiți tălpile. Vă puteți opri.",
-   "knopf": "Mi-au plecat gândurile",
+   "knopf": "Mă gândeam la altceva",
    "bem": "Ați observat!",
-   "bemp": "Acesta este succesul. Cu blândețe înapoi la respirație.",
+   "bemp": "Este normal și bine. Cu blândețe înapoi la respirație.",
    "run": "La respirație",
-   "runp": "Simțiți cum aerul intră și iese.",
+   "runp": "Simțiți cum aerul intră și iese. V-ați gândit la altceva? Atingeți butonul de jos.",
    "endn": "Ați observat: {n}×. Fiecare observare este exercițiu, nu greșeală.",
    "end0": "Nicio piatră astăzi? Și așa e bine. Uneori observăm abia mai târziu."
   },
@@ -958,7 +999,7 @@
    "u": "Cu simțurile, aici și acum",
    "x": [
     "Priviți în jur. Pentru fiecare lucru găsit, atingeți un cerc.",
-    "Fără grabă. Dumneavoastră alegeți ritmul."
+    "Fără grabă. Cu „Mai departe” puteți sări peste orice pas."
    ],
    "hin": "Țineți ochii deschiși. Nu există corect sau greșit.",
    "s": [
@@ -976,14 +1017,15 @@
     ],
     [
      "Mirosiți 2 lucruri",
-     "Ce miros simțiți? Niciunul? Atingeți mai departe."
+     "Ce miros simțiți? Niciunul? Atingeți „Mai departe”."
     ],
     [
      "Gustați 1 lucru",
      "Ce gust simțiți acum?"
     ]
    ],
-   "end": "Sunteți aici. Mai priviți o dată în jur."
+   "end": "Sunteți aici. Mai priviți o dată în jur.",
+   "weiter": "Mai departe"
   }
  },
  "ru": {
@@ -1026,7 +1068,11 @@
    "ein": "Вдох",
    "einp": "Волна поднимается",
    "aus": "Выдох",
-   "ausp": "Медленно, волна опускается"
+   "ausp": "Медленно, волна опускается",
+   "t57": "5 вдох, 7 выдох",
+   "t69": "6 вдох, 9 выдох",
+   "geuebt": "Для опытных",
+   "laenger": "Дольше – не значит лучше. Выберите то, что даётся легко."
   },
   "muskeln": {
    "t": "Расслабить мышцы",
@@ -1083,14 +1129,15 @@
    "u": "Замечать, когда мысли уходят",
    "x": [
     "Почувствуйте дыхание в одном месте: нос, грудь или живот. Ничего не меняйте.",
-    "Мысли ушли? Это нормально. Нажмите на кнопку. Затем доброжелательно вернитесь к дыханию."
+    "Через какое-то время вы начнёте думать о другом, например о покупках или разговоре. Так бывает у всех. Это нормально и хорошо.",
+    "Как только заметите это, нажмите «Мысли были о другом». На песке появится камень. Затем доброжелательно вернитесь к дыханию."
    ],
    "hin": "Неприятные образы или чувства? Откройте глаза, почувствуйте стопы. Можно остановиться.",
-   "knopf": "Мысли ушли",
+   "knopf": "Мысли были о другом",
    "bem": "Вы заметили!",
-   "bemp": "Это и есть успех. Доброжелательно вернитесь к дыханию.",
+   "bemp": "Это нормально и хорошо. Доброжелательно вернитесь к дыханию.",
    "run": "С дыханием",
-   "runp": "Чувствуйте, как воздух входит и выходит.",
+   "runp": "Чувствуйте, как воздух входит и выходит. Подумали о другом? Нажмите кнопку внизу.",
    "endn": "Замечено: {n}×. Каждый раз – это тренировка, а не ошибка.",
    "end0": "Сегодня ни одного камня? Тоже хорошо. Иногда мы замечаем это позже."
   },
@@ -1099,7 +1146,7 @@
    "u": "Через ощущения – в «здесь и сейчас»",
    "x": [
     "Посмотрите вокруг. За каждую вещь, которую найдёте, нажмите на круг.",
-    "Без спешки. Темп выбираете вы."
+    "Без спешки. Кнопкой «Дальше» можно пропустить любой шаг."
    ],
    "hin": "Глаза открыты. Нет правильного или неправильного.",
    "s": [
@@ -1117,14 +1164,15 @@
     ],
     [
      "Почувствовать 2 запаха",
-     "Какой запах вы чувствуете? Никакого? Нажимайте дальше."
+     "Какой запах вы чувствуете? Никакого? Нажмите «Дальше»."
     ],
     [
      "Почувствовать 1 вкус",
      "Какой вкус вы чувствуете сейчас?"
     ]
    ],
-   "end": "Вы здесь. Посмотрите вокруг ещё раз."
+   "end": "Вы здесь. Посмотрите вокруг ещё раз.",
+   "weiter": "Дальше"
   }
  },
  "uk": {
@@ -1167,7 +1215,11 @@
    "ein": "Вдих",
    "einp": "Хвиля піднімається",
    "aus": "Видих",
-   "ausp": "Повільно, хвиля опускається"
+   "ausp": "Повільно, хвиля опускається",
+   "t57": "5 вдих, 7 видих",
+   "t69": "6 вдих, 9 видих",
+   "geuebt": "Для досвідчених",
+   "laenger": "Довше – не означає краще. Оберіть те, що дається легко."
   },
   "muskeln": {
    "t": "Розслабити м’язи",
@@ -1224,14 +1276,15 @@
    "u": "Помічати, коли думки відходять",
    "x": [
     "Відчуйте дихання в одному місці: ніс, груди або живіт. Нічого не змінюйте.",
-    "Думки відійшли? Це нормально. Натисніть на кнопку. Потім доброзичливо поверніться до дихання."
+    "Згодом ви почнете думати про інше, наприклад про покупки чи розмову. Так буває в усіх. Це нормально і добре.",
+    "Щойно помітите це, натисніть «Думки були про інше». На піску з’явиться камінець. Потім доброзичливо поверніться до дихання."
    ],
    "hin": "Неприємні образи чи почуття? Розплющте очі, відчуйте стопи. Можна зупинитися.",
-   "knopf": "Думки відійшли",
+   "knopf": "Думки були про інше",
    "bem": "Ви помітили!",
-   "bemp": "Це і є успіх. Доброзичливо поверніться до дихання.",
+   "bemp": "Це нормально і добре. Доброзичливо поверніться до дихання.",
    "run": "З диханням",
-   "runp": "Відчувайте, як повітря входить і виходить.",
+   "runp": "Відчувайте, як повітря входить і виходить. Подумали про інше? Натисніть кнопку внизу.",
    "endn": "Помічено: {n}×. Кожен раз – це тренування, а не помилка.",
    "end0": "Сьогодні жодного камінця? Теж добре. Іноді ми помічаємо це пізніше."
   },
@@ -1240,7 +1293,7 @@
    "u": "Через відчуття – у «тут і зараз»",
    "x": [
     "Подивіться навколо. За кожну річ, яку знайдете, натисніть на коло.",
-    "Без поспіху. Темп обираєте ви."
+    "Без поспіху. Кнопкою «Далі» можна пропустити будь-який крок."
    ],
    "hin": "Очі розплющені. Немає правильного чи неправильного.",
    "s": [
@@ -1258,14 +1311,15 @@
     ],
     [
      "Відчути 2 запахи",
-     "Який запах ви відчуваєте? Жодного? Натискайте далі."
+     "Який запах ви відчуваєте? Жодного? Натисніть «Далі»."
     ],
     [
      "Відчути 1 смак",
      "Який смак ви відчуваєте зараз?"
     ]
    ],
-   "end": "Ви тут. Подивіться навколо ще раз."
+   "end": "Ви тут. Подивіться навколо ще раз.",
+   "weiter": "Далі"
   }
  }
 }
