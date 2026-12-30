@@ -304,10 +304,11 @@ def build_lesen(s, lang):
     fuss = (f'<div class="act"><div class="wrap"><a class="b p" href="../">{svg(UI_ICONS["lupe"], 2.2)}{e(ui["txt_blatt"])}</a><a class="b ic" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}<span>{e(ui["print"])}</span></a>'
             f'<button class="b ic" type="button" data-share="{url}" data-title="{e(title)} – {e(D["brand"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}<span>{e(ui["share"])}</span></button></div></div>')
     kb = f"{slug}-w-rtl" if lang == "ar" and (ROOT / "assets/bilder" / f"{slug}-w-rtl.webp").exists() else f"{slug}-w"
-    v = stempel("assets/lesen.css")
-    o = page(lang, f'{title} – {D["brand"]}', f'<div class="lt">{inhalt}{t}{quellen}<p class="note">{e(ui["note"])}</p></div>', 3, s["desc"][lang], bild=slug, pfad=f"{lang}/{slug}/text/",
+    v = stempel("assets/lesen.css"); st = f"assets/lesen/{slug}.css"; hat = (ROOT / st).exists()   # eigene Bildwelt des Blatts (Farben, Schriften, Bewegungen)
+    extra = f'\n<script src="{up}assets/lesen.js?v={stempel("assets/lesen.js")}" defer></script>' if hat else ""
+    o = page(lang, f'{title} – {D["brand"]}', f'<div class="lt">{inhalt}{t}{quellen}<p class="note">{e(ui["note"])}</p></div>', 3, s["desc"][lang], extra, bild=slug, pfad=f"{lang}/{slug}/text/",
              kopf=kopfbild(kb, title, s["desc"][lang], ui["txt_blatt"], "../", up), fuss=fuss, blatt=f"{slug}/text", hinweis=True, stand=s["stand"])
-    write(f"{lang}/{slug}/text/index.html", o.replace("</head>", f'<link rel="stylesheet" href="{up}assets/lesen.css?v={v}">\n</head>', 1).replace("<body>", f'<body style="--c:{s["band"]}">', 1))
+    write(f"{lang}/{slug}/text/index.html", o.replace("</head>", f'<link rel="stylesheet" href="{up}assets/lesen.css?v={v}">\n' + (f'<link rel="stylesheet" href="{up}{st}?v={stempel(st)}">\n' if hat else "") + "</head>", 1).replace("<body>", f'<body style="--c:{s["band"]}"' + (f' data-stil="{slug}"' if hat else "") + ">", 1))
 
 
 def build_sheet(s, lang):

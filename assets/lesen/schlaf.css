@@ -1,0 +1,55 @@
+/* Handy-Ansicht Schlaf: Beim Lesen wird es Abend. Der Himmel über der Abendroutine läuft mit (assets/lesen.js), unten geht im Haus das Licht aus. */
+main{padding-bottom:26px;overflow-x:clip;background:linear-gradient(#FFFDF8,#fff 900px)}
+.lt{position:relative;line-height:1.52}.ls{margin-top:70px}
+.ls>small{background:none;color:#6A4BA6;padding:0;font-weight:700;font-size:.92rem;letter-spacing:.12em;text-transform:uppercase}
+.ls h2{font-size:clamp(2.3rem,11.500vw,3.4rem);line-height:1;letter-spacing:-.03em;margin:8px 0 10px;hyphens:manual}
+.ls h2::after{content:"";display:block;height:14px;margin:20px 0 4px;background:url(balken.webp) left center/100% 100% no-repeat}[dir=rtl] .ls h2::after{transform:scaleX(-1)}
+.ls h3{font-size:1.75rem;letter-spacing:-.02em;margin-top:46px}.ls h4 .wi{white-space:nowrap;margin:0}.ls h4{font-size:1.3rem;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-start;text-wrap:balance}
+.ls .ei{font-size:1.25rem;line-height:1.4}
+/* Inhalt: vom Tag zur Nacht */
+.lt nav{margin-top:28px;padding:16px 20px;border-radius:24px;background:#F6F1FD url(papier.webp);background-blend-mode:multiply}
+.lt nav a i{width:34px;height:34px;line-height:34px;font-size:1.05rem;box-shadow:inset 0 1.5px 0 #ffffff73,0 2px 4px #00000033}.lt nav li:nth-child(1) i{background:#F2B200;color:#1D1B2F}.lt nav li:nth-child(2) i{background:#E0661C}.lt nav li:nth-child(3) i{background:#BE3A72}.lt nav li:nth-child(4) i{background:#4A3C96}
+/* Karten: Papier mit Motiv */
+.kt{border-radius:22px;padding:20px 20px 14px;background:var(--k) url(papier.webp);background-blend-mode:multiply;box-shadow:inset 0 1.5px 0 #ffffffb0,inset 0 -1.5px 0 #0000001a,0 2px 5px #2a24381f}[class*=" m-"]{padding-bottom:44px}
+.ic{flex:none;color:var(--i)}.ic svg{display:block;width:27px;height:27px}.ls h4 .ic.rd{width:40px;height:40px;margin:-6px 2px 0 0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 34% 26%,color-mix(in srgb,var(--b) 62%,#fff),var(--b) 62%);box-shadow:0 2px 5px #2a243840}.ls h4 .ic.rd svg{width:23px;height:23px}.kt>p>.ic{display:inline-block;vertical-align:-.42em;margin-inline-end:8px}.kt>p:first-child:has(>.ic){padding-inline-start:46px}.kt>p:first-child>.ic{position:absolute;inset-inline-start:0;top:0;margin:0}.kt>p:first-child>.ic svg{width:33px;height:33px}
+.wi{background:#FFF1F0;color:#A3201F;border:1.5px solid #F3C9C5;font-size:.86rem;padding:1px 11px 1px 26px;position:relative;margin:3px 0 0;line-height:1.55}.wi::before{content:"";position:absolute;left:10px;top:50%;width:9px;height:9px;margin-top:-4.500px;border-radius:50%;background:#D62828}
+/* Der Himmel */
+.himmel{position:relative;margin:54px calc(50% - 50vw) 0;padding:44px max(18px,calc(50vw - 330px)) 0;border-radius:38px;overflow:clip;background:linear-gradient(#9fd3ee,#ffe7ae 24%,#ffa45f 44%,#d9669c 62%,#4b3f8f 78%,#141b4a 92%)}
+.himmel>*{position:relative;z-index:1}.himmel h3{margin:0 0 2px;font-size:2.05rem;color:#17325a}.himmel .kl{color:#1f3f66;font-size:1.1rem;font-weight:700}
+.szr{position:absolute!important;z-index:0!important;inset:0;pointer-events:none}.sz{position:sticky;top:0;height:100vh;height:100svh;max-height:100%;overflow:hidden}
+.sz i{position:absolute}.sz .h{inset:0;background-size:cover;background-position:center;will-change:opacity}.sz .h0{background-image:url(himmel-tag.webp)}.sz .h1{background-image:url(himmel-abend.webp)}.sz .h2{background-image:url(himmel-daemmerung.webp)}.sz .h3{background-image:url(himmel-nacht.webp)}
+.sz .sonne,.sz .mond{width:168px;height:168px;margin:-84px 0 0 -84px;background:url(sonne.webp) center/100% 100%;will-change:transform}.sz .mond{background-image:url(mond.webp)}
+.land{position:absolute;left:50%;bottom:74px;width:max(480px,100%);aspect-ratio:480/190;transform:translateX(-50%)}.land i{inset:0 0 -76px;background:url(huegel-tag.webp) top/100% calc(100% - 76px) no-repeat,linear-gradient(#487f5a,#3b6e4b) bottom/100% 78px no-repeat}.land .ln{background-image:url(huegel-nacht.webp),linear-gradient(#131943,#0f1438)}
+.fenster{position:absolute;left:62.7%;top:56.300%;width:3.750%;height:7.400%;background:linear-gradient(90deg,#0000 47%,#6b4a12 47% 53%,#0000 53%),linear-gradient(#0000 46%,#6b4a12 46% 54%,#0000 54%),#FFD85E;box-shadow:0 0 14px 5px #ffcf5a99,0 0 46px 16px #ffb93a55;opacity:0;transition:opacity .5s}.fenster.an{opacity:1}
+.zz{position:absolute;left:68%;top:20%;color:#dfe6ff;font:800 20px/1 var(--head);opacity:0}.zz b{position:absolute;left:0;top:0;opacity:0}.schlaeft .zz{opacity:1}
+/* Zeiten und Karten im Himmel */
+.himmel .zt{padding:0;margin:26px 0 0}.himmel .zt>li:nth-child(odd){margin-inline-end:24px!important}.himmel .zt>li:nth-child(even){margin-inline-start:24px!important}.himmel .zt>li{position:relative;border:0;margin:0 0 98px!important;padding:38px 20px 16px;border-radius:24px;background:#fffdf8f5;box-shadow:0 10px 26px #0e123d3d,inset 0 1.5px 0 #fff}
+.himmel .zt>li::before{display:none}.himmel .zt>li>span{position:absolute;top:-21px;inset-inline-start:16px;margin:0;padding:6px 20px;font:700 1.16rem/1.45 var(--head);border:3px solid #fff;box-shadow:0 3px 9px #0e123d59,inset 0 2px 0 #ffffff59;color:#fff}
+.himmel .zt>li:nth-child(1)>span{background:#F2B200;color:#1D1B2F}.himmel .zt>li:nth-child(2)>span{background:#D9601A}.himmel .zt>li:nth-child(3)>span{background:#BE3A72}.himmel .zt>li:nth-child(4)>span{background:#6A4BA6}.himmel .zt>li:nth-child(5)>span{background:#262F6E}
+.himmel .zt>li>b{font-size:1.36rem;display:inline}.himmel .zt>li>.ic{display:inline-block;vertical-align:-.34em;margin-inline-end:9px}.himmel .zt .wi{margin:6px 0 2px}.himmel .zt br{display:none}
+.himmel .zt>li>b+br{display:block;content:"";margin-top:5px}
+.himmel::after{content:"";display:block;height:min(46svh,380px)}
+/* Tipps mit runden Knöpfen */
+.ls .dl>li{border:0;padding:4px 0 0;padding-inline-start:68px;position:relative;min-height:58px;margin-bottom:24px}.dl b,.st b{font:700 1.24rem/1.25 var(--head)}
+.dl .ic{position:absolute;inset-inline-start:0;top:2px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 34% 26%,#fff 0,color-mix(in srgb,var(--b) 88%,#fff) 34%,var(--b) 62%,color-mix(in srgb,var(--b) 80%,var(--i)) 100%);box-shadow:0 3px 7px #2a243840,inset 0 -2px 4px #0000001f,inset 0 2px 2px #fff}
+.dl .w .ic::after{content:"";position:absolute;top:-2px;inset-inline-end:-2px;width:15px;height:15px;box-sizing:border-box;border:2.5px solid #fff;border-radius:50%;background:#D62828}.dl .wi,.st .wi{display:table}.dl .wi+br,.st .wi+br{display:none}
+/* Sonnenaufgang auf Seite 2 */
+#s2{position:relative;margin-top:0;padding-top:120px}#s2>*{position:relative;z-index:1}
+.auf{position:absolute!important;z-index:0!important;top:0;left:calc(50% - 50vw);width:100vw;height:470px;overflow:hidden;pointer-events:none;background:linear-gradient(#FFE3AE,#FFF1D2 45%,#fff0)}.auf i{position:absolute;right:max(4px,calc(50vw - 350px));top:14px;width:150px;height:150px;background:url(sonne.webp) center/100% 100%;will-change:transform}
+/* Nachts wach? Der Bildschirm wird dunkel */
+.nacht{margin:44px calc(50% - 50vw)!important;padding:42px max(20px,calc(50vw - 330px)) 34px;border-radius:38px;color:#fff;background:linear-gradient(#141b4a00,#18215aa6 16% 90%,#18215a4d),#141b4a url(himmel-nacht.webp) center top/cover;background-blend-mode:normal;box-shadow:none}.nacht::after{display:none}
+.nacht h3{font-size:2.05rem;margin:0 0 4px}.nacht .kl{color:#FFE7A0;font-size:1.13rem;font-weight:700}.nacht .ic{color:#FFE28A;display:inline-block;vertical-align:-.12em;margin-inline-end:10px}.nacht .ic svg{width:34px;height:34px}
+.nacht .st{margin-top:22px}.ls .nacht .st>li{padding-inline-start:60px;margin-bottom:22px}.ls .nacht .st>li::before{width:42px;height:42px;font:800 1.3rem/42px var(--head);background:radial-gradient(circle at 36% 30%,#FFF3C2,#FFDF7F 60%,#EDBB45);color:#1A2050;box-shadow:0 0 18px #ffe28a66}
+.nacht .wi{background:#fff}
+.st4{position:absolute;z-index:0!important;width:5px;height:5px;border-radius:50%;background:#FFF6D5;box-shadow:0 0 7px 2px #fff3c480}
+/* Ausfüllseiten: Schlaftagebuch */
+.au{border:0;background:#F6F1FD;border-radius:22px;padding:18px;margin:22px 0 24px}
+.tb{background:#fff;border-radius:18px;padding:34px 18px 16px;box-shadow:0 0 0 1.5px #ddd6ee,0 5px 14px #2a24381f;position:relative}.tb::before{content:"";position:absolute;left:16px;right:16px;top:-10px;height:30px;background:repeating-linear-gradient(90deg,#0000 0 11px,#5d5a78 11px 12.500px,#d4d1e4 12.500px 14.500px,#77738f 14.500px 16px,#0000 16px 27px) top/100% 21px no-repeat,radial-gradient(circle at 13.500px 20px,#d9d3ea 4.500px,#0000 5px) 0 0/27px 30px repeat-x}
+.tb>em{background:#FFF0C4}.tb dl{display:grid;grid-template-columns:minmax(0,10.500em) minmax(0,1fr)}.tb dt,.ls .tb dd{margin:0;padding:9px 0 8px;border-bottom:1.5px solid #dcd6ec;line-height:1.35}.tb dt{padding-inline-end:12px;font-size:1.02rem}
+.lt .sources{margin-top:60px}
+@keyframes funkeln{50%{opacity:.15;transform:scale(.5)}}@keyframes zz{0%{opacity:0;transform:translate(0,0) scale(.6)}25%{opacity:.95}100%{opacity:0;transform:translate(34px,-74px) scale(1.5)}}
+@media(prefers-reduced-motion:no-preference){
+ .st4{animation:funkeln var(--d,3s) ease-in-out infinite}.schlaeft .zz b{animation:zz 4.500s ease-out infinite}.schlaeft .zz b:nth-child(2){animation-delay:1.500s}.schlaeft .zz b:nth-child(3){animation-delay:3s}
+ .js .dl .ic{transition:transform .6s cubic-bezier(.3,1.7,.5,1);transform:scale(.55) rotate(-25deg)}.js .dl .da .ic{transform:none}
+ .js .himmel .zt>li>span{transition:transform .55s cubic-bezier(.3,1.7,.5,1);transform:scale(.7)}.js .himmel .zt>li.da>span{transform:none}
+}
