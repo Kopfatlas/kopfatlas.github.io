@@ -97,7 +97,7 @@ def qr_svg(url):
 
 
 # Trennstellen für lange Wörter auf den schmalen Briefmarken
-TRENN = {'Selbstfürsorge': 'Selbst&shy;fürsorge', 'Verhaltensaktivierung': 'Verhaltens&shy;aktivierung', 'comportamentală': 'comporta&shy;mentală', 'Поведенческая': 'Поведен&shy;ческая', 'behawioralna': 'behawio&shy;ralna', 'Davranışsal': 'Davranış&shy;sal'}
+TRENN = {'Selbstfürsorge': 'Selbst&shy;fürsorge', 'Verhaltensaktivierung': 'Verhaltens&shy;aktivierung', 'comportamentală': 'comporta&shy;mentală', 'Поведенческая': 'Поведен&shy;ческая', 'behawioralna': 'behawio&shy;ralna', 'Davranışsal': 'Davranış&shy;sal', 'Зацикливание': 'Зацикли&shy;вание', 'Осознанность': 'Осознан&shy;ность', 'Усвідомленість': 'Усвідом&shy;леність', 'Zamartwianie': 'Zamartwia&shy;nie'}
 
 
 def marke(s):
@@ -182,7 +182,7 @@ h1 em:after{{content:"";position:absolute;left:-1mm;right:-1mm;bottom:.6mm;heigh
 .g12{{gap:3mm}} .g12 .c{{gap:1.4mm;padding:2mm 2.5mm}} .g12 .st{{width:{'22.6mm' if lang == 'ro' else '24mm'};padding:2mm}} .g12 .lb{{font-size:{'4.1pt' if lang == 'ru' else '4.6pt'};letter-spacing:.2px}} .g12 .ttl{{font-size:{g12t};line-height:{'1.3' if rtl else '1.02'};margin-bottom:.4mm}} .g12 .ds{{font-size:7.9pt;line-height:1.2}}
 /* ab 13 Blättern: 3 Spalten, Karten quer; die letzte Karte füllt die freie Restbreite (auch bei 11) */
 .g13{{gap:3mm}} .g13 .c{{flex-direction:row;justify-content:flex-start;gap:2.6mm;padding:2mm 2.6mm;text-align:start}} .g13 .st{{width:25mm;padding:2mm}} .g13 .lb{{font-size:4.4pt;letter-spacing:.1px}} .g13 .ttl{{font-size:11.5pt;line-height:1.04;margin-bottom:.8mm}} .g13 .ds{{font-size:7.7pt;line-height:1.2}} .g13 .url{{font-size:5.6pt;text-align:start;margin-top:.8mm}}
-.g13 .c:last-child .ttl{{font-size:14pt}} .g13 .c:last-child .ds{{font-size:8.8pt}} .g13 .c:last-child .url{{font-size:6.6pt}} .g13 .c.br{{justify-content:center;gap:5mm}} .g13 .c.br .tx{{flex:0 1 auto}}
+.g13 .c.br .ttl{{font-size:14pt}} .g13 .c.br .ds{{font-size:8.8pt}} .g13 .c.br .url{{font-size:6.6pt}} .g13 .c.br{{justify-content:center;gap:5mm}} .g13 .c.br .tx{{flex:0 1 auto}}
 .ft{{flex:none;display:flex;align-items:center;gap:6mm;background:#1D1B2F;color:#FBF6EE;border-radius:6mm;padding:4mm 6mm}}
 .ft .t{{flex:1}} .lh{{font-family:"Bricolage Grotesque","Rubik","Cairo",sans-serif;font-weight:800;font-size:12.5pt}}
 .ft p{{font-size:9pt;line-height:1.45;opacity:.9;margin-top:1mm}} .ft .n{{margin-top:1.5mm}} .ft .n b{{color:#F2B200}}
@@ -216,7 +216,8 @@ def main(langs):
                 if(document.documentElement.scrollHeight>H+1) return true;
                 for(const c of document.querySelectorAll('.g .c')){const R=r(c);
                   for(const k of c.querySelectorAll('.tx,.st')){const K=r(k); if(K.top<R.top-1||K.bottom>R.bottom+1||K.left<R.left-1||K.right>R.right+1) return true;}
-                  const tx=c.querySelector('.tx'); if(tx.scrollHeight>tx.clientHeight+1) return true;}
+                  const tx=c.querySelector('.tx'); if(tx.scrollHeight>tx.clientHeight+1) return true;
+                  const T=c.querySelector('.ttl'); if(T.scrollWidth>T.clientWidth+1) return T.textContent;}
                 if(r(document.querySelector('.foot')).bottom>H-20) return true;
                 return false;})()""")
             raw = tmpdir / f"{lang}.raw.pdf"
@@ -224,7 +225,7 @@ def main(langs):
             pg.screenshot(path=str(tmpdir / f"{lang}.png"), full_page=True)
             fix(str(raw), str(out / f"{lang}.pdf")); raw.unlink()
             _, _, errs = check(str(out / f"{lang}.pdf"))
-            print(f"{lang}: {'ÜBERLAUF! ' if over else ''}{'Schriftfehler ' + str(errs[:2]) if errs else 'OK'}")
+            print(f"{lang}: {f'ÜBERLAUF! {over} ' if over else ''}{'Schriftfehler ' + str(errs[:2]) if errs else 'OK'}")
         b.close()
 
 

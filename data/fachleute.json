@@ -1370,6 +1370,218 @@
     ],
     "weiter": "Einzeln weiterarbeiten: schwere Ereignisse nur begleitet."
    }
+  },
+  "trauma": {
+   "wozu": "Erklären, was ein Trauma ist, wie sich eine PTBS zeigt und dass man sie behandeln kann. Jede Seite beantwortet eine Frage und geht auch einzeln.",
+   "passt": [
+    "Nach einem schlimmen Erlebnis, Verdacht auf PTBS",
+    "Flucht, Gewalt, schwerer Unfall",
+    "Vorbereitung auf eine traumafokussierte Therapie",
+    "Gespräch mit Angehörigen (Seite 4)"
+   ],
+   "vorsicht": [
+    "Nicht nach Einzelheiten fragen: Das Blatt erklärt, es ist keine Konfrontation",
+    "Dissoziation: kurz halten, Augen offen, zwischendurch Ort und Datum nennen",
+    "Kein Test: Die Diagnose braucht ein strukturiertes Gespräch"
+   ],
+   "zehn": [
+    [
+     "0–2",
+     "Erlaubnis",
+     "„Sie müssen nichts erzählen. Ich erkläre heute nur, was im Kopf passiert.“"
+    ],
+    [
+     "2–5",
+     "Seite 1",
+     "Der Schrank im Kopf. „Kennen Sie das, dass die Tür aufspringt?“ Ja oder Nein reicht."
+    ],
+    [
+     "5–8",
+     "Seite 3",
+     "Drei Zeichen zeigen. Die Person tippt nur an, was passt."
+    ],
+    [
+     "8–10",
+     "Seite 4",
+     "Die vier Schritte einmal zusammen machen: Augen auf, Füße, 5-4-3, Satz sagen."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Andere haben viel Schlimmeres erlebt.“",
+     "Es ist kein Vergleich. Diese Beschwerden zählen auch."
+    ],
+    [
+     "„Ich hätte mich wehren müssen.“",
+     "Erstarren ist ein Schutz des Körpers, keine Entscheidung (Seite 1)."
+    ],
+    [
+     "„Wenn ich darüber rede, wird es nur schlimmer.“",
+     "Kurz kann es schwerer werden. Auf Dauer hilft genau diese Arbeit am besten, in Ihrem Tempo."
+    ],
+    [
+     "„Ich werde verrückt.“",
+     "Das sind häufige Reaktionen auf etwas Extremes. Dafür gibt es Behandlung."
+    ]
+   ],
+   "satz": "Die Erinnerung verschwindet nicht. Aber sie bekommt ihren Platz.",
+   "bis": "Nur der Kasten „Wenn die Erinnerung kommt“ (Seite 4). In ruhigen Momenten üben, auch geführt über den kleinen QR-Code.",
+   "kultur": "Nicht jede Familie benutzt das Wort Trauma: „Wie nennt man das bei Ihnen?“ Schweigepflicht ansprechen, auch die der Dolmetschenden. Geflüchtete früh bei einem Psychosozialen Zentrum anmelden.",
+   "belegt": [
+    [
+     "Traumafokussierte Therapie ist erste Wahl: EMDR SMD −2,07 [−2,70; −1,44], TF-KVT −1,46 gegenüber Warteliste (90 Studien, N = 6.560, Qualität niedrig bis mittel).",
+     "Mavranezouli et al. 2020, Psychological Medicine",
+     "https://doi.org/10.1017/S0033291720000070"
+    ],
+    [
+     "Vieles bessert sich von selbst: PTBS bei 27 % nach einem Monat, bei 18 % nach drei Monaten.",
+     "Diamond et al. 2022, European Journal of Psychotraumatology",
+     "https://doi.org/10.1080/20008198.2022.2066456"
+    ],
+    [
+     "Psychosoziale Zentren 2024: 55 % der Gespräche mit Sprachmittlung, im Schnitt 7,4 Monate bis zum ersten Therapietermin.",
+     "BPSZ, Versorgungsbericht 2026",
+     "https://www.baff-zentren.org/wp-content/uploads/2026/06/BPSZ_VB2026_web.pdf"
+    ]
+   ],
+   "gruppe": {
+    "titel": "Der Schrank im Kopf",
+    "ziel": "Verstehen, was ein Trauma im Kopf macht, und eine Hilfe für schwere Momente kennen. Niemand erzählt Erlebtes.",
+    "groesse": "4–8 Personen, zu zweit leiten",
+    "material": [
+     "Blatt Trauma für alle",
+     "Karton mit Deckel, fünf Tücher oder Pullover",
+     "Handy oder Tablet mit „Üben“ (5-4-3-2-1)"
+    ],
+    "ablauf": [
+     [
+      "0–6",
+      "Ankommen",
+      "„Wir reden heute allgemein über Trauma, nicht über eigene Erlebnisse. Jede Person darf rausgehen und wiederkommen.“"
+     ],
+     [
+      "6–16",
+      "Der Karton",
+      "Tücher schnell hineinstopfen: Der Deckel geht nicht zu. Dann zusammen falten: Er schließt. „So ähnlich ist es mit Erinnerungen.“ Seite 1."
+     ],
+     [
+      "16–27",
+      "Drei Zeichen",
+      "Seite 3. Zu jedem Zeichen: „Woran würde eine gute Freundin das merken?“ In der dritten Person bleiben."
+     ],
+     [
+      "27–38",
+      "Vier Schritte",
+      "„Wenn die Erinnerung kommt“ (Seite 4) gemeinsam üben, Augen offen. Danach: „Was davon hat am meisten geholfen?“"
+     ],
+     [
+      "38–45",
+      "Was hilft",
+      "Seite 4: Therapie, Alltag, Angehörige. Wo gibt es hier Hilfe? Adressen mitgeben."
+     ],
+     [
+      "45–50",
+      "Abschluss",
+      "Füße spüren, heutiges Datum sagen. „Was mache ich heute noch Gutes?“"
+     ]
+    ],
+    "fragen": [
+     "Was gibt Ihnen im Alltag Halt?",
+     "Woran merken andere, dass jemand gerade „weg“ ist?",
+     "Was hilft dann, was lieber nicht?"
+    ],
+    "achten": [
+     "Beginnt jemand zu erzählen: freundlich stoppen. „Das ist wichtig und gehört in Ihr Einzelgespräch.“",
+     "Bei Dissoziation geht eine Leitung mit nach draußen.",
+     "Vorher einzeln fragen, ob die Gruppe gerade passt."
+    ],
+    "weiter": "Einzeln: Diagnose klären und traumafokussierte Therapie besprechen. In der Gruppe weiter mit Skills, Seite 3."
+   }
+  },
+  "krisenplan": {
+   "wozu": "Gemeinsam einen Plan für Krisen schreiben. Zuerst die Suizidalität einschätzen, dann ausfüllen.",
+   "zeit": "In 30 Minuten",
+   "ohne": "Keine Gruppenstunde: Den Krisenplan immer einzeln ausfüllen.",
+   "passt": [
+    "Suizidgedanken jetzt oder früher",
+    "Nach einer Krise oder einem Versuch",
+    "Vor Entlassung oder Wochenende"
+   ],
+   "vorsicht": [
+    "Kein Ersatz für die Risikoeinschätzung. Akute Gefahr: handeln statt ausfüllen",
+    "Nie als Hausaufgabe mitgeben",
+    "Stufe 3: keine Orte mit Alkohol oder Drogen"
+   ],
+   "zehn": [
+    [
+     "0–5",
+     "Stufe 1",
+     "„Womit fing die letzte Krise an?“ Daraus die Warnzeichen notieren."
+    ],
+    [
+     "5–10",
+     "Stufe 2",
+     "Was half allein? Bei Hürden etwas anderes suchen."
+    ],
+    [
+     "10–15",
+     "Stufe 3",
+     "Nicht jeder mag viele Menschen: Ein Anruf reicht. Es geht um Ablenkung, niemand muss von der Krise erzählen."
+    ],
+    [
+     "15–20",
+     "Stufe 4 und 5",
+     "Namen und Nummern gleich im Handy speichern."
+    ],
+    [
+     "20–26",
+     "Seite 2",
+     "Abstand schaffen: Was, wer hilft, bis wann? Dann die Gründe weiterzumachen."
+    ],
+    [
+     "26–30",
+     "Schluss",
+     "Wo liegt der Plan? Kopie in die Akte, Termin zum Nachschauen."
+    ]
+   ],
+   "hoert": [
+    [
+     "„Unter Menschen gehen schaffe ich nicht.“",
+     "Muss nicht sein. Was nicht passt, darf wegbleiben. Anrufen, schreiben oder ein Tier zählen auch."
+    ],
+    [
+     "„Mir hilft sowieso nichts.“",
+     "„Was hat es beim letzten Mal ein wenig leichter gemacht?“"
+    ],
+    [
+     "„Ich will niemandem zur Last fallen.“",
+     "„Wie wäre es umgekehrt für Sie?“"
+    ],
+    [
+     "„Ich verspreche, mir nichts anzutun.“",
+     "Ein Versprechen ersetzt den Plan nicht. „Was tun Sie, wenn es wieder schwer wird?“"
+    ]
+   ],
+   "satz": "Hilft eine Stufe nicht: nächste Stufe.",
+   "bis": "Plan an den vereinbarten Platz, Karte in den Geldbeutel. Beim nächsten Termin: „Was haben Sie davon benutzt?“",
+   "kultur": "Viel Scham in manchen Familien und Religionen: trotzdem ruhig und direkt fragen. Vorher klären, dass wörtlich übersetzt wird.",
+   "belegt": [
+    [
+     "Pläne dieser Art senken suizidales Verhalten: RR 0,57 [0,41–0,80], NNT 16. Bei den Gedanken selbst kein Effekt.",
+     "Nuij et al. 2021, British Journal of Psychiatry",
+     "https://doi.org/10.1192/bjp.2021.50"
+    ],
+    [
+     "„Nicht-Suizid-Verträge“: kein Nachweis, dass sie schützen.",
+     "Stanley & Brown 2012, Cognitive and Behavioral Practice",
+     "https://www.rcpsych.ac.uk/docs/default-source/improving-care/nccmh/suicide-prevention/monthly-clinic/safety-planning-intervention_stanley_brown-2012.pdf"
+    ],
+    [
+     "Abstand zu gefährlichen Mitteln wirkt: Viele weichen nicht auf andere aus.",
+     "Yip et al. 2012, Lancet",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6191653"
+    ]
+   ]
   }
  },
  "weg": {
@@ -1653,6 +1865,26 @@
       "Schlaf ist oft die erste gemeinsame Baustelle."
      ]
     ]
+   ],
+   "krise": [
+    "Suizidgedanken, Krise",
+    [
+     [
+      "krisenplan",
+      1,
+      "Gemeinsam ausfüllen, etwa 30 Minuten."
+     ],
+     [
+      "skills",
+      3,
+      "Für Stufe 2: Was hilft ohne andere?"
+     ],
+     [
+      "werte",
+      1,
+      "Später: Wofür lohnt es sich?"
+     ]
+    ]
    ]
   },
   "rahmen": {
@@ -1683,7 +1915,8 @@
    "selbstfuersorge": "Ja.",
    "werte": "Ja. Den Schritt auf Seite 3 kurz nachbesprechen.",
    "lebenslinie": "Eher nein. Gemeinsam beginnen, zu Hause nur Schönes ergänzen.",
-   "trauma": "Nur nach einem Gespräch darüber."
+   "trauma": "Seite 1 bis 3 nach einem Gespräch darüber. Seite 4 ja.",
+   "krisenplan": "Nein. Immer gemeinsam ausfüllen, dann mitgeben."
   },
   "eine": {
    "schlaf": 1,
@@ -1699,12 +1932,15 @@
    "selbstfuersorge": 4,
    "werte": 3,
    "lebenslinie": 1,
-   "trauma": 1
+   "trauma": 1,
+   "krisenplan": 1
   },
   "besonders": {
    "lesen": [
     "Lesen oder Deutsch fällt schwer",
-    {}
+    {
+     "krisenplan": "Die eigene Sprache, Fotos oder kleine Zeichnungen reichen."
+    }
    ],
    "konz": [
     "Wenig Konzentration",
@@ -1719,7 +1955,9 @@
      "lebenslinie": "Nicht mitgeben. Gemeinsam beginnen, nur Stichworte.",
      "gefuehle": "„Zulassen“ (Seite 5) nur begleitet.",
      "angst": "Bei PTBS traumafokussiert behandeln, dieses Blatt nur zum Verstehen.",
-     "schlaf": "Albträume brauchen ein eigenes Vorgehen."
+     "schlaf": "Albträume brauchen ein eigenes Vorgehen.",
+     "trauma": "Kurz, Augen offen, mit Seite 4 aufhören.",
+     "krisenplan": "Stufe 3: lieber eine vertraute Person als volle Orte."
     }
    ],
    "psychose": [
@@ -1755,7 +1993,8 @@
   },
   "krise": {
    "t": "Zuerst: Suizidalität klären",
-   "p": "Offen nachfragen, Risiko einschätzen, Sicherheitsplan machen, Team einbeziehen. Kein Blatt ersetzt das. Danach kann ein Blatt das Gespräch ergänzen."
+   "p": "Offen nachfragen, Risiko einschätzen, Krisenplan gemeinsam ausfüllen, Team einbeziehen. Kein Blatt ersetzt das.",
+   "b": "krisenplan"
   }
  }
 }

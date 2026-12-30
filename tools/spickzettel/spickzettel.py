@@ -51,18 +51,18 @@ RAND = '<svg class="rand" viewBox="0 0 44 168" preserveAspectRatio="none"><path 
 
 
 def seiten(slug):
-    s, x, g, al = SH[slug], F['spick'][slug], F['spick'][slug]['gruppe'], F['allgemein']; c = s['band']; bild = f'{A}bilder/{slug}-w.webp'
+    s, x, g, al = SH[slug], F['spick'][slug], F['spick'][slug].get('gruppe'), F['allgemein']; c = s['band']; bild = f'{A}bilder/{slug}-w.webp'
     li = lambda L: ''.join(f'<li>{e(a)}</li>' for a in L); t = e(s['title']['de'])
     kopf = lambda k, h, p, z='': f'<header class="k{z}"><img src="{bild}">{RAND}<div><small>{k}</small><h1{" style='font-size:32px'" if len(h) > 18 and not z else ""}>{h}</h1><p>{p}</p></div></header>'
-    fuss = lambda n: f'<footer><span>{e(D["brand"])} · kopfatlas.github.io/fachleute/{slug}</span><span>Für Fachpersonen. Ersetzt keine eigene Einschätzung. · Seite {n} von 2</span></footer>'
-    v = (f'<section class="p">{kopf("SPICKZETTEL FÜR BEHANDELNDE", t, e(x["wozu"]))}<div class="i"><div class="r z"><div class="li"><h2 style="margin-bottom:10px">In 10 Minuten</h2><ul class="zt">'
+    fuss = lambda n: f'<footer><span>{e(D["brand"])} · kopfatlas.github.io/fachleute/{slug}</span><span>Für Fachpersonen. Ersetzt keine eigene Einschätzung. · Seite {n} von {2 if g else 1}</span></footer>'
+    v = (f'<section class="p">{kopf("SPICKZETTEL FÜR BEHANDELNDE", t, e(x["wozu"]))}<div class="i"><div class="r z"><div class="li"><h2 style="margin-bottom:10px">{e(x.get("zeit", "In 10 Minuten"))}</h2><ul class="zt">'
          + ''.join(f'<li><i>{a}</i><b>{e(b)}</b>{e(w)}</li>' for a, b, w in x['zehn']) + f'</ul><p class="sa">„{e(x["satz"])}“</p></div><div style="display:grid;gap:11px;align-content:start"><div class="kt"><h2>{ic("ja", 2.6)}Passt gut bei</h2><ul>{li(x["passt"])}</ul></div>'
          f'<div class="kt rot"><h2>{ic("acht")}Vorsicht</h2><ul>{li(x["vorsicht"])}</ul></div></div></div>'
          f'<div class="ho"><h2>{ic("frage")}Das kommt oft vor</h2>' + ''.join(f'<div><q>{e(a)}</q><p>{ic("weiter", 2.4)}{e(b)}</p></div>' for a, b in x['hoert']) + '</div>'
          f'<div class="r zw"><div class="kt"><h2>{ic("haus")}Bis zum nächsten Mal</h2>{e(x["bis"])}</div><div class="kt"><h2>{ic("welt")}Sprache und Kultur</h2>{e(x["kultur"])}</div></div>'
          f'<div class="be"><div><h2>Was ist belegt?</h2><ul>' + ''.join(f'<li>{e(a)} <em>{e(q)}</em></li>' for a, q, _ in x['belegt']) + f'</ul></div><div class="qr"><img src="{ROOT.as_uri()}/qr/de/{slug}.svg">Blatt öffnen</div></div></div>{fuss(1)}</section>')
-    A_ = g['ablauf']; lang = [int(a.split('–')[1]) - int(a.split('–')[0]) for a, *_ in A_]
-    r = (f'<section class="p">{kopf(f"GRUPPENSTUNDE · 50 MIN. · {t.upper()}", e(g["titel"]), e(g["ziel"]), " g")}<div class="i"><div class="r mg"><div class="kt"><h2>{ic("grp")}Gruppe</h2>{e(g["groesse"])}</div><div class="kt"><h2>{ic("box")}Material</h2>{e(" · ".join(g["material"]))}</div><div class="kt"><h2>{ic("frage")}Zu Beginn sagen</h2>{e(" ".join(al["regeln"]))}</div></div>'
+    A_ = g['ablauf'] if g else []; lang = [int(a.split('–')[1]) - int(a.split('–')[0]) for a, *_ in A_]
+    r = '' if not g else (f'<section class="p">{kopf(f"GRUPPENSTUNDE · 50 MIN. · {t.upper()}", e(g["titel"]), e(g["ziel"]), " g")}<div class="i"><div class="r mg"><div class="kt"><h2>{ic("grp")}Gruppe</h2>{e(g["groesse"])}</div><div class="kt"><h2>{ic("box")}Material</h2>{e(" · ".join(g["material"]))}</div><div class="kt"><h2>{ic("frage")}Zu Beginn sagen</h2>{e(" ".join(al["regeln"]))}</div></div>'
          f'<div class="bar">' + ''.join(f'<span style="flex:{n}"><b>{i}</b>{e(b) if n >= 7 and len(b) <= n * 1.45 else ""}</span>' for i, (n, (_, b, _)) in enumerate(zip(lang, A_), 1)) + '</div><div class="sk"><span>0 Min.</span><span>50 Min.</span></div><ul class="ab">'
          + ''.join(f'<li><i>{i}</i><u>{a}</u><div><b>{e(b)}</b>{e(w)}</div></li>' for i, (a, b, w) in enumerate(A_, 1)) + '</ul>'
          f'<div class="r zw"><div class="kt"><h2>{ic("frage")}Fragen für die Runde</h2><ul>{li(g["fragen"])}</ul></div><div class="kt rot"><h2>{ic("acht")}Worauf achten</h2><ul>{li(g["achten"])}</ul></div></div>'
@@ -84,7 +84,7 @@ def main():
         b = p.chromium.launch(executable_path=os.environ.get('CHROME_PATH', '/usr/bin/google-chrome')); g = b.new_page(viewport=dict(width=794, height=1123))
         for s in W:
             h = tmp / f'{s}.html'; h.write_text(seiten(s), encoding='utf-8'); g.goto(h.as_uri()); g.evaluate('document.fonts.ready'); g.wait_for_timeout(120); g.evaluate(FUELLEN)
-            print(f'{s:16} frei vorne {g.evaluate(PRUEF)[0]} · hinten {g.evaluate(PRUEF)[1]}'); g.pdf(path=str(Z / f'{s}.pdf'), prefer_css_page_size=True, print_background=True)
+            P = g.evaluate(PRUEF); print(f'{s:16} frei vorne {P[0]} · hinten {P[1] if len(P) > 1 else "keine Gruppenstunde"}'); g.pdf(path=str(Z / f'{s}.pdf'), prefer_css_page_size=True, print_background=True)
         b.close()
 
 

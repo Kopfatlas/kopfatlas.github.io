@@ -21,17 +21,18 @@
   function zeig() {
     if (!T.length || !R) { E.hidden = true; return; }
     var L = $('#wsp').value, kurz = B.indexOf('konz') >= 0 || B.indexOf('lesen') >= 0, h = '';
-    if (B.indexOf('suizid') >= 0) h += '<div class="fkr"><h3>' + esc(D.krise.t) + '</h3><p>' + esc(D.krise.p) + '</p></div>';
+    if (B.indexOf('suizid') >= 0) h += '<div class="fkr"><h3>' + esc(D.krise.t) + '</h3><p>' + esc(D.krise.p) + '</p><a href="../../de/' + D.krise.b + '/">Blatt Krisenplan</a> · <a href="../' + D.krise.b + '/">Spickzettel</a></div>';
     h += liste().map(function (x, i) {
       var s = x.s, n = kurz ? D.eine[s] : x.n, da = D.da[s].indexOf(L) >= 0, l = da ? L : 'de', sp = D.spick[s], P = [];
       if (kurz) P.push([0, 'Nur eine Seite nehmen: Seite ' + n + '. Mit den Bildern anfangen, laut mitlesen.']);
+      var ohne = D.ohne.indexOf(s) >= 0; if (R === 'gruppe' && ohne) P.push([1, 'Nicht in der Gruppe ausfüllen, immer einzeln.']);
       if (R === 'mit') P.push([0, 'Allein machbar? ' + D.mit[s]]);
       B.forEach(function (b) { var w = D.besonders[b] && D.besonders[b][s]; if (w) P.push([1, w]); });
       if (!da) P.push([1, 'Bisher nur auf Deutsch.' + (s === 'gefuehlsrad' ? ' Auf ' + D.sp[L] + ': Ratgeber Gefühle, Seite 2.' : s === 'gefuehlskurve' ? ' Auf ' + D.sp[L] + ': Ratgeber Gefühle, Seite 5.' : '')]);
       return '<article><div class="ko"><img src="../../assets/bilder/' + s + '-k.webp" alt="" width="960" height="672"><div>' + (i === 0 ? '<small>Zuerst</small>' : '') + '<h3>' + esc(D.titel[s]) + '</h3><p>Seite ' + n + ': ' + esc(x.w) + '</p></div></div>'
         + (P.length ? '<ul>' + P.map(function (p) { return '<li' + (p[0] ? ' class="a"' : '') + '>' + (p[0] ? D.i.a : D.i.w) + esc(p[1]) + '</li>'; }).join('') + '</ul>' : '')
         + '<nav><a href="../../' + l + '/' + s + '/#seite-' + n + '">Blatt öffnen' + (L !== 'de' && da ? '<br>(' + esc(D.sp[l]) + ')' : '') + '</a>'
-        + (sp ? '<a href="../' + sp + '/#' + (R === 'gruppe' ? 'gruppe' : 'zehn') + '">' + (R === 'gruppe' ? 'Gruppenstunde' : 'Spickzettel') + '</a>' : '')
+        + (sp ? '<a href="../' + sp + '/#' + (R === 'gruppe' && !ohne ? 'gruppe' : 'zehn') + '">' + (R === 'gruppe' && !ohne ? 'Gruppenstunde' : 'Spickzettel') + '</a>' : '')
         + (D.text[s].indexOf(l) >= 0 ? '<a href="../../' + l + '/' + s + '/text/#s' + n + '">Handy-Ansicht</a>' : '')
         + '<a href="../../pdf/' + s + '/' + l + '.pdf" target="_blank" rel="noopener">Drucken</a></nav></article>';
     }).join('');

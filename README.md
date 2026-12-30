@@ -65,10 +65,13 @@ Drei Mitmach-Seiten in allen 9 Sprachen, Reihe oben auf der Startseite. Adressen
 - **Seitenzahlen:** Die Texte nennen Seiten der Blätter. Ändert sich ein Blatt, hier mitprüfen (auch `weg.themen` und `weg.eine`).
 - **Neues Blatt:** Eintrag in `spick` und in `weg` (`themen`, `mit`, `eine`, `besonders`) ergänzen. Ohne Eintrag gibt es einfach keinen Spickzettel.
 - Die Zeiten einer Stunde ergeben immer genau 50 Minuten, die des Spickzettels 10. Jede Zahl unter „Was ist belegt?“ vorher nachschlagen.
+- **Blatt ohne Gruppenstunde** (Krisenplan): `gruppe` weglassen, dafür `ohne` (Hinweistext) und bei Bedarf `zeit` („In 30 Minuten“) eintragen. Der Wegweiser warnt dann bei „Gruppe“ von selbst.
 - Das PDF-Skript sucht je Seite die größte Schrift, die passt (13,2 bis 14,8 px). Meldet es „PASST NICHT“: Text kürzen, nicht kleiner setzen.
+
+- Hilfenummern im Text der Handy-Ansicht werden beim Bauen antippbar (`tel` in `build_lesen`). Neue Nummer? Dort ergänzen.
 
 ## Krisennummern, Stand, Rückmeldung (unten auf jeder Seite)
 
-- Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills und Grübeln (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).
+- Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills, Grübeln, Verhaltensaktivierung, Trauma und Krisenplan (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).
 - `stand` je Blatt und allgemein in `data/site.json` bei inhaltlichen Änderungen anpassen.
 - Adresse für „Fehler gefunden?“: `assets/app.js` (Klasse `.fehler`), dazu Impressum und Datenschutz.

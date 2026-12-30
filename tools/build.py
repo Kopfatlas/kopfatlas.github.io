@@ -30,6 +30,8 @@ ICONS = {
     "gauge": '<path d="M4.5 17a8 8 0 1 1 15 0"/><path d="M12 16l4.5-5"/><circle cx="12" cy="16.5" r="1.6"/><path d="M7.5 9.5l1 1M12 6v1.4M16.5 9.5l-1 1"/>',
     "sprout": '<path d="M6.5 15h11l-1.4 6H7.9z"/><path d="M12 15V8"/><path d="M12 10.5C12 7 9.5 4.8 5.5 4.8c0 3.7 2.6 5.7 6.5 5.7zM12 8c0-3 2.2-5 6-5 0 3.3-2.3 5-6 5z"/>',
     "tasse": '<path d="M4 9.5h12.5v4.2a5.3 5.3 0 0 1-5.3 5.3H9.3A5.3 5.3 0 0 1 4 13.700z"/><path d="M16.500 11h1.800a2.500 2.500 0 0 1 0 5H16"/><path d="M4 21.500h13"/><path d="M8 6.500c-1-1.300 1-2.200 0-3.700M12.300 6.500c-1-1.300 1-2.200 0-3.700"/>',
+    "schrank": '<rect x="3.5" y="5.5" width="17" height="14" rx="1.2"/><path d="M12 5.5v14M5 5.5L12 3l7 2.5M10 11.6v1.8M14 11.6v1.8M6 19.5v2M18 19.5v2"/>',
+    "treppe": '<path d="M3 20.5h4.5v-4H12v-4h4.5v-4H21"/><path d="M4 12.5L17 3.5"/><path d="M6 11.1v3.4M11 7.7v3.3M16 4.3v2.7"/>',
     "mosaik": '<rect x="3.5" y="3.5" width="7.4" height="7.4" rx="1.6"/><rect x="13.4" y="3.5" width="7.1" height="7.1" rx="1.6"/><rect x="3.5" y="13.4" width="7.1" height="7.1" rx="1.6"/><path d="M15 13.6l5.6 1.2-1 5.8-6-1.2z" fill="currentColor"/>',
     "wheel": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.6"/><path d="M12 3v6.4M12 14.6V21M3 12h6.4M14.6 12H21M5.6 5.6l4.5 4.5M13.9 13.9l4.5 4.5M18.4 5.6l-4.5 4.5M10.1 13.9l-4.5 4.5"/>',
     "wave": '<path d="M2.5 15.5c3.5 0 4.5-8 9-8s5.5 8 10 8"/><path d="M3 19.5c2 0 2-1.2 4.5-1.2s2.5 1.2 4.5 1.2 2-1.2 4.5-1.2 2.5 1.2 4.5 1.2"/><circle cx="11.5" cy="4" r="1.5"/>',
@@ -179,7 +181,7 @@ UEBEN = json.loads((ROOT / "data/ueben.json").read_text(encoding="utf-8"))
 UEBUNG = {"atmen": ("stress", 4, "bilder/gefuehlskurve-k.webp"), "muskeln": ("stress", 5, "ueben/muskeln.webp"),
           "anker": ("achtsamkeit", 3, "bilder/achtsamkeit-k.webp"), "sinne": ("skills", 3, "bilder/skills-k.webp")}
 UEBEN_QR = {"atmen": "atmen", "pmr": "muskeln", "anker": "anker", "sinne": "sinne"}   # gedruckte QR-Codes neben den Übungen: /<sprache>/ueben/<pfad> -> Übung. Pfade nie ändern, höchstens ergänzen!
-UEBEN_ZU = {"stress": ["atmen", "muskeln"], "achtsamkeit": ["anker", "sinne"], "skills": ["sinne", "atmen"]}   # auf diesen Blattseiten verlinkt
+UEBEN_ZU = {"stress": ["atmen", "muskeln"], "achtsamkeit": ["anker", "sinne"], "skills": ["sinne", "atmen"], "trauma": ["sinne"]}   # auf diesen Blattseiten verlinkt
 
 
 def titel_von(slug, lang):
@@ -290,7 +292,8 @@ def build_lesen(s, lang):
     t = re.sub(r"@@SEITE\|(\d+)@@", lambda m: f'<small>{e(ui["page"].format(n=m[1], m=len(S)))}</small>' if len(S) > 1 else "", t)
     t = re.sub(r"@@AUS\|(\d+)@@", lambda m: f'<div class="au"><p>{e(ui["txt_aus"])}</p><a class="pill" href="../#seite-{m[1]}">{svg(UI_ICONS["lupe"], 2)}{e(ui["txt_seite"])}</a><a class="pill" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}{e(ui["print"])}</a></div>', t)
     # Hilfenummern antippbar und nie umbrechen
-    t = re.sub(r"<b>(112|110|116 ?\d{3}|0[\d ]{8,})</b>", lambda m: f'<a class="tel" dir="ltr" href="tel:{m[1].replace(" ", "")}">{m[1]}</a>', t)
+    def tel(m): return f'<a class="tel" dir="ltr" href="tel:{m[0].replace(" ", "")}">{m[0]}</a>'   # Hilfenummern überall antippbar, nur im sichtbaren Text, nie in Platzhaltern oder Tags
+    t = "".join(x if x[:1] == "<" or x[:2] == "@@" else re.sub(r"(?<![\d,.–-])(?:112|116 1(?:17|23)|0800 111 0 (?:111|222)|030 44[03] (?:308 454|509 821))(?![\d,.]\d|\d)", tel, x) for x in re.split(r"(<[^>]+>|@@[^@]+@@)", t))
     t = re.sub(r"@@UEB\|(\w+)@@", lambda m: f'<p><a class="pill ub" href="../../ueben/#{UEBEN_QR[m[1]]}">{svg(QR_SPIEL, 2.2)}{e(UEBEN[lang]["link"])}</a></p>', t)
     t = t.replace("@@WICHTIG@@", e(ui["txt_wichtig"])).replace("@@BSP@@", e(ui["txt_bsp"]))
     assert "@@" not in t, (slug, lang)
@@ -463,23 +466,23 @@ def build_fachleute():
         slug = s["slug"]; x = FACH["spick"].get(slug)
         if not x:
             continue
-        g = x["gruppe"]; t = s["title"]["de"]; pdf = f"../../pdf/fachleute/{slug}.pdf"; dauer = [int(a.split("–")[1]) - int(a.split("–")[0]) for a, *_ in g["ablauf"]]
-        body = (f'<div class="fa"><nav class="fsp"><a href="#zehn">In 10 Minuten</a><a href="#gruppe">Gruppenstunde</a></nav>'
-                f'<h2 id="zehn">In 10 Minuten</h2><ul class="fz">' + "".join(f"<li><i>{a}</i><b>{e(b)}</b>{e(w)}</li>" for a, b, w in x["zehn"]) + f'</ul><p class="fs">„{e(x["satz"])}“</p>'
+        g = x.get("gruppe"); t = s["title"]["de"]; pdf = f"../../pdf/fachleute/{slug}.pdf"; zeit = x.get("zeit", "In 10 Minuten"); dauer = [int(a.split("–")[1]) - int(a.split("–")[0]) for a, *_ in g["ablauf"]] if g else []
+        body = (f'<div class="fa">' + (f'<nav class="fsp"><a href="#zehn">{zeit}</a><a href="#gruppe">Gruppenstunde</a></nav>' if g else '') +
+                f'<h2 id="zehn">{zeit}</h2><ul class="fz">' + "".join(f"<li><i>{a}</i><b>{e(b)}</b>{e(w)}</li>" for a, b, w in x["zehn"]) + f'</ul><p class="fs">„{e(x["satz"])}“</p>'
                 f'<div class="f2">{kt("ja", "Passt gut bei", li(x["passt"]))}{kt("acht", "Vorsicht", li(x["vorsicht"]), " rot")}</div>'
                 '<h2>Das kommt oft vor</h2><div class="fh">' + "".join(f"<div><b>{e(a)}</b><p>{svg(FI['weiter'], 2.4)}{e(b)}</p></div>" for a, b in x["hoert"]) + "</div>"
                 f'<div class="f2">{kt("haus", "Bis zum nächsten Mal", f"<p>{e(x['bis'])}</p>")}{kt("welt", "Sprache und Kultur", f"<p>{e(x['kultur'])}</p>")}</div>'
                 f'<h2>Was ist belegt?</h2>{beleg(x["belegt"])}'
-                f'<section class="fgr" id="gruppe"><small>Gruppenstunde · 50 Minuten</small><h2>{e(g["titel"])}</h2><p>{e(g["ziel"])}</p>'
+                + (f'<section class="fgr" id="gruppe"><small>Gruppenstunde · 50 Minuten</small><h2>{e(g["titel"])}</h2><p>{e(g["ziel"])}</p>'
                 f'<div class="f2">{kt("box", "Gruppe und Material", f"<p>{e(g['groesse'])}</p>" + li(g["material"]))}{kt("frage", "Zu Beginn sagen", li(FACH["allgemein"]["regeln"]))}</div>'
                 '<div class="fba" aria-hidden="true">' + "".join(f'<span style="flex:{n}">{i}</span>' for i, n in enumerate(dauer, 1)) + '</div><div class="fsk"><span>0 Min.</span><span>50 Min.</span></div><ul class="fg">'
                 + "".join(f"<li><i>{i}</i><u>{a} Min.</u><b>{e(b)}</b>{e(w)}</li>" for i, (a, b, w) in enumerate(g["ablauf"], 1)) + "</ul>"
                 f'<div class="f2">{kt("frage", "Fragen für die Runde", li(g["fragen"]))}{kt("acht", "Worauf achten", li(g["achten"]), " rot")}</div>'
-                f'{kt("weiter", "So geht es weiter", "<p>" + e(re.sub("^Folgestunde: ", "", g["weiter"])) + "</p>")}</section><p class="note">{e(FACH["allgemein"]["hinweis"])}</p></div>')
+                f'{kt("weiter", "So geht es weiter", "<p>" + e(re.sub("^Folgestunde: ", "", g["weiter"])) + "</p>")}</section>' if g else f'<div class="fk rot">{"<p>" + e(x["ohne"]) + "</p>"}</div>') + f'<p class="note">{e(FACH["allgemein"]["hinweis"])}</p></div>')
         url = f"{BASE}/fachleute/{slug}/"
         fuss = (f'<div class="act"><div class="wrap"><a class="b p" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}Drucken (A4)</a><a class="b" href="../../de/{slug}/">{svg(UI_ICONS["lupe"], 2)}Blatt</a>'
                 f'<button class="b" type="button" data-share="{url}" data-title="Spickzettel {e(t)} – {e(D["brand"])}" data-copied="{e(UI["de"]["copied"])}">{svg(UI_ICONS["share"], 2)}{e(UI["de"]["share"])}</button></div></div>')
-        fach_seite(f"fachleute/{slug}/", f"Spickzettel {t}", body, kopfbild(f"{slug}-w", t, x["wozu"], "Für Behandelnde", "../", "../../"), s["band"], f'Spickzettel und fertige Gruppenstunde zum Blatt {t}, für Behandelnde.', slug, fuss)
+        fach_seite(f"fachleute/{slug}/", f"Spickzettel {t}", body, kopfbild(f"{slug}-w", t, x["wozu"], "Für Behandelnde", "../", "../../"), s["band"], f'Spickzettel{" und fertige Gruppenstunde" if g else ""} zum Blatt {t}, für Behandelnde.', slug, fuss)
     # Wegweiser
     W = FACH["weg"]; da = {s["slug"] for s in SHEETS}
     themen = {k: [n, [b for b in B if b[0] in da]] for k, (n, B) in W["themen"].items()}
@@ -489,7 +492,7 @@ def build_fachleute():
             f'<section><h2>Etwas zu beachten?</h2><div class="wch">{"".join(chip("b", k, v[0]) for k, v in W["besonders"].items())}</div></section>'
             '<section><h2><label for="wsp">Sprache der Person</label></h2><select id="wsp">' + "".join(f'<option value="{l["code"]}">{e(l["name"])}</option>' for l in LANGS) + "</select></section>"
             f'<section id="erg" hidden aria-live="polite"><h2 tabindex="-1">Das passt</h2><div class="we2"></div><button class="pill sv" type="button" data-neu="1" style="margin-top:18px">Neu auswählen</button></section></div><p class="note">{e(FACH["allgemein"]["hinweis"])} Nichts wird gespeichert.</p>')
-    dat = {"themen": themen, "mit": W["mit"], "eine": W["eine"], "besonders": {k: v[1] for k, v in W["besonders"].items()}, "krise": W["krise"], "titel": {s["slug"]: s["title"]["de"] for s in SHEETS},
+    dat = {"themen": themen, "mit": W["mit"], "eine": W["eine"], "besonders": {k: v[1] for k, v in W["besonders"].items()}, "krise": W["krise"], "ohne": [k for k, v in FACH["spick"].items() if "gruppe" not in v], "titel": {s["slug"]: s["title"]["de"] for s in SHEETS},
            "da": {s["slug"]: [l["code"] for l in LANGS if has_pdf(s["slug"], l["code"])] for s in SHEETS}, "text": {s["slug"]: [l["code"] for l in LANGS if lesen_da(s["slug"], l["code"])] for s in SHEETS}, "sp": {l["code"]: l["name"] for l in LANGS},
            "spick": {s["slug"]: s["slug"] if s["slug"] in FACH["spick"] else "gefuehle" for s in SHEETS if s["slug"] in FACH["spick"] or s["slug"].startswith("gefuehls")}, "i": {"a": svg(FI["acht"], 2.2), "w": svg(FI["weiter"], 2.4)}}
     fach_seite("fachleute/wegweiser/", "Wegweiser für Behandelnde", body, kopfbild("wegweiser-w", "Welches Blatt passt?", "Thema und Rahmen antippen, dann erscheinen Blatt, Seite und Spickzettel.", "Für Behandelnde", "../", "../../"), "#2C6A35",
@@ -531,7 +534,7 @@ def build_pro():
     qrlinks = "".join(
         f'<a class="chip" href="../pdf/qr-uebersicht/{l["code"]}.pdf" lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}</a>'
         for l in LANGS if (ROOT / "pdf" / "qr-uebersicht" / f'{l["code"]}.pdf').exists())
-    spick = "".join(f'<a class="t" href="{s["slug"]}/"><span><img src="../assets/bilder/{s["slug"]}-k.webp" alt="" width="960" height="672"{" loading=lazy" if i > 3 else ""}></span><h3>{e(s["title"]["de"])}</h3><p>Gruppe: {e(FACH["spick"][s["slug"]]["gruppe"]["titel"])}</p></a>'
+    spick = "".join(f'<a class="t" href="{s["slug"]}/"><span><img src="../assets/bilder/{s["slug"]}-k.webp" alt="" width="960" height="672"{" loading=lazy" if i > 3 else ""}></span><h3>{e(s["title"]["de"])}</h3><p>{e("Gruppe: " + FACH["spick"][s["slug"]]["gruppe"]["titel"] if "gruppe" in FACH["spick"][s["slug"]] else "Nur einzeln, nicht in der Gruppe")}</p></a>'
                     for i, s in enumerate(s for s in SHEETS if s["slug"] in FACH["spick"]))
     AL = FACH["allgemein"]
     body = f"""<h1>Für Behandelnde</h1>

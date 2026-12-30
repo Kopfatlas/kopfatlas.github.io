@@ -755,6 +755,36 @@
    "stand": "12/2026"
   },
   {
+   "slug": "krisenplan",
+   "file": "Krisenplan",
+   "color": "#26306B",
+   "icon": "treppe",
+   "title": {
+    "de": "Krisenplan",
+    "en": "Crisis plan",
+    "pl": "Plan kryzysowy",
+    "es": "Plan de crisis",
+    "tr": "Kriz planı",
+    "ar": "خطّة الأزمات",
+    "ro": "Plan de criză",
+    "ru": "Кризисный план",
+    "uk": "Кризовий план"
+   },
+   "desc": {
+    "de": "Mein Geländer für schwere Stunden, zusammen mit dem Behandlungsteam ausfüllen",
+    "en": "A handrail for hard hours, to fill in together with your treatment team",
+    "pl": "Poręcz na trudne godziny, do wypełnienia razem z zespołem leczącym",
+    "es": "Una barandilla para horas difíciles, para rellenar con el equipo de tratamiento",
+    "tr": "Zor saatler için bir tırabzan, tedavi ekibiyle birlikte doldurulur",
+    "ar": "درابزين للساعات الصعبة، تُعبَّأ مع فريق العلاج",
+    "ro": "O balustradă pentru orele grele, de completat cu echipa de tratament",
+    "ru": "Перила для трудных часов: заполняем вместе с лечащей командой",
+    "uk": "Поручень для важких годин: заповнюємо разом із лікувальною командою"
+   },
+   "band": "#26306B",
+   "stand": "12/2026"
+  },
+  {
    "slug": "angst",
    "file": "Angst",
    "color": "#CC4A2E",
@@ -782,6 +812,36 @@
     "uk": "Зрозуміти тривогу й панічні атаки та крок за кроком долати їх"
    },
    "band": "#B23E24",
+   "stand": "12/2026"
+  },
+  {
+   "slug": "trauma",
+   "file": "Trauma",
+   "color": "#7A3F69",
+   "icon": "schrank",
+   "title": {
+    "de": "Trauma",
+    "en": "Trauma",
+    "pl": "Trauma",
+    "es": "Trauma",
+    "tr": "Travma",
+    "ar": "الصدمة النفسية",
+    "ro": "Traumă",
+    "ru": "Травма",
+    "uk": "Травма"
+   },
+   "desc": {
+    "de": "Trauma und PTBS verstehen: was passiert und was hilft",
+    "en": "Understanding trauma and PTSD: what happens and what helps",
+    "pl": "Zrozumieć traumę i PTSD: co się dzieje i co pomaga",
+    "es": "Entender el trauma y el TEPT: qué pasa y qué ayuda",
+    "tr": "Travmayı ve TSSB’yi anlamak: ne olur, ne yardımcı olur",
+    "ar": "فهم الصدمة واضطراب ما بعد الصدمة: ماذا يحدث وما الذي يساعد",
+    "ro": "Să înțelegem trauma și PTSD: ce se întâmplă și ce ajută",
+    "ru": "Понять травму и ПТСР: что происходит и что помогает",
+    "uk": "Зрозуміти травму і ПТСР: що відбувається і що допомагає"
+   },
+   "band": "#5A2D4D",
    "stand": "12/2026"
   },
   {
