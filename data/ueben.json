@@ -1,0 +1,1271 @@
+{
+ "de": {
+  "t": "Üben",
+  "lead": "Übungen von den Blättern, Schritt für Schritt begleitet. Es wird nichts gespeichert.",
+  "link": "Mit Begleitung üben",
+  "back": "Zurück",
+  "ton": [
+   "Ton an",
+   "Ton aus"
+  ],
+  "pause": [
+   "Pause",
+   "Weiter"
+  ],
+  "los": "Los geht es",
+  "rest": "noch {t}",
+  "blatt": "Vom Blatt {b}, Seite {n}",
+  "dauer": "Dauer",
+  "tempo": "Tempo",
+  "bereiche": "Bereiche",
+  "ansage": "Ansage",
+  "min": "{n} Min.",
+  "fertig": "Geschafft.",
+  "f1": "Spüren Sie kurz nach: Wie ist es jetzt?",
+  "f2": "Anders als erwartet oder gar nichts gemerkt? Das ist kein Fehler. Vieles braucht Übung.",
+  "noch": "Noch einmal",
+  "andere": "Andere Übung",
+  "panik": "Panikattacken? Üben Sie in ruhigen Momenten, nicht um eine Attacke zu stoppen.",
+  "atmen": {
+   "t": "Atmen auf der Welle",
+   "u": "Vier Sekunden ein, sechs Sekunden aus",
+   "x": [
+    "Die Welle steigt: einatmen.",
+    "Die Welle sinkt: langsam ausatmen, wie durch einen Strohhalm."
+   ],
+   "hin": "Schwindelig? Einfach normal weiteratmen. Sie dürfen jederzeit aufhören.",
+   "t46": "4 ein, 6 aus",
+   "t35": "3 ein, 5 aus",
+   "ein": "Einatmen",
+   "einp": "Die Welle steigt",
+   "aus": "Ausatmen",
+   "ausp": "Langsam, die Welle sinkt"
+  },
+  "muskeln": {
+   "t": "Muskeln entspannen",
+   "u": "Anspannen, loslassen, nachspüren",
+   "x": [
+    "Bequem hinsetzen. Augen zu oder auf einen Punkt schauen.",
+    "Mit halber Kraft anspannen, ruhig weiteratmen. Jeden Bereich 2-mal."
+   ],
+   "hin": "Schmerzen, Verletzung oder Krämpfe? Diesen Bereich auslassen.",
+   "kurz": "Kurz: 3 Bereiche",
+   "lang": "Lang: alle 6",
+   "toene": "Töne",
+   "stimme": "Stimme und Töne",
+   "toni": "Hoher Ton: anspannen. Tiefer Ton: loslassen.",
+   "an": "Ankommen",
+   "anp": "Setzen Sie sich bequem hin. 2–3 ruhige Atemzüge.",
+   "gleich": "Gleich: {x}",
+   "spann": "Anspannen",
+   "spannp": "{x}. Halbe Kraft.",
+   "noch": "Noch einmal anspannen",
+   "lass": "Loslassen",
+   "lassp": "Nachspüren: Wie fühlt es sich jetzt an?",
+   "zur": "Zurückkommen",
+   "zurp": "Hände und Füße bewegen, strecken, tief einatmen, Augen öffnen.",
+   "b": [
+    [
+     "Hände",
+     "Fäuste machen"
+    ],
+    [
+     "Arme",
+     "Unterarme anwinkeln, Oberarme fest"
+    ],
+    [
+     "Schultern",
+     "Zu den Ohren hochziehen"
+    ],
+    [
+     "Gesicht",
+     "Stirn runzeln, Augen zukneifen, Lippen aufeinander"
+    ],
+    [
+     "Bauch",
+     "Bauch fest machen, wie vor einem Stups"
+    ],
+    [
+     "Beine und Füße",
+     "Zehen zu sich ziehen, Beine fest"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Atem-Anker",
+   "u": "Bemerken, wenn die Gedanken wandern",
+   "x": [
+    "Spüren Sie den Atem an einer Stelle: Nase, Brust oder Bauch. Nichts verändern.",
+    "Gedanken weg? Das ist normal. Tippen Sie auf den Knopf. Dann freundlich zurück zum Atem."
+   ],
+   "hin": "Unangenehme Bilder oder Gefühle? Augen auf, Füße spüren. Aufhören ist erlaubt.",
+   "knopf": "Gedanken waren weg",
+   "bem": "Bemerkt!",
+   "bemp": "Das ist der Erfolg. Freundlich zurück zum Atem.",
+   "run": "Beim Atem",
+   "runp": "Spüren, wie er ein- und ausströmt.",
+   "endn": "Bemerkt: {n}-mal. Jedes Bemerken ist Übung, kein Fehler.",
+   "end0": "Heute kein Stein? Auch gut. Manchmal merkt man das Abschweifen erst später."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Mit den Sinnen ins Hier und Jetzt",
+   "x": [
+    "Schauen Sie sich um. Für jede Sache, die Sie finden, tippen Sie auf einen Kreis.",
+    "Ohne Zeitdruck. Sie bestimmen das Tempo."
+   ],
+   "hin": "Augen offen lassen. Es gibt kein Richtig oder Falsch.",
+   "s": [
+    [
+     "5 Dinge sehen",
+     "Was sehen Sie? Farben, Formen, Licht."
+    ],
+    [
+     "4 Dinge hören",
+     "Was hören Sie? Nah und fern."
+    ],
+    [
+     "3 Dinge spüren",
+     "Was spüren Sie? Füße, Hände, Kleidung."
+    ],
+    [
+     "2 Dinge riechen",
+     "Was riechen Sie? Nichts? Einfach weitertippen."
+    ],
+    [
+     "1 Sache schmecken",
+     "Was schmecken Sie gerade?"
+    ]
+   ],
+   "end": "Sie sind hier. Schauen Sie sich noch einmal um."
+  }
+ },
+ "en": {
+  "t": "Practice",
+  "lead": "Exercises from the sheets, guided step by step. Nothing is stored.",
+  "link": "Practise with guidance",
+  "back": "Back",
+  "ton": [
+   "Sound on",
+   "Sound off"
+  ],
+  "pause": [
+   "Pause",
+   "Continue"
+  ],
+  "los": "Start",
+  "rest": "{t} left",
+  "blatt": "From the sheet {b}, page {n}",
+  "dauer": "Time",
+  "tempo": "Pace",
+  "bereiche": "Areas",
+  "ansage": "Guidance",
+  "min": "{n} min",
+  "fertig": "Done.",
+  "f1": "Take a moment to notice: how is it now?",
+  "f2": "Different from what you expected, or nothing at all? That is not a mistake. Many things take practice.",
+  "noch": "Once more",
+  "andere": "Other exercise",
+  "panik": "Panic attacks? Practise in calm moments, not to stop an attack.",
+  "atmen": {
+   "t": "Breathing on the wave",
+   "u": "Four seconds in, six seconds out",
+   "x": [
+    "The wave rises: breathe in.",
+    "The wave falls: breathe out slowly, as if through a straw."
+   ],
+   "hin": "Feeling dizzy? Just breathe normally. You can stop at any time.",
+   "t46": "4 in, 6 out",
+   "t35": "3 in, 5 out",
+   "ein": "Breathe in",
+   "einp": "The wave rises",
+   "aus": "Breathe out",
+   "ausp": "Slowly, the wave falls"
+  },
+  "muskeln": {
+   "t": "Relax your muscles",
+   "u": "Tense, let go, notice",
+   "x": [
+    "Sit comfortably. Close your eyes or look at one spot.",
+    "Tense at half strength and keep breathing. Each area twice."
+   ],
+   "hin": "Pain, injury or cramps? Skip that area.",
+   "kurz": "Short: 3 areas",
+   "lang": "Long: all 6",
+   "toene": "Tones",
+   "stimme": "Voice and tones",
+   "toni": "High tone: tense. Low tone: let go.",
+   "an": "Settle in",
+   "anp": "Sit comfortably. Take 2–3 calm breaths.",
+   "gleich": "Next: {x}",
+   "spann": "Tense",
+   "spannp": "{x}. Half strength.",
+   "noch": "Tense once more",
+   "lass": "Let go",
+   "lassp": "Notice: how does it feel now?",
+   "zur": "Come back",
+   "zurp": "Move your hands and feet, stretch, take a deep breath, open your eyes.",
+   "b": [
+    [
+     "Hands",
+     "Make fists"
+    ],
+    [
+     "Arms",
+     "Bend your forearms, upper arms tight"
+    ],
+    [
+     "Shoulders",
+     "Pull them up to your ears"
+    ],
+    [
+     "Face",
+     "Frown, squeeze your eyes shut, press your lips together"
+    ],
+    [
+     "Belly",
+     "Tighten your belly, as if bracing for a poke"
+    ],
+    [
+     "Legs and feet",
+     "Pull your toes towards you, legs tight"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Breath anchor",
+   "u": "Noticing when your thoughts wander",
+   "x": [
+    "Feel the breath in one place: nose, chest or belly. Don’t change anything.",
+    "Drifted off? That is normal. Tap the button. Then kindly back to the breath."
+   ],
+   "hin": "Unpleasant images or feelings? Open your eyes, feel your feet. You are allowed to stop.",
+   "knopf": "My thoughts drifted off",
+   "bem": "You noticed!",
+   "bemp": "That is the success. Kindly back to the breath.",
+   "run": "With the breath",
+   "runp": "Feel it flowing in and out.",
+   "endn": "Noticed: {n}×. Each time is practice, not a mistake.",
+   "end0": "No stone today? That is fine too. Sometimes we only notice later that we drifted off."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Into the here and now with your senses",
+   "x": [
+    "Look around. For each thing you find, tap a circle.",
+    "No rush. You set the pace."
+   ],
+   "hin": "Keep your eyes open. There is no right or wrong.",
+   "s": [
+    [
+     "See 5 things",
+     "What do you see? Colours, shapes, light."
+    ],
+    [
+     "Hear 4 things",
+     "What do you hear? Near and far."
+    ],
+    [
+     "Feel 3 things",
+     "What do you feel? Feet, hands, clothes."
+    ],
+    [
+     "Smell 2 things",
+     "What do you smell? Nothing? Just keep tapping."
+    ],
+    [
+     "Taste 1 thing",
+     "What do you taste right now?"
+    ]
+   ],
+   "end": "You are here. Look around once more."
+  }
+ },
+ "pl": {
+  "t": "Ćwiczenia",
+  "lead": "Ćwiczenia z kart, krok po kroku. Nic nie jest zapisywane.",
+  "link": "Ćwicz z prowadzeniem",
+  "back": "Wstecz",
+  "ton": [
+   "Dźwięk włączony",
+   "Dźwięk wyłączony"
+  ],
+  "pause": [
+   "Pauza",
+   "Dalej"
+  ],
+  "los": "Zaczynamy",
+  "rest": "jeszcze {t}",
+  "blatt": "Z karty: {b}, strona {n}",
+  "dauer": "Czas",
+  "tempo": "Tempo",
+  "bereiche": "Części ciała",
+  "ansage": "Prowadzenie",
+  "min": "{n} min",
+  "fertig": "Gotowe.",
+  "f1": "Poczuj przez chwilę: jak jest teraz?",
+  "f2": "Inaczej niż się spodziewasz albo nic nie czuć? To nie błąd. Wiele rzeczy wymaga ćwiczenia.",
+  "noch": "Jeszcze raz",
+  "andere": "Inne ćwiczenie",
+  "panik": "Ataki paniki? Ćwicz w spokojnych chwilach, a nie po to, żeby zatrzymać atak.",
+  "atmen": {
+   "t": "Oddychanie na fali",
+   "u": "Cztery sekundy wdech, sześć sekund wydech",
+   "x": [
+    "Fala się wznosi: wdech.",
+    "Fala opada: powolny wydech, jak przez słomkę."
+   ],
+   "hin": "Kręci ci się w głowie? Po prostu oddychaj normalnie. Możesz przerwać w każdej chwili.",
+   "t46": "4 wdech, 6 wydech",
+   "t35": "3 wdech, 5 wydech",
+   "ein": "Wdech",
+   "einp": "Fala się wznosi",
+   "aus": "Wydech",
+   "ausp": "Powoli, fala opada"
+  },
+  "muskeln": {
+   "t": "Rozluźnianie mięśni",
+   "u": "Napnij, puść, poczuj",
+   "x": [
+    "Usiądź wygodnie. Zamknij oczy albo patrz w jeden punkt.",
+    "Napinaj połową siły i oddychaj dalej. Każdą część 2 razy."
+   ],
+   "hin": "Ból, uraz albo skurcze? Pomiń tę część.",
+   "kurz": "Krótko: 3 części",
+   "lang": "Długo: wszystkie 6",
+   "toene": "Dźwięki",
+   "stimme": "Głos i dźwięki",
+   "toni": "Wysoki dźwięk: napnij. Niski dźwięk: puść.",
+   "an": "Na początek",
+   "anp": "Usiądź wygodnie. 2–3 spokojne oddechy.",
+   "gleich": "Za chwilę: {x}",
+   "spann": "Napnij",
+   "spannp": "{x}. Połową siły.",
+   "noch": "Napnij jeszcze raz",
+   "lass": "Puść",
+   "lassp": "Poczuj: jak jest teraz?",
+   "zur": "Wróć",
+   "zurp": "Porusz dłońmi i stopami, przeciągnij się, weź głęboki oddech, otwórz oczy.",
+   "b": [
+    [
+     "Dłonie",
+     "Zaciśnij pięści"
+    ],
+    [
+     "Ręce",
+     "Zegnij przedramiona, napnij ramiona"
+    ],
+    [
+     "Barki",
+     "Podciągnij do uszu"
+    ],
+    [
+     "Twarz",
+     "Zmarszcz czoło, zaciśnij oczy i usta"
+    ],
+    [
+     "Brzuch",
+     "Napnij brzuch, jak przed lekkim szturchnięciem"
+    ],
+    [
+     "Nogi i stopy",
+     "Przyciągnij palce do siebie, napnij nogi"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Kotwica oddechu",
+   "u": "Zauważyć, kiedy myśli odpływają",
+   "x": [
+    "Poczuj oddech w jednym miejscu: nos, klatka piersiowa albo brzuch. Niczego nie zmieniaj.",
+    "Myśli odpłynęły? To normalne. Dotknij przycisku. Potem życzliwie wróć do oddechu."
+   ],
+   "hin": "Nieprzyjemne obrazy albo uczucia? Otwórz oczy, poczuj stopy. Możesz przerwać.",
+   "knopf": "Myśli odpłynęły",
+   "bem": "Zauważone!",
+   "bemp": "To jest sukces. Życzliwie wróć do oddechu.",
+   "run": "Przy oddechu",
+   "runp": "Poczuj, jak powietrze wpływa i wypływa.",
+   "endn": "Zauważone: {n}×. Każde zauważenie to ćwiczenie, nie błąd.",
+   "end0": "Dziś bez kamyka? Też dobrze. Czasem dopiero później widać, że myśli odpłynęły."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Zmysłami tu i teraz",
+   "x": [
+    "Rozejrzyj się. Za każdą rzecz, którą znajdziesz, dotknij kółka.",
+    "Bez pośpiechu. Ty decydujesz o tempie."
+   ],
+   "hin": "Oczy zostają otwarte. Nie ma dobrze ani źle.",
+   "s": [
+    [
+     "Zobacz 5 rzeczy",
+     "Co widzisz? Kolory, kształty, światło."
+    ],
+    [
+     "Usłysz 4 rzeczy",
+     "Co słyszysz? Blisko i daleko."
+    ],
+    [
+     "Poczuj 3 rzeczy",
+     "Co czujesz? Stopy, dłonie, ubranie."
+    ],
+    [
+     "Powąchaj 2 rzeczy",
+     "Jaki czujesz zapach? Żadnego? Dotykaj dalej."
+    ],
+    [
+     "Posmakuj 1 rzecz",
+     "Jaki czujesz teraz smak?"
+    ]
+   ],
+   "end": "Jesteś tutaj. Rozejrzyj się jeszcze raz."
+  }
+ },
+ "es": {
+  "t": "Practicar",
+  "lead": "Ejercicios de las hojas, guiados paso a paso. No se guarda nada.",
+  "link": "Practicar con guía",
+  "back": "Atrás",
+  "ton": [
+   "Sonido activado",
+   "Sonido desactivado"
+  ],
+  "pause": [
+   "Pausa",
+   "Seguir"
+  ],
+  "los": "Empezar",
+  "rest": "quedan {t}",
+  "blatt": "De la hoja {b}, página {n}",
+  "dauer": "Duración",
+  "tempo": "Ritmo",
+  "bereiche": "Zonas",
+  "ansage": "Guía",
+  "min": "{n} min",
+  "fertig": "Hecho.",
+  "f1": "Sienta un momento: ¿cómo está ahora?",
+  "f2": "¿Distinto de lo que esperaba o no notó nada? No es un error. Muchas cosas necesitan práctica.",
+  "noch": "Otra vez",
+  "andere": "Otro ejercicio",
+  "panik": "¿Ataques de pánico? Practique en momentos tranquilos, no para parar un ataque.",
+  "atmen": {
+   "t": "Respirar con la ola",
+   "u": "Cuatro segundos tomar aire, seis soltarlo",
+   "x": [
+    "La ola sube: tome aire.",
+    "La ola baja: suelte el aire despacio, como por una pajita."
+   ],
+   "hin": "¿Se marea? Respire normal. Puede parar en cualquier momento.",
+   "t46": "4 tomar, 6 soltar",
+   "t35": "3 tomar, 5 soltar",
+   "ein": "Tomar aire",
+   "einp": "La ola sube",
+   "aus": "Soltar aire",
+   "ausp": "Despacio, la ola baja"
+  },
+  "muskeln": {
+   "t": "Relajar los músculos",
+   "u": "Tensar, soltar, sentir",
+   "x": [
+    "Siéntese cómodo. Cierre los ojos o mire un punto fijo.",
+    "Tense con media fuerza y siga respirando. Cada zona 2 veces."
+   ],
+   "hin": "¿Dolor, lesión o calambres? Salte esa zona.",
+   "kurz": "Corto: 3 zonas",
+   "lang": "Largo: las 6",
+   "toene": "Tonos",
+   "stimme": "Voz y tonos",
+   "toni": "Tono agudo: tensar. Tono grave: soltar.",
+   "an": "Para empezar",
+   "anp": "Siéntese cómodo. 2–3 respiraciones tranquilas.",
+   "gleich": "Ahora viene: {x}",
+   "spann": "Tensar",
+   "spannp": "{x}. Media fuerza.",
+   "noch": "Tensar otra vez",
+   "lass": "Soltar",
+   "lassp": "Sienta: ¿cómo está ahora?",
+   "zur": "Volver",
+   "zurp": "Mueva manos y pies, estírese, tome aire profundo, abra los ojos.",
+   "b": [
+    [
+     "Manos",
+     "Cierre los puños"
+    ],
+    [
+     "Brazos",
+     "Doble los antebrazos, brazos firmes"
+    ],
+    [
+     "Hombros",
+     "Súbalos hacia las orejas"
+    ],
+    [
+     "Cara",
+     "Frunza la frente, apriete los ojos, junte los labios"
+    ],
+    [
+     "Vientre",
+     "Endurezca el vientre, como antes de un empujoncito"
+    ],
+    [
+     "Piernas y pies",
+     "Tire de los dedos hacia usted, piernas firmes"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Ancla de la respiración",
+   "u": "Darse cuenta cuando los pensamientos se van",
+   "x": [
+    "Sienta la respiración en un solo lugar: nariz, pecho o vientre. No cambie nada.",
+    "¿Los pensamientos se fueron? Es normal. Toque el botón. Luego vuelva con amabilidad a la respiración."
+   ],
+   "hin": "¿Imágenes o sensaciones desagradables? Abra los ojos, sienta los pies. Puede parar.",
+   "knopf": "Mis pensamientos se fueron",
+   "bem": "¡Se dio cuenta!",
+   "bemp": "Ese es el éxito. Vuelva con amabilidad a la respiración.",
+   "run": "Con la respiración",
+   "runp": "Sienta cómo el aire entra y sale.",
+   "endn": "Veces que se dio cuenta: {n}. Cada vez es práctica, no un error.",
+   "end0": "¿Hoy ninguna piedra? También está bien. A veces uno se da cuenta más tarde."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Con los sentidos, aquí y ahora",
+   "x": [
+    "Mire a su alrededor. Por cada cosa que encuentre, toque un círculo.",
+    "Sin prisa. Usted decide el ritmo."
+   ],
+   "hin": "Ojos abiertos. No hay correcto ni incorrecto.",
+   "s": [
+    [
+     "Ver 5 cosas",
+     "¿Qué ve? Colores, formas, luz."
+    ],
+    [
+     "Oír 4 cosas",
+     "¿Qué oye? Cerca y lejos."
+    ],
+    [
+     "Sentir 3 cosas",
+     "¿Qué siente? Pies, manos, ropa."
+    ],
+    [
+     "Oler 2 cosas",
+     "¿Qué huele? ¿Nada? Siga tocando."
+    ],
+    [
+     "Saborear 1 cosa",
+     "¿Qué saborea ahora?"
+    ]
+   ],
+   "end": "Usted está aquí. Mire a su alrededor una vez más."
+  }
+ },
+ "tr": {
+  "t": "Alıştırmalar",
+  "lead": "Broşürlerdeki alıştırmalar, adım adım. Hiçbir şey kaydedilmez.",
+  "link": "Yönlendirmeli alıştırma",
+  "back": "Geri",
+  "ton": [
+   "Ses açık",
+   "Ses kapalı"
+  ],
+  "pause": [
+   "Duraklat",
+   "Devam"
+  ],
+  "los": "Başlayalım",
+  "rest": "kalan {t}",
+  "blatt": "Broşür: {b}, sayfa {n}",
+  "dauer": "Süre",
+  "tempo": "Tempo",
+  "bereiche": "Bölgeler",
+  "ansage": "Yönlendirme",
+  "min": "{n} dk",
+  "fertig": "Bitti.",
+  "f1": "Kısa bir an hissedin: Şimdi nasıl?",
+  "f2": "Beklediğinizden farklı mı ya da hiçbir şey hissetmediniz mi? Bu bir hata değil. Çoğu şey alıştırma ister.",
+  "noch": "Bir kez daha",
+  "andere": "Başka alıştırma",
+  "panik": "Panik atak mı yaşıyorsunuz? Sakin anlarda çalışın, atağı durdurmak için değil.",
+  "atmen": {
+   "t": "Dalgada nefes",
+   "u": "Dört saniye al, altı saniye ver",
+   "x": [
+    "Dalga yükseliyor: nefes alın.",
+    "Dalga iniyor: yavaşça nefes verin, sanki bir pipetten."
+   ],
+   "hin": "Başınız mı dönüyor? Normal nefes almaya devam edin. İstediğiniz zaman durabilirsiniz.",
+   "t46": "4 al, 6 ver",
+   "t35": "3 al, 5 ver",
+   "ein": "Nefes al",
+   "einp": "Dalga yükseliyor",
+   "aus": "Nefes ver",
+   "ausp": "Yavaşça, dalga iniyor"
+  },
+  "muskeln": {
+   "t": "Kasları gevşetmek",
+   "u": "Germek, bırakmak, hissetmek",
+   "x": [
+    "Rahatça oturun. Gözlerinizi kapatın ya da bir noktaya bakın.",
+    "Yarım güçle gerin, nefese devam edin. Her bölge 2 kez."
+   ],
+   "hin": "Ağrı, yaralanma ya da kramp mı var? O bölgeyi atlayın.",
+   "kurz": "Kısa: 3 bölge",
+   "lang": "Uzun: 6 bölge",
+   "toene": "Sinyal sesi",
+   "stimme": "Konuşma ve sinyal",
+   "toni": "İnce ses: gerin. Kalın ses: bırakın.",
+   "an": "Başlarken",
+   "anp": "Rahatça oturun. 2–3 sakin nefes.",
+   "gleich": "Sırada: {x}",
+   "spann": "Gerin",
+   "spannp": "{x}. Yarım güç.",
+   "noch": "Bir kez daha gerin",
+   "lass": "Bırakın",
+   "lassp": "Hissedin: Şimdi nasıl?",
+   "zur": "Geri dönün",
+   "zurp": "Elleri ve ayakları oynatın, gerinin, derin nefes alın, gözlerinizi açın.",
+   "b": [
+    [
+     "Eller",
+     "Yumruk yapın"
+    ],
+    [
+     "Kollar",
+     "Ön kolları bükün, üst kollar gergin"
+    ],
+    [
+     "Omuzlar",
+     "Kulaklara doğru kaldırın"
+    ],
+    [
+     "Yüz",
+     "Alnı kırıştırın, gözleri sıkın, dudakları bastırın"
+    ],
+    [
+     "Karın",
+     "Karnı sertleştirin, hafif bir dürtmeden önceki gibi"
+    ],
+    [
+     "Bacaklar ve ayaklar",
+     "Ayak parmaklarını kendinize çekin, bacaklar gergin"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Nefes çapası",
+   "u": "Düşüncelerin daldığını fark etmek",
+   "x": [
+    "Nefesi tek bir yerde hissedin: burun, göğüs ya da karın. Hiçbir şeyi değiştirmeyin.",
+    "Daldınız mı? Bu normal. Düğmeye dokunun. Sonra nazikçe nefese dönün."
+   ],
+   "hin": "Rahatsız edici görüntüler ya da duygular mı? Gözlerinizi açın, ayaklarınızı hissedin. Bırakabilirsiniz.",
+   "knopf": "Dalmışım",
+   "bem": "Fark ettiniz!",
+   "bemp": "Başarı budur. Nazikçe nefese geri dönün.",
+   "run": "Nefeste",
+   "runp": "Nefesin girip çıktığını hissedin.",
+   "endn": "Fark etme: {n} kez. Her fark ediş bir alıştırmadır, hata değil.",
+   "end0": "Bugün hiç taş yok mu? Bu da iyi. Bazen daldığımızı sonradan fark ederiz."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Duyularla şimdi ve burada",
+   "x": [
+    "Etrafınıza bakın. Bulduğunuz her şey için bir daireye dokunun.",
+    "Acele yok. Hızı siz belirlersiniz."
+   ],
+   "hin": "Gözler açık kalsın. Doğru ya da yanlış yok.",
+   "s": [
+    [
+     "5 şey görün",
+     "Ne görüyorsunuz? Renkler, şekiller, ışık."
+    ],
+    [
+     "4 şey duyun",
+     "Ne duyuyorsunuz? Yakın ve uzak."
+    ],
+    [
+     "3 şey hissedin",
+     "Ne hissediyorsunuz? Ayaklar, eller, giysi."
+    ],
+    [
+     "2 şey koklayın",
+     "Hangi kokuyu alıyorsunuz? Hiç mi? Dokunup devam edin."
+    ],
+    [
+     "1 şey tadın",
+     "Şu an ağzınızda hangi tat var?"
+    ]
+   ],
+   "end": "Buradasınız. Bir kez daha etrafınıza bakın."
+  }
+ },
+ "ar": {
+  "t": "تمارين",
+  "lead": "تمارين من الأوراق، خطوة بخطوة. لا يتم حفظ أي شيء.",
+  "link": "التمرين مع إرشاد",
+  "back": "رجوع",
+  "ton": [
+   "الصوت مفعّل",
+   "الصوت مغلق"
+  ],
+  "pause": [
+   "إيقاف مؤقت",
+   "متابعة"
+  ],
+  "los": "ابدأوا",
+  "rest": "باقٍ {t}",
+  "blatt": "من ورقة {b}، صفحة {n}",
+  "dauer": "المدّة",
+  "tempo": "السرعة",
+  "bereiche": "المناطق",
+  "ansage": "الإرشاد",
+  "min": "{n} د",
+  "fertig": "أحسنتم.",
+  "f1": "اشعروا للحظة: كيف الحال الآن؟",
+  "f2": "مختلف عمّا توقّعتم أو لم تلاحظوا شيئًا؟ هذا ليس خطأ. كثير من الأمور يحتاج إلى تدريب.",
+  "noch": "مرّة أخرى",
+  "andere": "تمرين آخر",
+  "panik": "نوبات هلع؟ تمرّنوا في الأوقات الهادئة، لا لإيقاف النوبة.",
+  "atmen": {
+   "t": "التنفّس مع الموجة",
+   "u": "أربع ثوانٍ شهيق، ست ثوانٍ زفير",
+   "x": [
+    "الموجة ترتفع: شهيق.",
+    "الموجة تنخفض: زفير ببطء، كأنه من خلال قشّة."
+   ],
+   "hin": "هل تشعرون بالدوار؟ تنفّسوا بشكل عادي. يمكنكم التوقّف في أي وقت.",
+   "t46": "4 شهيق، 6 زفير",
+   "t35": "3 شهيق، 5 زفير",
+   "ein": "شهيق",
+   "einp": "الموجة ترتفع",
+   "aus": "زفير",
+   "ausp": "ببطء، الموجة تنخفض"
+  },
+  "muskeln": {
+   "t": "إرخاء العضلات",
+   "u": "شدّ، إرخاء، إحساس",
+   "x": [
+    "اجلسوا براحة. أغمضوا العينين أو انظروا إلى نقطة واحدة.",
+    "شدّوا بنصف القوة وواصلوا التنفّس. كل منطقة مرّتين."
+   ],
+   "hin": "ألم أو إصابة أو تشنّج؟ تجاوزوا هذه المنطقة.",
+   "kurz": "قصير: 3 مناطق",
+   "lang": "طويل: 6 مناطق",
+   "toene": "نغمات",
+   "stimme": "صوت ونغمات",
+   "toni": "نغمة عالية: شدّ. نغمة منخفضة: إرخاء.",
+   "an": "البداية",
+   "anp": "اجلسوا براحة. 2–3 أنفاس هادئة.",
+   "gleich": "التالي: {x}",
+   "spann": "شدّوا",
+   "spannp": "{x}. بنصف القوة.",
+   "noch": "شدّوا مرّة أخرى",
+   "lass": "أرخوا",
+   "lassp": "اشعروا: كيف الإحساس الآن؟",
+   "zur": "ارجعوا",
+   "zurp": "حرّكوا اليدين والقدمين، تمطّوا، خذوا نفسًا عميقًا، افتحوا العينين.",
+   "b": [
+    [
+     "اليدان",
+     "اقبضوا اليدين"
+    ],
+    [
+     "الذراعان",
+     "اثنوا الساعدين، والعضدان مشدودان"
+    ],
+    [
+     "الكتفان",
+     "ارفعوهما نحو الأذنين"
+    ],
+    [
+     "الوجه",
+     "قطّبوا الجبين، أغمضوا العينين بقوّة، اضغطوا الشفتين"
+    ],
+    [
+     "البطن",
+     "شدّوا البطن، كأنكم تنتظرون لكزة خفيفة"
+    ],
+    [
+     "الساقان والقدمان",
+     "اسحبوا أصابع القدمين نحوكم، والساقان مشدودتان"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "مرساة التنفّس",
+   "u": "ملاحظة شرود الأفكار",
+   "x": [
+    "اشعروا بالتنفّس في موضع واحد: الأنف أو الصدر أو البطن. لا تغيّروا شيئًا.",
+    "شردت الأفكار؟ هذا طبيعي. اضغطوا على الزر. ثم عودوا بلطف إلى التنفّس."
+   ],
+   "hin": "صور أو مشاعر مزعجة؟ افتحوا العينين، اشعروا بالقدمين. يمكنكم التوقّف.",
+   "knopf": "شردت أفكاري",
+   "bem": "لاحظتم!",
+   "bemp": "هذا هو النجاح. عودوا بلطف إلى التنفّس.",
+   "run": "مع التنفّس",
+   "runp": "اشعروا بالنفَس وهو يدخل ويخرج.",
+   "endn": "عدد المرّات التي لاحظتم فيها الشرود: {n}. كل ملاحظة هي تدريب، وليست خطأ.",
+   "end0": "لا حجر اليوم؟ هذا جيد أيضًا. أحيانًا نلاحظ الشرود لاحقًا."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "بالحواس إلى هنا والآن",
+   "x": [
+    "انظروا حولكم. اضغطوا على دائرة لكل شيء تجدونه.",
+    "بلا استعجال. أنتم تحدّدون السرعة."
+   ],
+   "hin": "أبقوا العينين مفتوحتين. لا يوجد صواب أو خطأ.",
+   "s": [
+    [
+     "5 أشياء ترونها",
+     "ماذا ترون؟ ألوان، أشكال، ضوء."
+    ],
+    [
+     "4 أشياء تسمعونها",
+     "ماذا تسمعون؟ قريب وبعيد."
+    ],
+    [
+     "3 أشياء تلمسونها",
+     "بماذا تشعرون؟ القدمان، اليدان، الملابس."
+    ],
+    [
+     "شيئان تشمّونهما",
+     "ماذا تشمّون؟ لا شيء؟ تابعوا الضغط."
+    ],
+    [
+     "شيء واحد تتذوّقونه",
+     "ماذا تتذوّقون الآن؟"
+    ]
+   ],
+   "end": "أنتم هنا. انظروا حولكم مرّة أخرى."
+  }
+ },
+ "ro": {
+  "t": "Exerciții",
+  "lead": "Exerciții din fișe, ghidate pas cu pas. Nu se salvează nimic.",
+  "link": "Exersați cu ghidare",
+  "back": "Înapoi",
+  "ton": [
+   "Sunet pornit",
+   "Sunet oprit"
+  ],
+  "pause": [
+   "Pauză",
+   "Continuă"
+  ],
+  "los": "Începeți",
+  "rest": "mai sunt {t}",
+  "blatt": "Din fișa {b}, pagina {n}",
+  "dauer": "Durata",
+  "tempo": "Ritmul",
+  "bereiche": "Zone",
+  "ansage": "Ghidare",
+  "min": "{n} min",
+  "fertig": "Gata.",
+  "f1": "Simțiți o clipă: cum este acum?",
+  "f2": "Altfel decât v-ați așteptat sau n-ați simțit nimic? Nu este o greșeală. Multe lucruri cer exercițiu.",
+  "noch": "Încă o dată",
+  "andere": "Alt exercițiu",
+  "panik": "Atacuri de panică? Exersați în momente liniștite, nu ca să opriți un atac.",
+  "atmen": {
+   "t": "Respirație pe val",
+   "u": "Patru secunde inspirați, șase expirați",
+   "x": [
+    "Valul urcă: inspirați.",
+    "Valul coboară: expirați încet, ca printr-un pai."
+   ],
+   "hin": "Amețeli? Respirați normal. Vă puteți opri oricând.",
+   "t46": "4 inspir, 6 expir",
+   "t35": "3 inspir, 5 expir",
+   "ein": "Inspirați",
+   "einp": "Valul urcă",
+   "aus": "Expirați",
+   "ausp": "Încet, valul coboară"
+  },
+  "muskeln": {
+   "t": "Relaxarea mușchilor",
+   "u": "Încordați, relaxați, simțiți",
+   "x": [
+    "Așezați-vă comod. Închideți ochii sau priviți un punct.",
+    "Încordați cu jumătate de forță și respirați mai departe. Fiecare zonă de 2 ori."
+   ],
+   "hin": "Durere, rănire sau crampe? Săriți peste acea zonă.",
+   "kurz": "Scurt: 3 zone",
+   "lang": "Lung: toate 6",
+   "toene": "Sunete",
+   "stimme": "Voce și sunete",
+   "toni": "Sunet înalt: încordați. Sunet jos: relaxați.",
+   "an": "La început",
+   "anp": "Așezați-vă comod. 2–3 respirații liniștite.",
+   "gleich": "Urmează: {x}",
+   "spann": "Încordați",
+   "spannp": "{x}. Jumătate de forță.",
+   "noch": "Încordați încă o dată",
+   "lass": "Relaxați",
+   "lassp": "Simțiți: cum este acum?",
+   "zur": "Reveniți",
+   "zurp": "Mișcați mâinile și picioarele, întindeți-vă, inspirați adânc, deschideți ochii.",
+   "b": [
+    [
+     "Mâinile",
+     "Strângeți pumnii"
+    ],
+    [
+     "Brațele",
+     "Îndoiți antebrațele, brațele încordate"
+    ],
+    [
+     "Umerii",
+     "Ridicați-i spre urechi"
+    ],
+    [
+     "Fața",
+     "Încruntați fruntea, strângeți ochii, lipiți buzele"
+    ],
+    [
+     "Burta",
+     "Încordați burta, ca înaintea unui mic ghiont"
+    ],
+    [
+     "Picioarele și tălpile",
+     "Trageți degetele spre dumneavoastră, picioarele încordate"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Ancora respirației",
+   "u": "Să observați când pleacă gândurile",
+   "x": [
+    "Simțiți respirația într-un singur loc: nas, piept sau burtă. Nu schimbați nimic.",
+    "Au plecat gândurile? Este normal. Atingeți butonul. Apoi, cu blândețe, înapoi la respirație."
+   ],
+   "hin": "Imagini sau emoții neplăcute? Deschideți ochii, simțiți tălpile. Vă puteți opri.",
+   "knopf": "Mi-au plecat gândurile",
+   "bem": "Ați observat!",
+   "bemp": "Acesta este succesul. Cu blândețe înapoi la respirație.",
+   "run": "La respirație",
+   "runp": "Simțiți cum aerul intră și iese.",
+   "endn": "Ați observat: {n}×. Fiecare observare este exercițiu, nu greșeală.",
+   "end0": "Nicio piatră astăzi? Și așa e bine. Uneori observăm abia mai târziu."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Cu simțurile, aici și acum",
+   "x": [
+    "Priviți în jur. Pentru fiecare lucru găsit, atingeți un cerc.",
+    "Fără grabă. Dumneavoastră alegeți ritmul."
+   ],
+   "hin": "Țineți ochii deschiși. Nu există corect sau greșit.",
+   "s": [
+    [
+     "Vedeți 5 lucruri",
+     "Ce vedeți? Culori, forme, lumină."
+    ],
+    [
+     "Auziți 4 lucruri",
+     "Ce auziți? Aproape și departe."
+    ],
+    [
+     "Simțiți 3 lucruri",
+     "Ce simțiți? Tălpile, mâinile, hainele."
+    ],
+    [
+     "Mirosiți 2 lucruri",
+     "Ce miros simțiți? Niciunul? Atingeți mai departe."
+    ],
+    [
+     "Gustați 1 lucru",
+     "Ce gust simțiți acum?"
+    ]
+   ],
+   "end": "Sunteți aici. Mai priviți o dată în jur."
+  }
+ },
+ "ru": {
+  "t": "Упражнения",
+  "lead": "Упражнения с листков, шаг за шагом. Ничего не сохраняется.",
+  "link": "Упражнение с сопровождением",
+  "back": "Назад",
+  "ton": [
+   "Звук включён",
+   "Звук выключен"
+  ],
+  "pause": [
+   "Пауза",
+   "Дальше"
+  ],
+  "los": "Начать",
+  "rest": "осталось {t}",
+  "blatt": "Из листка «{b}», страница {n}",
+  "dauer": "Время",
+  "tempo": "Темп",
+  "bereiche": "Части тела",
+  "ansage": "Сопровождение",
+  "min": "{n} мин",
+  "fertig": "Готово.",
+  "f1": "Прислушайтесь к себе: как сейчас?",
+  "f2": "Не так, как ожидали, или ничего не почувствовали? Это не ошибка. Многое приходит с тренировкой.",
+  "noch": "Ещё раз",
+  "andere": "Другое упражнение",
+  "panik": "Панические атаки? Тренируйтесь в спокойные моменты, а не чтобы остановить атаку.",
+  "atmen": {
+   "t": "Дыхание на волне",
+   "u": "Четыре секунды вдох, шесть секунд выдох",
+   "x": [
+    "Волна поднимается: вдох.",
+    "Волна опускается: медленный выдох, как через соломинку."
+   ],
+   "hin": "Кружится голова? Просто дышите как обычно. Можно остановиться в любой момент.",
+   "t46": "4 вдох, 6 выдох",
+   "t35": "3 вдох, 5 выдох",
+   "ein": "Вдох",
+   "einp": "Волна поднимается",
+   "aus": "Выдох",
+   "ausp": "Медленно, волна опускается"
+  },
+  "muskeln": {
+   "t": "Расслабить мышцы",
+   "u": "Напрячь, отпустить, ощутить",
+   "x": [
+    "Сядьте удобно. Закройте глаза или смотрите в одну точку.",
+    "Напрягайте вполсилы и дышите дальше. Каждую часть 2 раза."
+   ],
+   "hin": "Боль, травма или судороги? Пропустите эту часть.",
+   "kurz": "Коротко: 3 части",
+   "lang": "Полностью: все 6",
+   "toene": "Звуки",
+   "stimme": "Голос и звуки",
+   "toni": "Высокий звук: напрячь. Низкий звук: отпустить.",
+   "an": "Начало",
+   "anp": "Сядьте удобно. 2–3 спокойных вдоха.",
+   "gleich": "Дальше: {x}",
+   "spann": "Напрягите",
+   "spannp": "{x}. Вполсилы.",
+   "noch": "Напрягите ещё раз",
+   "lass": "Отпустите",
+   "lassp": "Почувствуйте: как сейчас?",
+   "zur": "Вернитесь",
+   "zurp": "Подвигайте руками и ногами, потянитесь, глубоко вдохните, откройте глаза.",
+   "b": [
+    [
+     "Кисти",
+     "Сожмите кулаки"
+    ],
+    [
+     "Руки",
+     "Согните предплечья, плечи напряжены"
+    ],
+    [
+     "Плечи",
+     "Поднимите к ушам"
+    ],
+    [
+     "Лицо",
+     "Наморщите лоб, зажмурьтесь, сожмите губы"
+    ],
+    [
+     "Живот",
+     "Напрягите живот, как перед лёгким толчком"
+    ],
+    [
+     "Ноги и стопы",
+     "Потяните пальцы ног на себя, ноги напряжены"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Якорь дыхания",
+   "u": "Замечать, когда мысли уходят",
+   "x": [
+    "Почувствуйте дыхание в одном месте: нос, грудь или живот. Ничего не меняйте.",
+    "Мысли ушли? Это нормально. Нажмите на кнопку. Затем доброжелательно вернитесь к дыханию."
+   ],
+   "hin": "Неприятные образы или чувства? Откройте глаза, почувствуйте стопы. Можно остановиться.",
+   "knopf": "Мысли ушли",
+   "bem": "Вы заметили!",
+   "bemp": "Это и есть успех. Доброжелательно вернитесь к дыханию.",
+   "run": "С дыханием",
+   "runp": "Чувствуйте, как воздух входит и выходит.",
+   "endn": "Замечено: {n}×. Каждый раз – это тренировка, а не ошибка.",
+   "end0": "Сегодня ни одного камня? Тоже хорошо. Иногда мы замечаем это позже."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Через ощущения – в «здесь и сейчас»",
+   "x": [
+    "Посмотрите вокруг. За каждую вещь, которую найдёте, нажмите на круг.",
+    "Без спешки. Темп выбираете вы."
+   ],
+   "hin": "Глаза открыты. Нет правильного или неправильного.",
+   "s": [
+    [
+     "Увидеть 5 вещей",
+     "Что вы видите? Цвета, формы, свет."
+    ],
+    [
+     "Услышать 4 звука",
+     "Что вы слышите? Близко и далеко."
+    ],
+    [
+     "Ощутить 3 вещи",
+     "Что вы ощущаете? Стопы, руки, одежду."
+    ],
+    [
+     "Почувствовать 2 запаха",
+     "Какой запах вы чувствуете? Никакого? Нажимайте дальше."
+    ],
+    [
+     "Почувствовать 1 вкус",
+     "Какой вкус вы чувствуете сейчас?"
+    ]
+   ],
+   "end": "Вы здесь. Посмотрите вокруг ещё раз."
+  }
+ },
+ "uk": {
+  "t": "Вправи",
+  "lead": "Вправи з листків, крок за кроком. Нічого не зберігається.",
+  "link": "Вправа із супроводом",
+  "back": "Назад",
+  "ton": [
+   "Звук увімкнено",
+   "Звук вимкнено"
+  ],
+  "pause": [
+   "Пауза",
+   "Далі"
+  ],
+  "los": "Почати",
+  "rest": "залишилось {t}",
+  "blatt": "З листка «{b}», сторінка {n}",
+  "dauer": "Час",
+  "tempo": "Темп",
+  "bereiche": "Частини тіла",
+  "ansage": "Супровід",
+  "min": "{n} хв",
+  "fertig": "Готово.",
+  "f1": "Прислухайтеся до себе: як зараз?",
+  "f2": "Не так, як очікували, або нічого не відчули? Це не помилка. Багато чого потребує тренування.",
+  "noch": "Ще раз",
+  "andere": "Інша вправа",
+  "panik": "Панічні атаки? Тренуйтеся в спокійні моменти, а не щоб зупинити атаку.",
+  "atmen": {
+   "t": "Дихання на хвилі",
+   "u": "Чотири секунди вдих, шість секунд видих",
+   "x": [
+    "Хвиля піднімається: вдих.",
+    "Хвиля опускається: повільний видих, наче через соломинку."
+   ],
+   "hin": "Паморочиться в голові? Просто дихайте як зазвичай. Можна зупинитися будь-якої миті.",
+   "t46": "4 вдих, 6 видих",
+   "t35": "3 вдих, 5 видих",
+   "ein": "Вдих",
+   "einp": "Хвиля піднімається",
+   "aus": "Видих",
+   "ausp": "Повільно, хвиля опускається"
+  },
+  "muskeln": {
+   "t": "Розслабити м’язи",
+   "u": "Напружити, відпустити, відчути",
+   "x": [
+    "Сядьте зручно. Заплющте очі або дивіться в одну точку.",
+    "Напружуйте на пів сили й дихайте далі. Кожну частину 2 рази."
+   ],
+   "hin": "Біль, травма або судоми? Пропустіть цю частину.",
+   "kurz": "Коротко: 3 частини",
+   "lang": "Повністю: усі 6",
+   "toene": "Звуки",
+   "stimme": "Голос і звуки",
+   "toni": "Високий звук: напружити. Низький звук: відпустити.",
+   "an": "Початок",
+   "anp": "Сядьте зручно. 2–3 спокійні вдихи.",
+   "gleich": "Далі: {x}",
+   "spann": "Напружте",
+   "spannp": "{x}. На пів сили.",
+   "noch": "Напружте ще раз",
+   "lass": "Відпустіть",
+   "lassp": "Відчуйте: як зараз?",
+   "zur": "Поверніться",
+   "zurp": "Поворушіть руками й ногами, потягніться, глибоко вдихніть, розплющте очі.",
+   "b": [
+    [
+     "Кисті",
+     "Стисніть кулаки"
+    ],
+    [
+     "Руки",
+     "Зігніть передпліччя, плечі напружені"
+    ],
+    [
+     "Плечі",
+     "Підніміть до вух"
+    ],
+    [
+     "Обличчя",
+     "Наморщіть лоб, міцно заплющте очі, стисніть губи"
+    ],
+    [
+     "Живіт",
+     "Напружте живіт, як перед легким поштовхом"
+    ],
+    [
+     "Ноги й стопи",
+     "Потягніть пальці ніг на себе, ноги напружені"
+    ]
+   ]
+  },
+  "anker": {
+   "t": "Якір дихання",
+   "u": "Помічати, коли думки відходять",
+   "x": [
+    "Відчуйте дихання в одному місці: ніс, груди або живіт. Нічого не змінюйте.",
+    "Думки відійшли? Це нормально. Натисніть на кнопку. Потім доброзичливо поверніться до дихання."
+   ],
+   "hin": "Неприємні образи чи почуття? Розплющте очі, відчуйте стопи. Можна зупинитися.",
+   "knopf": "Думки відійшли",
+   "bem": "Ви помітили!",
+   "bemp": "Це і є успіх. Доброзичливо поверніться до дихання.",
+   "run": "З диханням",
+   "runp": "Відчувайте, як повітря входить і виходить.",
+   "endn": "Помічено: {n}×. Кожен раз – це тренування, а не помилка.",
+   "end0": "Сьогодні жодного камінця? Теж добре. Іноді ми помічаємо це пізніше."
+  },
+  "sinne": {
+   "t": "5-4-3-2-1",
+   "u": "Через відчуття – у «тут і зараз»",
+   "x": [
+    "Подивіться навколо. За кожну річ, яку знайдете, натисніть на коло.",
+    "Без поспіху. Темп обираєте ви."
+   ],
+   "hin": "Очі розплющені. Немає правильного чи неправильного.",
+   "s": [
+    [
+     "Побачити 5 речей",
+     "Що ви бачите? Кольори, форми, світло."
+    ],
+    [
+     "Почути 4 звуки",
+     "Що ви чуєте? Близько й далеко."
+    ],
+    [
+     "Відчути 3 речі",
+     "Що ви відчуваєте? Стопи, руки, одяг."
+    ],
+    [
+     "Відчути 2 запахи",
+     "Який запах ви відчуваєте? Жодного? Натискайте далі."
+    ],
+    [
+     "Відчути 1 смак",
+     "Який смак ви відчуваєте зараз?"
+    ]
+   ],
+   "end": "Ви тут. Подивіться навколо ще раз."
+  }
+ }
+}

@@ -1,0 +1,28 @@
+/* Übungsseite: Übung füllt den ganzen Bildschirm. Farben je Übung über --bg und --fg. */
+.uel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;padding-top:24px}
+.uel a{display:block;text-decoration:none;border-radius:var(--r)}.uel img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);background:var(--grau)}
+.uel h2{font-size:1.4rem;margin:11px 0 2px}.uel p{margin:0;color:var(--muted)}
+@media(hover:hover){.uel a:hover img{filter:brightness(1.06)}}
+#u{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;background:var(--bg);color:var(--fg);overflow:auto;overscroll-behavior:contain}
+#u .kz{display:flex;justify-content:space-between;gap:10px;padding:12px 12px 8px;padding-top:max(12px,env(safe-area-inset-top));position:relative;z-index:3}
+.up{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:0 18px;border-radius:99px;border:0;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}.up svg{width:18px;height:18px}
+.up[aria-pressed=true]{background:var(--ink);color:#fff}
+#ui{flex:1;display:flex;flex-direction:column;justify-content:center;gap:15px;max-width:560px;width:100%;margin:auto;padding:6px 20px 26px}
+#ui h2{font-size:clamp(1.9rem,8vw,2.6rem);font-weight:800;margin:0}#ui ul{margin:0;padding-inline-start:1.2em}#ui li{margin-bottom:6px}#ui p{margin:0}
+#ui img{width:150px;height:auto;margin:0 auto}
+.uw{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.uh{background:#ffffffd6;color:var(--ink);border-radius:14px;padding:12px 15px;font-size:1rem;line-height:1.42}.uh+.uh{margin-top:-5px}
+.ulos{background:#F2B200;color:var(--ink);border:0;font:800 1.3rem var(--head);min-height:60px;border-radius:16px}
+#ul{flex:1;position:relative;display:flex;flex-direction:column;min-height:420px}
+#uwo{position:relative;z-index:2;text-align:center;padding:2px 20px;min-height:150px}#uwo h2{font-size:clamp(2rem,9vw,3.2rem);font-weight:800;margin:0}#uwo p{margin:6px auto 0;font-size:1.15rem;line-height:1.4;max-width:26em}
+#uz{font:800 2.6rem/1 var(--head);margin-top:8px;min-height:1em;font-variant-numeric:tabular-nums}
+#ub{flex:1;position:relative;min-height:240px}#ub canvas{position:absolute;inset:0;width:100%;height:100%}
+#uf{position:relative;z-index:3;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 14px 16px;padding-bottom:max(16px,env(safe-area-inset-bottom));flex-wrap:wrap}
+.ur{background:#ffffffe6;color:var(--ink);border-radius:99px;padding:9px 16px;font-variant-numeric:tabular-nums}
+.uk{position:absolute;inset:0;margin:auto;height:100%;max-height:480px;aspect-ratio:140/300;max-width:92%;direction:ltr}.uk img{width:100%;height:100%;display:block}
+.uk i{position:absolute;translate:-50% -50%;border-radius:50%;border:5px solid #E0662E;background:#e0662e44;transition:border-color .6s,background .6s}.uk.lo i{border-color:#2b8a78;background:#2b8a7833}
+.uk:not(.lo) i{animation:upu 1s ease-in-out infinite alternate}@keyframes upu{to{transform:scale(1.07)}}
+.us{position:absolute;inset:0;background:url(ueben/sand.webp) center/cover}
+.ust{position:absolute;width:var(--d);height:calc(var(--d)*.78);border-radius:52% 48% 50% 50%/56% 52% 48% 44%;translate:-50% -50%;rotate:var(--r);background:radial-gradient(circle at 34% 26%,#ffffff88,transparent 45%),var(--f);box-shadow:2px 5px 7px #5b3f1f80,inset -4px -6px 9px #0004;animation:ufa .35s ease-out}@keyframes ufa{from{transform:scale(1.7);opacity:0}}
+.upk{position:absolute;inset:0;display:flex;flex-wrap:wrap;gap:16px;align-content:center;justify-content:center;padding:20px;max-width:520px;margin:auto}
+.upk button{width:88px;height:88px;border-radius:50%;background:#ffffffd9;border:4px solid #fff;color:#175C76;font:800 1.7rem var(--head)}.upk button.an{background:#F2B200;color:var(--ink)}
+@media(max-height:520px){#uwo{min-height:0}#ub{min-height:180px}#uwo h2{font-size:1.7rem}#uz{display:none}}

@@ -64,6 +64,10 @@ def has_pdf(slug, lang):
 VERSION = hashlib.sha1((ROOT / 'assets/style.css').read_bytes() + (ROOT / 'assets/app.js').read_bytes()).hexdigest()[:8]
 
 
+def stempel(*dateien):
+    return hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in dateien)).hexdigest()[:8]
+
+
 def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss="", blatt="", hinweis=False, stand=""):
     """depth = Anzahl Ordnerebenen unter der Wurzel (für relative Pfade). kopf = Vollbreite über dem Inhalt, fuss = Leiste ganz unten."""
     up = "../" * depth
@@ -109,13 +113,17 @@ def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kop
 """
 
 
-def hilfe(ui):
-    """Krisennummern auf jeder Seite. Vor Änderungen immer bei den Anbietern prüfen (zuletzt 23.12.2026)."""
+def nummern(ui):
+    """Krisennummern. Vor Änderungen immer bei den Anbietern prüfen (zuletzt 23.12.2026)."""
     N = [("112", "112", ui["h_112"]), ("116123", "116 123", ui["h_ts"]), ("116117", "116 117", ui["h_med"])] + ([ui["h_mehr"]] if ui["h_mehr"] else [])
     if ui["h_mehr"]:
         N.insert(1, N.pop())   # Hilfe in der eigenen Sprache gleich nach dem Notruf
-    return (f'<aside class="hilfe"><div class="wrap"><h2>{e(ui["h_t"])}<small>{e(ui["h_wo"])}</small></h2><div>'
-            + "".join(f'<a href="tel:{n}"{" class=rot" if n == "112" else " class=weit" if len(n) > 6 else ""}><b dir="ltr">{e(z)}</b><span>{e(x)}</span></a>' for n, z, x in N) + '</div></div></aside>')
+    return "".join(f'<a href="tel:{n}"{" class=rot" if n == "112" else " class=weit" if len(n) > 6 else ""}><b dir="ltr">{e(z)}</b><span>{e(x)}</span></a>' for n, z, x in N)
+
+
+def hilfe(ui):
+    """Krisennummern auf jeder Seite"""
+    return f'<aside class="hilfe"><div class="wrap"><h2>{e(ui["h_t"])}<small>{e(ui["h_wo"])}</small></h2><div>{nummern(ui)}</div></div></aside>'
 
 
 def write(rel, content):
@@ -140,7 +148,8 @@ def build_lang(lang, start=False):
     tiles = "".join(tile(s, lang, f'{hier}{s["slug"]}/', ui, up, i > 3) for i, s in enumerate(order))
     url = f"{BASE}/{lang}/"
     kopf = (f'<div class="kopf"><div class="wrap"><img src="{up}assets/bilder/kopf-atlas.webp" alt="" width="553" height="640"><h1>{e(ui["title"])}</h1><p>{e(ui["lead"])}</p></div></div>')
-    body = (f'<div class="g">{tiles}</div>'
+    mit = "".join(f'<a class="t" href="{hier}{k}/"><span><img src="{up}assets/bilder/{k}-k.webp" alt="" width="960" height="672"></span><h3>{e(t["t"])}</h3><p>{e(t["lead"])}</p></a>' for k, t in (("wegweiser", WEG["texte"][lang]), ("ueben", UEBEN[lang]), ("quiz", QUIZ["texte"][lang])))
+    body = (f'<div class="mach">{mit}</div><div class="g">{tiles}</div>'
             f'<a class="prolink" href="{up}fachleute/">{svg(UI_ICONS["download"], 2)}<span><b>{e(ui["pro"])}</b>{e(ui["pro_sub"])}</span></a>'
             f'<button class="pill sv" type="button" data-share="{url}" data-title="{e(D["brand"])} – {e(ui["title"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}{e(ui["share_all"])}</button>'
             f'<p class="note">{e(ui["note"])}</p>')
@@ -155,6 +164,79 @@ KANTE = '<svg class="kante" viewBox="0 0 400 24" preserveAspectRatio="none" aria
 ZIEHEN = ('<svg viewBox="0 0 48 48" stroke-width="2.6" aria-hidden="true"><g class="l"><circle cx="17" cy="31" r="5"/><path d="M11 37l-5 5M6 36v6h6"/></g>'
           '<g class="r"><circle cx="31" cy="17" r="5"/><path d="M37 11l5-5M36 6h6v6"/></g></svg>')
 MAUS = '<svg viewBox="0 0 48 48" stroke-width="2.6" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="11"/><path class="rad" d="M24 12v7"/></svg>'
+
+
+def kopfbild(bild, titel, text, zurueck, ziel, up, knoepfe=""):
+    """Großes Kopfbild mit Zurück-Knopf und Titel (Blätter und Zusatzseiten)"""
+    return (f'<div class="ban"><img src="{up}assets/bilder/{bild}.webp" alt="" width="1600" height="660">'
+            f'<a class="zur" href="{ziel}"><span class="pf" style="display:flex">{svg(UI_ICONS["back"], 2.4)}</span>{e(zurueck)}</a>{KANTE}'
+            f'<div class="wrap"><div><h1>{e(titel)}</h1><p>{e(text)}</p></div>{knoepfe}</div></div>')
+
+
+# ---- Üben: begleitete Übungen von den Blättern (assets/ueben.js). Slug „ueben“ und die Anker #atmen #muskeln #anker #sinne nie ändern.
+UEBEN = json.loads((ROOT / "data/ueben.json").read_text(encoding="utf-8"))
+UEBUNG = {"atmen": ("stress", 4, "bilder/gefuehlskurve-k.webp"), "muskeln": ("stress", 5, "ueben/muskeln.webp"),
+          "anker": ("achtsamkeit", 3, "bilder/achtsamkeit-k.webp"), "sinne": ("skills", 3, "bilder/skills-k.webp")}
+UEBEN_ZU = {"stress": ["atmen", "muskeln"], "achtsamkeit": ["anker", "sinne"], "skills": ["sinne", "atmen"]}   # auf diesen Blattseiten verlinkt
+
+
+def titel_von(slug, lang):
+    return next(s["title"][lang] for s in SHEETS if s["slug"] == slug)
+
+
+def build_ueben(lang):
+    ui, T = UI[lang], UEBEN[lang]; up = "../../"
+    liste = "".join(f'<a href="#{k}"><img src="{up}assets/{b}" alt="" width="960" height="672"><h2>{e(T[k]["t"])}</h2><p>{e(T[k]["u"])}</p></a>' for k, (_, _, b) in UEBUNG.items())
+    vom = {k: T["blatt"].format(b=titel_von(s, lang), n=n) for k, (s, n, _) in UEBUNG.items()}
+    fuss = (f'<section id="u" hidden><div class="kz"><button class="up" id="uzu" type="button"><span class="pf" style="display:flex">{svg(UI_ICONS["back"], 2.4)}</span>{e(T["back"])}</button>'
+            f'<button class="up" id="uto" type="button" aria-pressed="true">{e(T["ton"][0])}</button></div><div id="ui"></div>'
+            f'<div id="ul" hidden><div id="uwo"><h2 aria-live="polite"></h2><p></p><div id="uz" aria-hidden="true"></div></div><div id="ub"></div><div id="uf"></div></div></section>')
+    v = stempel("assets/ueben.js", "assets/ueben.css")
+    extra = f'<script>window.KA_UEBEN={json.dumps({**T, "vom": vom}, ensure_ascii=False)}</script><script src="{up}assets/ueben.js?v={v}" defer></script>'
+    s = page(lang, f'{T["t"]} – {D["brand"]}', f'<div class="uel">{liste}</div><p class="note">{e(ui["note"])}</p>', 2, T["lead"], extra, bild="ueben", pfad=f"{lang}/ueben/",
+             kopf=kopfbild("ueben-w", T["t"], T["lead"], ui["back"], "../", up), fuss=fuss, blatt="ueben", hinweis=True)
+    write(f"{lang}/ueben/index.html", s.replace("</head>", f'<link rel="stylesheet" href="{up}assets/ueben.css?v={v}">\n</head>', 1).replace("<body>", '<body style="--c:#1D5E72">', 1))
+
+
+# ---- Quiz „Mythos oder Fakt?“ (assets/quiz.js). Eine Frage erscheint nur, wenn es das Blatt gibt.
+QUIZ = json.loads((ROOT / "data/quiz.json").read_text(encoding="utf-8"))
+
+
+def build_quiz(lang):
+    ui, T = UI[lang], QUIZ["texte"][lang]; up = "../../"; da = {s["slug"] for s in SHEETS}
+    fragen = [{"s": T["q"][k][0], "e": T["q"][k][1], "f": f["fakt"], "b": f["blatt"], "t": titel_von(f["blatt"], lang), "q": f["quelle"], "u": f["ueben"]} for k, f in QUIZ["fragen"].items() if f["blatt"] in da]
+    ohne = "".join(f'<li><b>{e(q["s"])}</b> {e(T["af"] if q["f"] else T["am"])} {e(q["e"])}</li>' for q in fragen)
+    v = stempel("assets/quiz.js", "assets/quiz.css")
+    extra = f'<script>window.KA_QUIZ={json.dumps({"t": {k: x for k, x in T.items() if k != "q"}, "q": fragen}, ensure_ascii=False)}</script><script src="{up}assets/quiz.js?v={v}" defer></script>'
+    s = page(lang, f'{T["t"]} – {D["brand"]}', f'<div class="qz"><noscript><ul>{ohne}</ul></noscript></div><p class="note">{e(ui["note"])}</p>', 2, T["lead"], extra, bild="quiz", pfad=f"{lang}/quiz/",
+             kopf=kopfbild("quiz-w" + ("-rtl" if lang == "ar" else ""), T["t"], T["lead"], ui["back"], "../", up), blatt="quiz", hinweis=True)
+    write(f"{lang}/quiz/index.html", s.replace("</head>", f'<link rel="stylesheet" href="{up}assets/quiz.css?v={v}">\n</head>', 1).replace("<body>", '<body style="--c:#4A3585">', 1))
+
+
+# ---- Wegweiser für Patientinnen und Patienten (assets/wegweiser.js). Kein Test: ordnet nur zu, was jemand antippt.
+WEG = json.loads((ROOT / "data/wegweiser.json").read_text(encoding="utf-8"))
+
+
+def build_wegweiser(lang):
+    ui, T = UI[lang], WEG["texte"][lang]; up = "../../"
+    ziele = {k: {"b": [b for b in z["blatt"] if any(s["slug"] == b[0] for s in SHEETS) and has_pdf(b[0], lang)], "u": z["ueben"]} for k, z in WEG["ziele"].items()}
+    ziele = {k: z for k, z in ziele.items() if z["b"]}
+    haken = svg(UI_ICONS["ok"], 3)
+    opt = "".join(f'<button type="button" data-o="{k}" aria-pressed="false"><img src="{up}assets/bilder/{ziele[k]["b"][0][0]}-k.webp" alt="" width="960" height="672"{" loading=lazy" if i > 5 else ""}><span>{e(t)}</span>{haken}</button>' for i, (k, t) in enumerate((k, t) for k, t in T["o"].items() if k in ziele))
+    opt += f'<button type="button" class="kr" data-o="krise" aria-pressed="false"><i>112</i><span>{e(T["o"]["krise"])}</span>{haken}</button>'
+    akku = lambda n: "<i>" + "".join(f'<b{" class=an" if j <= n else ""}></b>' for j in range(3)) + "</i>"
+    kraft = "".join(f'<button type="button" data-k="{i}" aria-pressed="false">{akku(i)}{e(t)}</button>' for i, t in enumerate(T["k"]))
+    body = (f'<div class="wg"><section id="w1"><h2 tabindex="-1">{e(T["f1"])}</h2><p class="wh">{e(T["f1h"])}</p><div class="wo">{opt}</div></section>'
+            f'<section id="wkr" class="wkrise" hidden><h2 tabindex="-1">{e(T["kt"])}</h2><p>{e(T["kp"])}</p><div>{nummern(ui)}</div></section>'
+            f'<section id="w2" hidden><h2>{e(T["f2"])}</h2><p class="wh"></p><div class="wk">{kraft}</div></section><button class="wz" type="button" hidden>{e(T["zeig"])}</button>'
+            f'<section id="w3" hidden><h2 tabindex="-1">{e(T["erg"])}</h2><p class="wh">{e(T["hin"])}</p><div class="we"></div><div id="wu"><h2>{e(T["ueb"])}</h2><div class="quer mehr" style="margin-top:12px"></div></div><button class="pill sv" type="button" data-neu="1">{e(T["neu"])}</button></section></div>'
+            f'<p class="note">{e(ui["note"])}</p>')
+    D_ = {"z": ziele, "s": {b[0]: titel_von(b[0], lang) for z in ziele.values() for b in z["b"]}, "u": {k: [UEBEN[lang][k]["t"], b] for k, (_, _, b) in UEBUNG.items()}, "t": {k: T[k] for k in ("w1", "w2", "w3", "auf")}, "pfeil": svg(UI_ICONS["lupe"], 2.2)}
+    v = stempel("assets/wegweiser.js", "assets/wegweiser.css")
+    extra = f'<script>window.KA_WEG={json.dumps(D_, ensure_ascii=False)}</script><script src="{up}assets/wegweiser.js?v={v}" defer></script>'
+    s = page(lang, f'{T["t"]} – {D["brand"]}', body, 2, T["lead"], extra, bild="wegweiser", pfad=f"{lang}/wegweiser/",
+             kopf=kopfbild("wegweiser-w" + ("-rtl" if lang == "ar" else ""), T["t"], T["lead"], ui["back"], "../", up), blatt="wegweiser", hinweis=True)
+    write(f"{lang}/wegweiser/index.html", s.replace("</head>", f'<link rel="stylesheet" href="{up}assets/wegweiser.css?v={v}">\n</head>', 1).replace("<body>", '<body style="--c:#2C6A35">', 1))
 
 
 def seiten(slug, lang):
@@ -174,9 +256,7 @@ def build_sheet(s, lang):
     nr = lambda n: ui["page"].format(n=n, m=len(S))
     # Arabisch: gespiegeltes Kopfbild, falls vorhanden (<slug>-w-rtl.webp), sonst verdeckt der Zurück-Knopf das Motiv
     kb = f"{slug}-w-rtl" if lang == "ar" and (ROOT / "assets/bilder" / f"{slug}-w-rtl.webp").exists() else f"{slug}-w"
-    kopf = (f'<div class="ban"><img src="../../assets/bilder/{kb}.webp" alt="" width="1600" height="660">'
-            f'<a class="zur" href="../"><span class="pf" style="display:flex">{svg(UI_ICONS["back"], 2.4)}</span>{e(ui["back"])}</a>{KANTE}'
-            f'<div class="wrap"><div><h1>{e(title)}</h1><p>{e(s["desc"][lang])}</p></div>@@</div></div>')
+    kopf = kopfbild(kb, title, s["desc"][lang], ui["back"], "../", "../../", "@@")
     knoepfe = (f'<button class="b p lesen" type="button">{svg(UI_ICONS["lupe"], 2.2)}{e(ui["read"])}</button>'
                f'<a class="b" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}{e(ui["print"])}</a>'
                f'<button class="b" type="button" data-share="{url}" data-title="{e(title)} – {e(D["brand"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}{e(ui["share"])}</button>')
@@ -201,8 +281,10 @@ def build_sheet(s, lang):
         f'<a class="chip{" on" if l["code"] == lang else ""}{"" if has_pdf(slug, l["code"]) else " off"}" '
         f'href="../../{l["code"]}/{slug}/" lang="{l["code"]}" dir="{l["dir"]}">{e(l["name"])}</a>'
         for l in sorted(LANGS, key=lambda l: l["code"] != lang))
+    ueb = "".join(f'<a class="t" href="../ueben/#{k}"><span><img src="../../assets/{UEBUNG[k][2]}" alt="" width="960" height="672" loading=lazy></span><h3>{e(UEBEN[lang][k]["t"])}</h3></a>' for k in UEBEN_ZU.get(slug, []))
+    ueb = f'<h2>{e(UEBEN[lang]["link"])}</h2><div class="quer mehr ueb">{ueb}</div>' if ueb else ""
     others = "".join(tile(o, lang, f'../{o["slug"]}/', ui, "../../") for o in SHEETS if o is not s)
-    body = (f'{speichern}<h2>{e(ui["other_lang"])}</h2><div class="quer">{chips}</div>'
+    body = (f'{speichern}{ueb}<h2>{e(ui["other_lang"])}</h2><div class="quer">{chips}</div>'
             f'<h2>{e(ui["more"])}</h2><div class="quer mehr">{others}</div>'
             + (f'<details class="sources"><summary>{e(ui["sources"])}</summary><ol dir="ltr">'
                + "".join(f'<li>{e(r)}</li>' for r in QUELLEN.get(slug, [])) + '</ol></details>' if QUELLEN.get(slug) else '')
@@ -398,6 +480,7 @@ def main():
     build_redirects()
     for l in LANGS:
         build_lang(l["code"])
+        build_ueben(l["code"]); build_quiz(l["code"]); build_wegweiser(l["code"])
         for s in SHEETS:
             build_sheet(s, l["code"])
     build_pro()

@@ -28,7 +28,7 @@ window.KK = (function () {
     pc = maus_.matches; v.classList.toggle('pc', pc); mass(); s = s0; x = 0; y = ende ? -1e6 : oben(); rand = 0; grenze(); setz(); if (car.children[n + 1]) new Image().src = car.children[n + 1].querySelector('img').src;
   }
   function blaettern(d, ende) { var z = n + d; if (z >= 0 && z < m) { n = z; lade(ende); } }
-  function auf(i) { n = i; v.hidden = false; document.documentElement.style.overflow = 'hidden'; lade(); if (location.hash !== '#lesen') { vonHier = true; location.hash = 'lesen'; } var h = q('.hi', v); if (!geste) { geste = true; h.style.opacity = 1; setTimeout(function () { h.style.opacity = 0; }, maus_.matches ? 3400 : 2600); } v.focus({ preventScroll: true }); }
+  function auf(i) { n = i; v.hidden = false; document.documentElement.style.overflow = 'hidden'; lade(); if (location.hash !== '#lesen') { vonHier = true; history.pushState(null, '', '#lesen'); } var h = q('.hi', v); if (!geste) { geste = true; h.style.opacity = 1; setTimeout(function () { h.style.opacity = 0; }, maus_.matches ? 3400 : 2600); } v.focus({ preventScroll: true }); }
   function zu() { v.hidden = true; f = null; document.documentElement.style.overflow = ''; var c = car.children[n]; c.scrollIntoView({ inline: 'center', block: 'nearest' }); c.focus({ preventScroll: true }); if (car.scrollWidth <= car.clientWidth + 2) n = 0; }
   function schliessen() { if (vonHier) { vonHier = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); zu(); } }
   var offen = function () { return v && !v.hidden; };
@@ -136,7 +136,8 @@ window.KK = (function () {
     qa('.lesen').forEach(function (b) { b.onclick = function () { auf(n); }; });
     q('.vx', v).onclick = schliessen; q('.vl', v).onclick = function () { blaettern(rtl ? 1 : -1); }; q('.vr', v).onclick = function () { blaettern(rtl ? -1 : 1); };
     q('.vp', v).onclick = function () { mitte(s * 1.6); }; q('.vm', v).onclick = function () { mitte(s / 1.6); };
-    if (location.hash === '#lesen') auf(0);
+    var S1 = location.hash.match(/^#seite-(\d+)$/);   // Direktlink auf eine Seite, z. B. vom Wegweiser
+    if (S1) { history.replaceState(null, '', location.pathname + location.search); auf(Math.min(m, Math.max(1, +S1[1])) - 1); } else if (location.hash === '#lesen') auf(0);
   }
   start();
   return { start: start };

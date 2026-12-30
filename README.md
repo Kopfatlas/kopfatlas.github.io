@@ -31,6 +31,23 @@ Schriften: Bricolage Grotesque, Atkinson Hyperlegible (SIL OFL 1.1, lokal in `as
 - Die Hauptadresse zeigt direkt die deutsche Übersicht, keine Sprachauswahl vorab.
 - Sprachknopf = Klappmenü, führt zum gleichen Blatt in der anderen Sprache. Weicht die Gerätesprache ab, zeigt `app.js` daneben einen kleinen gelben Hinweis (`.tipp`). Nichts wird gespeichert oder automatisch umgeleitet.
 
+## Wegweiser, Üben, Quiz (Dez 2026)
+
+Drei Mitmach-Seiten in allen 9 Sprachen, Reihe oben auf der Startseite. Adressen nie ändern: `/<sprache>/wegweiser/`, `/<sprache>/ueben/` (Anker `#atmen #muskeln #anker #sinne`), `/<sprache>/quiz/`. Nichts davon speichert oder sendet etwas.
+
+| Seite | Texte | Skript und Aussehen |
+|---|---|---|
+| Wegweiser „Was passt zu mir?“ | `data/wegweiser.json` (`ziele` = welches Blatt, Startseite, Ausfüllseite, Übung) | `assets/wegweiser.js`, `.css` |
+| Üben | `data/ueben.json` | `assets/ueben.js`, `.css`, Bilder `assets/ueben/` |
+| Quiz „Mythos oder Fakt?“ | `data/quiz.json` (`fragen` = Antwort, Blatt, Quelle, passende Übung) | `assets/quiz.js`, `.css` |
+
+- Begriffe sind dieselben wie auf den Blättern. Wer ein Blatt ändert (z. B. Zeiten der Muskelübung), prüft auch `ueben.json` und `ueben.js`.
+- Quizfragen und Wegweiser-Ziele zu einem Blatt, das es noch nicht gibt (z. B. `trauma`), erscheinen von selbst, sobald das Blatt in `site.json` steht.
+- Der Wegweiser ist kein Test. „Ich möchte nicht mehr leben“ zeigt immer zuerst die Krisennummern, nie Blätter. So lassen.
+- Die Stimme bei „Muskeln entspannen“ erscheint nur, wenn auf dem Gerät eine eigene Stimme für die Sprache liegt (`localService`), damit kein Text ins Internet geht.
+- Direktlink auf eine Blattseite: `/<sprache>/<slug>/#seite-3` öffnet die große Ansicht auf Seite 3.
+- Bilder mit der gelben Figur: `quellen/gefuehlskurve/web_extras.py`.
+
 ## Krisennummern, Stand, Rückmeldung (unten auf jeder Seite)
 
 - Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills und Grübeln (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).

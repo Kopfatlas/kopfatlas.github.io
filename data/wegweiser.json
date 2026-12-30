@@ -1,0 +1,497 @@
+{
+ "ziele": {
+  "schlaf": {
+   "blatt": [
+    [
+     "schlaf",
+     1,
+     3
+    ]
+   ],
+   "ueben": ""
+  },
+  "gruebeln": {
+   "blatt": [
+    [
+     "gruebeln",
+     1,
+     3
+    ]
+   ],
+   "ueben": "anker"
+  },
+  "angst": {
+   "blatt": [
+    [
+     "angst",
+     1,
+     4
+    ]
+   ],
+   "ueben": ""
+  },
+  "panik": {
+   "blatt": [
+    [
+     "angst",
+     5,
+     6
+    ]
+   ],
+   "ueben": ""
+  },
+  "stress": {
+   "blatt": [
+    [
+     "stress",
+     1,
+     6
+    ]
+   ],
+   "ueben": "muskeln"
+  },
+  "stark": {
+   "blatt": [
+    [
+     "skills",
+     1,
+     4
+    ],
+    [
+     "gefuehlskurve",
+     1,
+     0
+    ]
+   ],
+   "ueben": "sinne"
+  },
+  "unklar": {
+   "blatt": [
+    [
+     "gefuehlsrad",
+     1,
+     1
+    ],
+    [
+     "gefuehle",
+     2,
+     6
+    ]
+   ],
+   "ueben": ""
+  },
+  "lust": {
+   "blatt": [
+    [
+     "aktivierung",
+     1,
+     3
+    ]
+   ],
+   "ueben": ""
+  },
+  "sorge": {
+   "blatt": [
+    [
+     "selbstfuersorge",
+     1,
+     2
+    ]
+   ],
+   "ueben": ""
+  },
+  "moment": {
+   "blatt": [
+    [
+     "achtsamkeit",
+     1,
+     4
+    ]
+   ],
+   "ueben": "anker"
+  },
+  "wert": {
+   "blatt": [
+    [
+     "werte",
+     1,
+     1
+    ]
+   ],
+   "ueben": ""
+  },
+  "leben": {
+   "blatt": [
+    [
+     "lebenslinie",
+     1,
+     1
+    ]
+   ],
+   "ueben": ""
+  },
+  "trauma": {
+   "blatt": [
+    [
+     "trauma",
+     1,
+     0
+    ]
+   ],
+   "ueben": ""
+  }
+ },
+ "texte": {
+  "de": {
+   "t": "Was passt zu mir?",
+   "lead": "Tippen Sie an, was gerade schwer ist. Es wird nichts gespeichert.",
+   "f1": "Was ist gerade schwer?",
+   "f1h": "Bis zu 3 antippen",
+   "f2": "Wie viel Kraft haben Sie heute?",
+   "k": [
+    "Wenig",
+    "Etwas",
+    "Genug"
+   ],
+   "zeig": "Blätter zeigen",
+   "erg": "Das könnte passen",
+   "w1": "Lesen Sie heute nur Seite {n}. Das reicht.",
+   "w2": "Lesen Sie das Blatt und suchen Sie sich eine Sache aus. Nur eine.",
+   "w3": "Lesen Sie das Blatt. Danach ausfüllen: Seite {n}.",
+   "ueb": "Diese Übung passt dazu",
+   "auf": "Blatt öffnen",
+   "neu": "Neu anfangen",
+   "hin": "Das ist kein Test und keine Diagnose. Sprechen Sie gern mit Ihrem Behandlungsteam darüber.",
+   "kt": "Bitte holen Sie sich jetzt Hilfe.",
+   "kp": "Sie müssen das nicht allein aushalten. Rufen Sie an oder sagen Sie es jemandem, dem Sie vertrauen. Sind Sie in Behandlung? Dann sagen Sie es auch dort.",
+   "o": {
+    "schlaf": "Ich schlafe schlecht",
+    "gruebeln": "Meine Gedanken kreisen",
+    "angst": "Ich habe oft Angst",
+    "panik": "Ich habe Panikattacken",
+    "stress": "Ich bin ständig angespannt",
+    "stark": "Meine Gefühle sind zu stark",
+    "unklar": "Ich weiß nicht, was ich fühle",
+    "lust": "Ich habe zu nichts Lust",
+    "sorge": "Ich komme selbst immer zu kurz",
+    "moment": "Ich bin mit dem Kopf immer woanders",
+    "wert": "Ich weiß nicht, was mir wichtig ist",
+    "leben": "Ich möchte mein Leben besser verstehen",
+    "trauma": "Etwas Schlimmes lässt mich nicht los",
+    "krise": "Ich möchte nicht mehr leben"
+   }
+  },
+  "en": {
+   "t": "What fits me?",
+   "lead": "Tap what is hard right now. Nothing is stored.",
+   "f1": "What is hard right now?",
+   "f1h": "Choose up to 3",
+   "f2": "How much strength do you have today?",
+   "k": [
+    "A little",
+    "Some",
+    "Enough"
+   ],
+   "zeig": "Show sheets",
+   "erg": "This could fit",
+   "w1": "Today, read only page {n}. That is enough.",
+   "w2": "Read the sheet and pick one thing. Just one.",
+   "w3": "Read the sheet. Then fill in page {n}.",
+   "ueb": "This exercise goes with it",
+   "auf": "Open sheet",
+   "neu": "Start again",
+   "hin": "This is not a test and not a diagnosis. Feel free to talk about it with your treatment team.",
+   "kt": "Please get help now.",
+   "kp": "You do not have to bear this alone. Call, or tell someone you trust. Are you in treatment? Then tell them there too.",
+   "o": {
+    "schlaf": "I sleep badly",
+    "gruebeln": "My thoughts keep circling",
+    "angst": "I am often anxious",
+    "panik": "I have panic attacks",
+    "stress": "I am always tense",
+    "stark": "My feelings are too strong",
+    "unklar": "I don’t know what I feel",
+    "lust": "I don’t feel like doing anything",
+    "sorge": "I always come last",
+    "moment": "My mind is always somewhere else",
+    "wert": "I don’t know what matters to me",
+    "leben": "I want to understand my life better",
+    "trauma": "Something terrible won’t let go of me",
+    "krise": "I don’t want to live any more"
+   }
+  },
+  "pl": {
+   "t": "Co do mnie pasuje?",
+   "lead": "Dotknij tego, co jest teraz trudne. Nic nie jest zapisywane.",
+   "f1": "Co jest teraz trudne?",
+   "f1h": "Wybierz do 3",
+   "f2": "Ile masz dzisiaj siły?",
+   "k": [
+    "Mało",
+    "Trochę",
+    "Wystarczająco"
+   ],
+   "zeig": "Pokaż karty",
+   "erg": "To może pasować",
+   "w1": "Przeczytaj dzisiaj tylko stronę {n}. To wystarczy.",
+   "w2": "Przeczytaj kartę i wybierz jedną rzecz. Tylko jedną.",
+   "w3": "Przeczytaj kartę. Potem wypełnij stronę {n}.",
+   "ueb": "Pasuje do tego to ćwiczenie",
+   "auf": "Otwórz kartę",
+   "neu": "Zacznij od nowa",
+   "hin": "To nie jest test ani diagnoza. Możesz porozmawiać o tym ze swoim zespołem terapeutycznym.",
+   "kt": "Poszukaj teraz pomocy.",
+   "kp": "Nie musisz znosić tego w samotności. Zadzwoń albo powiedz o tym komuś, komu ufasz. Jesteś w trakcie leczenia? Powiedz o tym także tam.",
+   "o": {
+    "schlaf": "Źle śpię",
+    "gruebeln": "Moje myśli ciągle krążą",
+    "angst": "Często czuję lęk",
+    "panik": "Mam ataki paniki",
+    "stress": "Ciągle jestem w napięciu",
+    "stark": "Moje uczucia są zbyt silne",
+    "unklar": "Nie wiem, co czuję",
+    "lust": "Nic mi się nie chce",
+    "sorge": "Siebie zawsze stawiam na końcu",
+    "moment": "Myślami ciągle jestem gdzie indziej",
+    "wert": "Nie wiem, co jest dla mnie ważne",
+    "leben": "Chcę lepiej zrozumieć swoje życie",
+    "trauma": "Coś strasznego nie daje mi spokoju",
+    "krise": "Nie chcę już żyć"
+   }
+  },
+  "es": {
+   "t": "¿Qué me puede ayudar?",
+   "lead": "Toque lo que le cuesta ahora. No se guarda nada.",
+   "f1": "¿Qué es difícil ahora?",
+   "f1h": "Elija hasta 3",
+   "f2": "¿Cuánta fuerza tiene hoy?",
+   "k": [
+    "Poca",
+    "Algo",
+    "Suficiente"
+   ],
+   "zeig": "Mostrar hojas",
+   "erg": "Esto podría ayudarle",
+   "w1": "Hoy lea solo la página {n}. Es suficiente.",
+   "w2": "Lea la hoja y elija una cosa. Solo una.",
+   "w3": "Lea la hoja. Después rellene la página {n}.",
+   "ueb": "Este ejercicio va bien con ello",
+   "auf": "Abrir la hoja",
+   "neu": "Empezar de nuevo",
+   "hin": "No es un test ni un diagnóstico. Puede hablarlo con su equipo de tratamiento.",
+   "kt": "Por favor, busque ayuda ahora.",
+   "kp": "No tiene que soportarlo a solas. Llame o cuénteselo a alguien de confianza. ¿Está en tratamiento? Dígalo también allí.",
+   "o": {
+    "schlaf": "Duermo mal",
+    "gruebeln": "Mis pensamientos dan vueltas",
+    "angst": "A menudo tengo ansiedad",
+    "panik": "Tengo ataques de pánico",
+    "stress": "Siempre estoy en tensión",
+    "stark": "Mis emociones son demasiado fuertes",
+    "unklar": "No sé lo que siento",
+    "lust": "No tengo ganas de nada",
+    "sorge": "Siempre me dejo para el final",
+    "moment": "Mi cabeza siempre está en otra parte",
+    "wert": "No sé qué es importante para mí",
+    "leben": "Quiero entender mejor mi vida",
+    "trauma": "Algo terrible no me suelta",
+    "krise": "Ya no quiero vivir"
+   }
+  },
+  "tr": {
+   "t": "Bana ne uygun?",
+   "lead": "Şu an zor olanı seçin. Hiçbir şey kaydedilmez.",
+   "f1": "Şu an ne zor?",
+   "f1h": "En fazla 3 seçin",
+   "f2": "Bugün ne kadar gücünüz var?",
+   "k": [
+    "Az",
+    "Biraz",
+    "Yeterli"
+   ],
+   "zeig": "Broşürleri göster",
+   "erg": "Bunlar uygun olabilir",
+   "w1": "Bugün sadece {n}. sayfayı okuyun. Bu yeter.",
+   "w2": "Broşürü okuyun ve bir şey seçin. Sadece bir şey.",
+   "w3": "Broşürü okuyun. Sonra {n}. sayfayı doldurun.",
+   "ueb": "Buna uygun alıştırma",
+   "auf": "Broşürü aç",
+   "neu": "Baştan başla",
+   "hin": "Bu bir test ya da teşhis değildir. Tedavi ekibinizle konuşabilirsiniz.",
+   "kt": "Lütfen şimdi yardım alın.",
+   "kp": "Buna tek başınıza katlanmak zorunda değilsiniz. Arayın ya da güvendiğiniz birine söyleyin. Tedavi görüyor musunuz? Orada da söyleyin.",
+   "o": {
+    "schlaf": "Kötü uyuyorum",
+    "gruebeln": "Düşüncelerim dönüp duruyor",
+    "angst": "Sık sık kaygılanıyorum",
+    "panik": "Panik atak geçiriyorum",
+    "stress": "Sürekli gerginim",
+    "stark": "Duygularım çok yoğun",
+    "unklar": "Ne hissettiğimi bilmiyorum",
+    "lust": "Hiçbir şey yapmak istemiyorum",
+    "sorge": "Kendime hiç sıra gelmiyor",
+    "moment": "Aklım hep başka yerde",
+    "wert": "Benim için neyin önemli olduğunu bilmiyorum",
+    "leben": "Hayatımı daha iyi anlamak istiyorum",
+    "trauma": "Kötü bir olay peşimi bırakmıyor",
+    "krise": "Artık yaşamak istemiyorum"
+   }
+  },
+  "ar": {
+   "t": "ما الذي يناسبني؟",
+   "lead": "اختاروا ما هو صعب الآن. لا يتم حفظ أي شيء.",
+   "f1": "ما الصعب الآن؟",
+   "f1h": "اختاروا حتى 3",
+   "f2": "كم لديكم من القوّة اليوم؟",
+   "k": [
+    "قليل",
+    "بعض الشيء",
+    "كافٍ"
+   ],
+   "zeig": "إظهار الأوراق",
+   "erg": "قد يناسبكم هذا",
+   "w1": "اقرأوا اليوم الصفحة {n} فقط. هذا يكفي.",
+   "w2": "اقرأوا الورقة واختاروا شيئًا واحدًا. واحدًا فقط.",
+   "w3": "اقرأوا الورقة. ثم املأوا الصفحة {n}.",
+   "ueb": "هذا التمرين مناسب لذلك",
+   "auf": "فتح الورقة",
+   "neu": "البدء من جديد",
+   "hin": "هذا ليس اختبارًا ولا تشخيصًا. يمكنكم التحدّث عنه مع فريق العلاج.",
+   "kt": "من فضلكم اطلبوا المساعدة الآن.",
+   "kp": "لستم مضطرّين لتحمّل هذا وحدكم. اتصلوا أو أخبروا شخصًا تثقون به. هل أنتم في علاج؟ أخبروهم هناك أيضًا.",
+   "o": {
+    "schlaf": "أنام بشكل سيّئ",
+    "gruebeln": "أفكاري تدور بلا توقّف",
+    "angst": "أشعر بالقلق كثيرًا",
+    "panik": "عندي نوبات هلع",
+    "stress": "أنا متوتر دائمًا",
+    "stark": "مشاعري قويّة جدًا",
+    "unklar": "لا أعرف ماذا أشعر",
+    "lust": "لا رغبة لي في أي شيء",
+    "sorge": "أضع نفسي دائمًا في الأخير",
+    "moment": "ذهني دائمًا في مكان آخر",
+    "wert": "لا أعرف ما هو مهم لي",
+    "leben": "أريد أن أفهم حياتي بشكل أفضل",
+    "trauma": "شيء فظيع لا يتركني",
+    "krise": "لم أعد أريد أن أعيش"
+   }
+  },
+  "ro": {
+   "t": "Ce mi se potrivește?",
+   "lead": "Atingeți ce este greu acum. Nu se salvează nimic.",
+   "f1": "Ce este greu acum?",
+   "f1h": "Alegeți cel mult 3",
+   "f2": "Câtă putere aveți astăzi?",
+   "k": [
+    "Puțină",
+    "Ceva",
+    "Destulă"
+   ],
+   "zeig": "Arată fișele",
+   "erg": "Acestea s-ar putea potrivi",
+   "w1": "Astăzi citiți doar pagina {n}. Este de ajuns.",
+   "w2": "Citiți fișa și alegeți un singur lucru. Doar unul.",
+   "w3": "Citiți fișa. Apoi completați pagina {n}.",
+   "ueb": "Acest exercițiu se potrivește",
+   "auf": "Deschide fișa",
+   "neu": "De la început",
+   "hin": "Nu este un test și nici un diagnostic. Puteți vorbi despre asta cu echipa de tratament.",
+   "kt": "Vă rugăm să cereți ajutor acum.",
+   "kp": "Nu trebuie să treceți prin asta pe cont propriu. Sunați sau spuneți cuiva în care aveți încredere. Sunteți în tratament? Spuneți și acolo.",
+   "o": {
+    "schlaf": "Dorm prost",
+    "gruebeln": "Gândurile mi se învârt în cerc",
+    "angst": "Am des anxietate",
+    "panik": "Am atacuri de panică",
+    "stress": "Simt mereu tensiune",
+    "stark": "Emoțiile mele sunt prea puternice",
+    "unklar": "Nu știu ce simt",
+    "lust": "Nu am chef de nimic",
+    "sorge": "Eu ajung mereu la urmă",
+    "moment": "Gândurile îmi sunt mereu în altă parte",
+    "wert": "Nu știu ce este important pentru mine",
+    "leben": "Vreau să îmi înțeleg mai bine viața",
+    "trauma": "Ceva cumplit nu îmi dă pace",
+    "krise": "Nu mai vreau să trăiesc"
+   }
+  },
+  "ru": {
+   "t": "Что мне подойдёт?",
+   "lead": "Нажмите на то, что сейчас трудно. Ничего не сохраняется.",
+   "f1": "Что сейчас трудно?",
+   "f1h": "Выберите до 3",
+   "f2": "Сколько у вас сегодня сил?",
+   "k": [
+    "Мало",
+    "Немного",
+    "Достаточно"
+   ],
+   "zeig": "Показать листки",
+   "erg": "Это может подойти",
+   "w1": "Сегодня прочитайте только страницу {n}. Этого достаточно.",
+   "w2": "Прочитайте листок и выберите что-то одно. Только одно.",
+   "w3": "Прочитайте листок. Затем заполните страницу {n}.",
+   "ueb": "К этому подходит упражнение",
+   "auf": "Открыть листок",
+   "neu": "Начать заново",
+   "hin": "Это не тест и не диагноз. Об этом можно поговорить с вашей лечебной командой.",
+   "kt": "Пожалуйста, обратитесь за помощью сейчас.",
+   "kp": "Вам не нужно выносить это в одиночку. Позвоните или скажите тому, кому доверяете. Вы проходите лечение? Скажите об этом и там.",
+   "o": {
+    "schlaf": "Я плохо сплю",
+    "gruebeln": "Мысли ходят по кругу",
+    "angst": "Я часто тревожусь",
+    "panik": "У меня бывают панические атаки",
+    "stress": "Я постоянно в напряжении",
+    "stark": "Мои чувства слишком сильные",
+    "unklar": "Я не знаю, что чувствую",
+    "lust": "Мне ничего не хочется",
+    "sorge": "Я всегда ставлю себя на последнее место",
+    "moment": "Мои мысли всё время где-то ещё",
+    "wert": "Я не знаю, что для меня важно",
+    "leben": "Я хочу лучше понять свою жизнь",
+    "trauma": "Что-то ужасное не отпускает меня",
+    "krise": "Я больше не хочу жить"
+   }
+  },
+  "uk": {
+   "t": "Що мені підійде?",
+   "lead": "Натисніть на те, що зараз важко. Нічого не зберігається.",
+   "f1": "Що зараз важко?",
+   "f1h": "Оберіть до 3",
+   "f2": "Скільки у вас сьогодні сил?",
+   "k": [
+    "Мало",
+    "Трохи",
+    "Достатньо"
+   ],
+   "zeig": "Показати листки",
+   "erg": "Це може підійти",
+   "w1": "Сьогодні прочитайте лише сторінку {n}. Цього досить.",
+   "w2": "Прочитайте листок і оберіть щось одне. Лише одне.",
+   "w3": "Прочитайте листок. Потім заповніть сторінку {n}.",
+   "ueb": "До цього підходить вправа",
+   "auf": "Відкрити листок",
+   "neu": "Почати знову",
+   "hin": "Це не тест і не діагноз. Про це можна поговорити з вашою лікувальною командою.",
+   "kt": "Будь ласка, зверніться по допомогу зараз.",
+   "kp": "Вам не потрібно витримувати це наодинці. Зателефонуйте або скажіть тому, кому довіряєте. Ви лікуєтеся? Скажіть про це й там.",
+   "o": {
+    "schlaf": "Я погано сплю",
+    "gruebeln": "Думки ходять по колу",
+    "angst": "Я часто тривожуся",
+    "panik": "У мене бувають панічні атаки",
+    "stress": "Я постійно в напрузі",
+    "stark": "Мої почуття занадто сильні",
+    "unklar": "Я не знаю, що відчуваю",
+    "lust": "Мені нічого не хочеться",
+    "sorge": "Я завжди ставлю себе на останнє місце",
+    "moment": "Мої думки весь час деінде",
+    "wert": "Я не знаю, що для мене важливо",
+    "leben": "Я хочу краще зрозуміти своє життя",
+    "trauma": "Щось жахливе не відпускає мене",
+    "krise": "Я більше не хочу жити"
+   }
+  }
+ }
+}

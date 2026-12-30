@@ -1,0 +1,1032 @@
+{
+ "fragen": {
+  "schlaf8": {
+   "fakt": false,
+   "blatt": "schlaf",
+   "quelle": "Hirshkowitz et al. 2015",
+   "ueben": ""
+  },
+  "kaffee": {
+   "fakt": true,
+   "blatt": "schlaf",
+   "quelle": "Gardiner et al. 2023",
+   "ueben": ""
+  },
+  "loesung": {
+   "fakt": false,
+   "blatt": "gruebeln",
+   "quelle": "Lyubomirsky & Nolen-Hoeksema 1995",
+   "ueben": ""
+  },
+  "elefant": {
+   "fakt": false,
+   "blatt": "gruebeln",
+   "quelle": "Wegner et al. 1987 · Abramowitz et al. 2001",
+   "ueben": ""
+  },
+  "grzeit": {
+   "fakt": true,
+   "blatt": "gruebeln",
+   "quelle": "Dippel et al. 2024",
+   "ueben": ""
+  },
+  "panik": {
+   "fakt": false,
+   "blatt": "angst",
+   "quelle": "Margraf & Schneider 1990 · Deutsche Herzstiftung",
+   "ueben": ""
+  },
+  "meiden": {
+   "fakt": true,
+   "blatt": "angst",
+   "quelle": "Salkovskis 1991 · Craske et al. 2014",
+   "ueben": ""
+  },
+  "wut": {
+   "fakt": false,
+   "blatt": "skills",
+   "quelle": "Kjærvik & Bushman 2024",
+   "ueben": ""
+  },
+  "wandern": {
+   "fakt": true,
+   "blatt": "achtsamkeit",
+   "quelle": "Killingsworth & Gilbert 2010",
+   "ueben": ""
+  },
+  "leer": {
+   "fakt": false,
+   "blatt": "achtsamkeit",
+   "quelle": "Bishop et al. 2004 · Hasenkamp et al. 2012",
+   "ueben": "anker"
+  },
+  "beides": {
+   "fakt": true,
+   "blatt": "gefuehle",
+   "quelle": "Larsen et al. 2001",
+   "ueben": ""
+  },
+  "name": {
+   "fakt": true,
+   "blatt": "gefuehle",
+   "quelle": "Lieberman et al. 2007 · Torre & Lieberman 2018",
+   "ueben": ""
+  },
+  "stress": {
+   "fakt": false,
+   "blatt": "stress",
+   "quelle": "McEwen 1998",
+   "ueben": ""
+  },
+  "atem": {
+   "fakt": true,
+   "blatt": "stress",
+   "quelle": "Fincham et al. 2023",
+   "ueben": "atmen"
+  },
+  "lust": {
+   "fakt": false,
+   "blatt": "aktivierung",
+   "quelle": "Cuijpers et al. 2023",
+   "ueben": ""
+  },
+  "tage21": {
+   "fakt": false,
+   "blatt": "selbstfuersorge",
+   "quelle": "Lally et al. 2010",
+   "ueben": ""
+  },
+  "nein": {
+   "fakt": true,
+   "blatt": "selbstfuersorge",
+   "quelle": "Givi & Kirk 2023",
+   "ueben": ""
+  },
+  "trauma": {
+   "fakt": false,
+   "blatt": "trauma",
+   "quelle": "Koenen et al. 2017 · Kessler et al. 2017",
+   "ueben": ""
+  }
+ },
+ "texte": {
+  "de": {
+   "t": "Mythos oder Fakt?",
+   "lead": "Ein kurzes Quiz. Raten ist erlaubt. Es wird nichts gespeichert.",
+   "m": "Mythos",
+   "f": "Fakt",
+   "nr": "Frage {n} von {m}",
+   "ja": [
+    "Richtig!",
+    "Genau.",
+    "Gut gewusst."
+   ],
+   "nein": [
+    "Das denken viele.",
+    "Knapp daneben.",
+    "Fast. Viele glauben das."
+   ],
+   "am": "Das ist ein Mythos.",
+   "af": "Das ist ein Fakt.",
+   "mehr": "Mehr dazu: {b}",
+   "ueb": "Gleich ausprobieren",
+   "weiter": "Weiter",
+   "erg": "{n} von {m} richtig",
+   "e3": "Stark! Sie könnten die Blätter fast selbst schreiben.",
+   "e2": "Gut gemacht. Ein paar Mythen haben sich gut versteckt.",
+   "e1": "Umso besser: Jetzt wissen Sie mehr als vorher.",
+   "noch": "Neue Runde",
+   "quelle": "Quelle",
+   "q": {
+    "schlaf8": [
+     "Jeder Mensch braucht acht Stunden Schlaf.",
+     "Für Erwachsene sind 7 bis 9 Stunden ein guter Richtwert, ab 65 Jahren 7 bis 8. Wie viel gut tut, ist bei jedem anders."
+    ],
+    "kaffee": [
+     "Kaffee am Nachmittag kann den Schlaf in der Nacht stören.",
+     "Der Körper baut Koffein nur langsam ab. Abends im Bett ist oft noch ein Teil davon da. Besser ab Mittag darauf verzichten."
+    ],
+    "loesung": [
+     "Wer lange genug grübelt, findet die Lösung.",
+     "Grübeln dreht sich im Kreis. In Studien fanden Menschen mit gedrückter Stimmung danach schlechtere Lösungen als nach einer Ablenkung."
+    ],
+    "elefant": [
+     "Gedanken kann man einfach wegdrücken.",
+     "Denken Sie jetzt bitte nicht an einen rosa Elefanten. Eben. Weggedrückte Gedanken kommen oft erst recht zurück."
+    ],
+    "grzeit": [
+     "Grübeln auf eine feste Uhrzeit zu verschieben kann helfen.",
+     "Klingt komisch, hilft aber ein wenig: In 7 Studien mit 999 Menschen wurden die Sorgen damit etwas kürzer."
+    ],
+    "panik": [
+     "Eine Panikattacke ist gefährlich.",
+     "Sie fühlt sich bedrohlich an, ist aber ein Fehlalarm des Körpers und klingt von selbst ab. Aber: Bei starkem Brustschmerz über 5 Minuten immer 112 rufen."
+    ],
+    "meiden": [
+     "Wer der Angst immer ausweicht, macht sie auf Dauer größer.",
+     "Ausweichen hilft nur kurz. So merkt man nie, dass man es geschafft hätte. Kleine Schritte auf die Angst zu helfen mehr."
+    ],
+    "wut": [
+     "Auf ein Kissen schlagen baut Wut ab.",
+     "Klingt logisch, stimmt aber meist nicht. In einer Auswertung von 154 Studien half Herunterfahren: ruhig atmen, entspannen, Pause machen."
+    ],
+    "wandern": [
+     "Fast die Hälfte der Zeit sind wir mit den Gedanken woanders.",
+     "In einer Handy-Studie mit 2.250 Menschen waren es 47 Prozent der wachen Zeit. Abschweifen ist normal. Auch beim Quiz."
+    ],
+    "leer": [
+     "Beim Meditieren muss der Kopf leer sein.",
+     "Gedanken gehören dazu. Geübt wird, das Abschweifen zu bemerken und freundlich zurückzukommen."
+    ],
+    "beides": [
+     "Man kann gleichzeitig froh und traurig sein.",
+     "Zum Beispiel bei einem Abschied oder einem Umzug. Zwei Gefühle auf einmal sind ganz normal."
+    ],
+    "name": [
+     "Ein Gefühl beim Namen zu nennen kann beruhigen.",
+     "„Das ist Ärger.“ Schon das kann ein Gefühl etwas leiser machen. Das Alarmzentrum im Gehirn reagiert dann schwächer."
+    ],
+    "stress": [
+     "Stress ist immer schlecht.",
+     "Kurzer Stress macht wach und gibt Kraft. Schaden kann er, wenn er lange anhält und Pausen fehlen."
+    ],
+    "atem": [
+     "Atemübungen können Stress senken.",
+     "In 12 Studien mit 785 Menschen sank der Stress dadurch etwas. Kein Wundermittel, aber immer dabei."
+    ],
+    "lust": [
+     "Bei Depression muss man warten, bis die Lust wiederkommt.",
+     "Oft ist es umgekehrt: erst etwas Kleines tun, dann kann die Lust langsam wachsen. Diese Behandlung ist gut untersucht."
+    ],
+    "tage21": [
+     "Eine neue Gewohnheit braucht genau 21 Tage.",
+     "In einer Studie waren es meist um die 66 Tage, bei manchen 18, bei anderen über 200. Ein Tag Pause ist kein Problem."
+    ],
+    "nein": [
+     "Ein Nein stört andere meist weniger, als wir denken.",
+     "Viele fürchten, mit einer Absage zu verletzen. In mehreren Experimenten war die andere Person weniger enttäuscht als erwartet."
+    ],
+    "trauma": [
+     "Wer etwas Schlimmes erlebt, bekommt immer eine PTBS.",
+     "Die meisten Menschen erholen sich mit der Zeit. Nach Gewalt ist das Risiko höher. Bleiben die Beschwerden länger als einen Monat, lohnt sich Hilfe."
+    ]
+   }
+  },
+  "en": {
+   "t": "Myth or fact?",
+   "lead": "A short quiz. Guessing is fine. Nothing is stored.",
+   "m": "Myth",
+   "f": "Fact",
+   "nr": "Question {n} of {m}",
+   "ja": [
+    "Correct!",
+    "Exactly.",
+    "Well spotted."
+   ],
+   "nein": [
+    "Many people think that.",
+    "Close, but no.",
+    "Almost. Many believe that."
+   ],
+   "am": "This is a myth.",
+   "af": "This is a fact.",
+   "mehr": "More about this: {b}",
+   "ueb": "Try it now",
+   "weiter": "Next",
+   "erg": "{n} of {m} correct",
+   "e3": "Great! You could almost write the sheets yourself.",
+   "e2": "Well done. A few myths hid themselves well.",
+   "e1": "All the better: now you know more than before.",
+   "noch": "New round",
+   "quelle": "Source",
+   "q": {
+    "schlaf8": [
+     "Everyone needs eight hours of sleep.",
+     "For adults, 7 to 9 hours is a good guide; from age 65, 7 to 8. How much feels good differs from person to person."
+    ],
+    "kaffee": [
+     "Coffee in the afternoon can disturb your sleep at night.",
+     "The body breaks down caffeine slowly. When you go to bed, some of it is often still there. Better to stop at midday."
+    ],
+    "loesung": [
+     "If you overthink long enough, you will find the solution.",
+     "Overthinking goes round in circles. In studies, people in low mood came up with worse solutions after it than after a distraction."
+    ],
+    "elefant": [
+     "You can simply push thoughts away.",
+     "Please don’t think of a pink elephant now. See? Thoughts that are pushed away often come back even stronger."
+    ],
+    "grzeit": [
+     "Putting off worrying until a fixed time can help.",
+     "Sounds odd, but it helps a little: in 7 studies with 999 people, worrying became somewhat shorter."
+    ],
+    "panik": [
+     "A panic attack is dangerous.",
+     "It feels threatening, but it is a false alarm of the body and fades by itself. But: with strong chest pain for more than 5 minutes, always call 112."
+    ],
+    "meiden": [
+     "If you always avoid what you fear, the fear grows over time.",
+     "Avoiding only helps for a short while. You never get to see that you would have managed. Small steps towards the fear help more."
+    ],
+    "wut": [
+     "Hitting a pillow gets rid of anger.",
+     "Sounds logical, but is mostly not true. In a review of 154 studies, calming down helped: breathing calmly, relaxing, taking a break."
+    ],
+    "wandern": [
+     "Almost half the time, our thoughts are somewhere else.",
+     "In a phone study with 2,250 people it was 47 percent of their waking time. Drifting off is normal. Even during a quiz."
+    ],
+    "leer": [
+     "When you meditate, your mind must be empty.",
+     "Thoughts are part of it. You practise noticing that you drifted off, and coming back kindly."
+    ],
+    "beides": [
+     "You can be happy and sad at the same time.",
+     "For example when saying goodbye or moving house. Two feelings at once are quite normal."
+    ],
+    "name": [
+     "Naming a feeling can calm it down.",
+     "“This is anger.” That alone can make a feeling a little quieter. The alarm centre in the brain then reacts less strongly."
+    ],
+    "stress": [
+     "Stress is always bad.",
+     "Short stress wakes you up and gives you strength. It can do harm when it lasts long and breaks are missing."
+    ],
+    "atem": [
+     "Breathing exercises can lower stress.",
+     "In 12 studies with 785 people, they lowered stress somewhat. No miracle cure, but you always have it with you."
+    ],
+    "lust": [
+     "With depression, you have to wait until you feel like doing things again.",
+     "Often it works the other way round: first do something small, then the motivation can slowly grow. This treatment is well studied."
+    ],
+    "tage21": [
+     "A new habit takes exactly 21 days.",
+     "In one study it was mostly around 66 days, for some 18, for others more than 200. Missing one day is no problem."
+    ],
+    "nein": [
+     "A “no” usually bothers others less than we think.",
+     "Many people fear hurting others by declining. In several experiments, the other person was less disappointed than expected."
+    ],
+    "trauma": [
+     "Anyone who goes through something terrible always gets PTSD.",
+     "Most people recover over time. After violence, the risk is higher. If the symptoms last longer than a month, it is worth getting help."
+    ]
+   }
+  },
+  "pl": {
+   "t": "Mit czy fakt?",
+   "lead": "Krótki quiz. Można zgadywać. Nic nie jest zapisywane.",
+   "m": "Mit",
+   "f": "Fakt",
+   "nr": "Pytanie {n} z {m}",
+   "ja": [
+    "Dobrze!",
+    "Właśnie tak.",
+    "Zgadza się."
+   ],
+   "nein": [
+    "Wiele osób tak myśli.",
+    "Blisko, ale nie.",
+    "Prawie. Wielu w to wierzy."
+   ],
+   "am": "To mit.",
+   "af": "To fakt.",
+   "mehr": "Więcej: {b}",
+   "ueb": "Wypróbuj od razu",
+   "weiter": "Dalej",
+   "erg": "{n} z {m} dobrze",
+   "e3": "Świetnie! Te karty możesz prawie pisać samodzielnie.",
+   "e2": "Dobra robota. Kilka mitów dobrze się ukryło.",
+   "e1": "Tym lepiej: teraz wiesz więcej niż przedtem.",
+   "noch": "Nowa runda",
+   "quelle": "Źródło",
+   "q": {
+    "schlaf8": [
+     "Każdy człowiek potrzebuje ośmiu godzin snu.",
+     "Dla dorosłych dobrą wskazówką jest 7 do 9 godzin, od 65. roku życia 7 do 8. Każdy potrzebuje trochę inaczej."
+    ],
+    "kaffee": [
+     "Kawa po południu może zakłócić sen w nocy.",
+     "Organizm powoli rozkłada kofeinę. Wieczorem w łóżku często jest jeszcze jej część. Od południa lepiej z niej zrezygnować."
+    ],
+    "loesung": [
+     "Kto wystarczająco długo się zamartwia, znajdzie rozwiązanie.",
+     "Zamartwianie się krąży w kółko. W badaniach osoby w obniżonym nastroju znajdowały potem gorsze rozwiązania niż po zajęciu się czymś innym."
+    ],
+    "elefant": [
+     "Myśli można po prostu odepchnąć.",
+     "Proszę teraz nie myśleć o różowym słoniu. No właśnie. Odpychane myśli często wracają tym mocniej."
+    ],
+    "grzeit": [
+     "Przełożenie zamartwiania się na stałą godzinę może pomóc.",
+     "Brzmi dziwnie, ale trochę pomaga: w 7 badaniach z udziałem 999 osób zamartwianie się trwało nieco krócej."
+    ],
+    "panik": [
+     "Atak paniki jest niebezpieczny.",
+     "Wydaje się groźny, ale to fałszywy alarm ciała i sam mija. Ale: przy silnym bólu w klatce piersiowej dłużej niż 5 minut zawsze dzwoń pod 112."
+    ],
+    "meiden": [
+     "Kto zawsze unika tego, czego się boi, z czasem boi się bardziej.",
+     "Unikanie pomaga tylko na krótko. Nie widać wtedy, że dałoby się radę. Małe kroki w stronę lęku pomagają bardziej."
+    ],
+    "wut": [
+     "Uderzanie w poduszkę rozładowuje złość.",
+     "Brzmi logicznie, ale zwykle to nieprawda. W przeglądzie 154 badań pomagało wyciszenie: spokojny oddech, rozluźnienie, przerwa."
+    ],
+    "wandern": [
+     "Prawie przez połowę czasu jesteśmy myślami gdzie indziej.",
+     "W badaniu przez telefon komórkowy z udziałem 2250 osób było to 47 procent czasu czuwania. To normalne, że myśli odpływają. Nawet podczas quizu."
+    ],
+    "leer": [
+     "Podczas medytacji głowa musi być pusta.",
+     "Myśli są częścią ćwiczenia. Ćwiczy się zauważanie, że odpłynęły, i życzliwy powrót."
+    ],
+    "beides": [
+     "Można jednocześnie czuć radość i smutek.",
+     "Na przykład przy pożegnaniu albo przeprowadzce. Dwa uczucia naraz są zupełnie normalne."
+    ],
+    "name": [
+     "Nazwanie uczucia może uspokoić.",
+     "„To jest złość.” Już to może trochę wyciszyć uczucie. Ośrodek alarmowy w mózgu reaguje wtedy słabiej."
+    ],
+    "stress": [
+     "Stres jest zawsze zły.",
+     "Krótki stres pobudza i daje siłę. Może szkodzić, gdy trwa długo i brakuje przerw."
+    ],
+    "atem": [
+     "Ćwiczenia oddechowe mogą zmniejszyć stres.",
+     "W 12 badaniach z udziałem 785 osób stres trochę się zmniejszył. To nie cudowny lek, ale zawsze masz go przy sobie."
+    ],
+    "lust": [
+     "W depresji trzeba czekać, aż wróci ochota.",
+     "Często jest odwrotnie: najpierw zrób coś małego, potem ochota może powoli rosnąć. Ta metoda leczenia jest dobrze zbadana."
+    ],
+    "tage21": [
+     "Nowy nawyk potrzebuje dokładnie 21 dni.",
+     "W jednym badaniu było to najczęściej około 66 dni, u niektórych 18, u innych ponad 200. Jeden dzień przerwy to nie problem."
+    ],
+    "nein": [
+     "Nasze „nie” zwykle przeszkadza innym mniej, niż myślimy.",
+     "Wiele osób boi się, że odmowa kogoś zrani. W kilku eksperymentach druga osoba była mniej rozczarowana, niż oczekiwano."
+    ],
+    "trauma": [
+     "Kto przeżyje coś strasznego, zawsze dostaje PTSD.",
+     "Większość ludzi z czasem dochodzi do siebie. Po przemocy ryzyko jest większe. Jeśli dolegliwości trwają dłużej niż miesiąc, warto poszukać pomocy."
+    ]
+   }
+  },
+  "es": {
+   "t": "¿Mito o verdad?",
+   "lead": "Un quiz corto. Se puede adivinar. No se guarda nada.",
+   "m": "Mito",
+   "f": "Verdad",
+   "nr": "Pregunta {n} de {m}",
+   "ja": [
+    "¡Correcto!",
+    "Exacto.",
+    "Muy bien."
+   ],
+   "nein": [
+    "Mucha gente lo cree.",
+    "Casi.",
+    "Por poco. Muchos lo creen."
+   ],
+   "am": "Es un mito.",
+   "af": "Es verdad.",
+   "mehr": "Más sobre esto: {b}",
+   "ueb": "Probar ahora",
+   "weiter": "Siguiente",
+   "erg": "{n} de {m} correctas",
+   "e3": "¡Genial! Casi podría escribir usted las hojas.",
+   "e2": "Bien hecho. Algunos mitos se escondieron bien.",
+   "e1": "Mejor así: ahora sabe más que antes.",
+   "noch": "Otra ronda",
+   "quelle": "Fuente",
+   "q": {
+    "schlaf8": [
+     "Todas las personas necesitan ocho horas de sueño.",
+     "Para adultos, entre 7 y 9 horas es una buena guía; a partir de los 65 años, entre 7 y 8. Cada persona es distinta."
+    ],
+    "kaffee": [
+     "El café por la tarde puede alterar el sueño de la noche.",
+     "El cuerpo elimina la cafeína despacio. Al acostarse, a menudo queda una parte. Mejor dejarla desde el mediodía."
+    ],
+    "loesung": [
+     "Quien rumia lo suficiente encuentra la solución.",
+     "La rumiación da vueltas en círculo. En estudios, personas con ánimo bajo encontraron después peores soluciones que tras una distracción."
+    ],
+    "elefant": [
+     "Los pensamientos se pueden apartar sin más.",
+     "Por favor, no piense ahora en un elefante rosa. ¿Ve? Los pensamientos que apartamos suelen volver con más fuerza."
+    ],
+    "grzeit": [
+     "Dejar las preocupaciones para una hora fija puede ayudar.",
+     "Suena raro, pero ayuda un poco: en 7 estudios con 999 personas, las preocupaciones duraron algo menos."
+    ],
+    "panik": [
+     "Un ataque de pánico es peligroso.",
+     "Se siente amenazante, pero es una falsa alarma del cuerpo y pasa solo. Pero: con un dolor fuerte en el pecho de más de 5 minutos, llame siempre al 112."
+    ],
+    "meiden": [
+     "Quien siempre evita lo que teme, con el tiempo tiene más miedo.",
+     "Evitar solo ayuda un momento. Así nunca se ve que uno lo habría logrado. Los pequeños pasos hacia el miedo ayudan más."
+    ],
+    "wut": [
+     "Golpear una almohada quita la rabia.",
+     "Suena lógico, pero casi nunca es cierto. En una revisión de 154 estudios ayudó calmarse: respirar tranquilo, relajarse, hacer una pausa."
+    ],
+    "wandern": [
+     "Casi la mitad del tiempo tenemos los pensamientos en otra parte.",
+     "En un estudio con móviles y 2250 personas fue el 47 por ciento del tiempo despiertos. Distraerse es normal. También en un quiz."
+    ],
+    "leer": [
+     "Al meditar, la mente tiene que estar vacía.",
+     "Los pensamientos forman parte de ello. Se practica darse cuenta de que uno se fue y volver con amabilidad."
+    ],
+    "beides": [
+     "Se puede estar alegre y triste a la vez.",
+     "Por ejemplo, en una despedida o una mudanza. Dos emociones a la vez son muy normales."
+    ],
+    "name": [
+     "Poner nombre a una emoción puede calmar.",
+     "«Esto es rabia.» Solo eso ya puede suavizar un poco la emoción. El centro de alarma del cerebro reacciona entonces con menos fuerza."
+    ],
+    "stress": [
+     "El estrés siempre es malo.",
+     "El estrés corto despierta y da fuerza. Puede hacer daño cuando dura mucho y faltan pausas."
+    ],
+    "atem": [
+     "Los ejercicios de respiración pueden bajar el estrés.",
+     "En 12 estudios con 785 personas, el estrés bajó un poco. No es un remedio milagroso, pero siempre lo lleva consigo."
+    ],
+    "lust": [
+     "Con depresión hay que esperar hasta que vuelvan las ganas.",
+     "Muchas veces es al revés: primero hacer algo pequeño, luego las ganas pueden crecer poco a poco. Este tratamiento está bien estudiado."
+    ],
+    "tage21": [
+     "Un hábito nuevo necesita exactamente 21 días.",
+     "En un estudio fueron por lo general unos 66 días; en algunas personas 18 y en otras más de 200. Un día de pausa no es problema."
+    ],
+    "nein": [
+     "Un «no» suele molestar a los demás menos de lo que pensamos.",
+     "Muchas personas temen herir al decir que no. En varios experimentos, la otra persona se decepcionó menos de lo esperado."
+    ],
+    "trauma": [
+     "Quien vive algo terrible siempre desarrolla un TEPT.",
+     "La mayoría de las personas se recupera con el tiempo. Tras la violencia, el riesgo es mayor. Si las molestias duran más de un mes, vale la pena buscar ayuda."
+    ]
+   }
+  },
+  "tr": {
+   "t": "Efsane mi, gerçek mi?",
+   "lead": "Kısa bir test. Tahmin edebilirsiniz. Hiçbir şey kaydedilmez.",
+   "m": "Efsane",
+   "f": "Gerçek",
+   "nr": "Soru {n} / {m}",
+   "ja": [
+    "Doğru!",
+    "Aynen öyle.",
+    "Güzel bildiniz."
+   ],
+   "nein": [
+    "Çoğu kişi öyle düşünür.",
+    "Az kaldı.",
+    "Neredeyse. Buna çok kişi inanır."
+   ],
+   "am": "Bu bir efsane.",
+   "af": "Bu bir gerçek.",
+   "mehr": "Daha fazlası: {b}",
+   "ueb": "Hemen deneyin",
+   "weiter": "Devam",
+   "erg": "{m} sorudan {n} doğru",
+   "e3": "Harika! Broşürleri neredeyse siz yazabilirsiniz.",
+   "e2": "İyi iş. Birkaç efsane iyi saklanmış.",
+   "e1": "Daha iyi ya: Şimdi öncekinden fazlasını biliyorsunuz.",
+   "noch": "Yeni tur",
+   "quelle": "Kaynak",
+   "q": {
+    "schlaf8": [
+     "Her insanın sekiz saat uykuya ihtiyacı vardır.",
+     "Yetişkinler için 7–9 saat iyi bir ölçüdür, 65 yaşından sonra 7–8. Ne kadarının iyi geldiği kişiden kişiye değişir."
+    ],
+    "kaffee": [
+     "Öğleden sonra içilen kahve gece uykusunu bozabilir.",
+     "Vücut kafeini yavaş atar. Gece yatağa girdiğinizde bir kısmı çoğu zaman hâlâ vücuttadır. Öğleden sonra içmemek daha iyi."
+    ],
+    "loesung": [
+     "Yeterince uzun süre kara kara düşünen çözümü bulur.",
+     "Kara kara düşünmek kısır döngüde döner. Araştırmalarda keyifsiz kişiler bundan sonra, başka bir şeyle oyalandıktan sonrakine göre daha kötü çözümler buldu."
+    ],
+    "elefant": [
+     "Düşünceler kolayca uzaklaştırılabilir.",
+     "Lütfen şimdi pembe bir fil düşünmeyin. İşte böyle. Uzaklaştırılan düşünceler çoğu zaman daha güçlü geri gelir."
+    ],
+    "grzeit": [
+     "Endişeleri belirli bir saate ertelemek yardımcı olabilir.",
+     "Tuhaf geliyor ama biraz işe yarıyor: 999 kişiyle yapılan 7 araştırmada endişelenme süresi biraz kısaldı."
+    ],
+    "panik": [
+     "Panik atak tehlikelidir.",
+     "Tehdit gibi hissedilir ama vücudun yanlış alarmıdır ve kendiliğinden geçer. Ancak: 5 dakikadan uzun süren şiddetli göğüs ağrısında her zaman 112’yi arayın."
+    ],
+    "meiden": [
+     "Korktuğu şeyden hep kaçanın korkusu zamanla büyür.",
+     "Kaçmak sadece kısa süre işe yarar. Böylece başarabileceğinizi hiç göremezsiniz. Korkuya doğru küçük adımlar daha çok yardımcı olur."
+    ],
+    "wut": [
+     "Yastığa vurmak öfkeyi azaltır.",
+     "Mantıklı geliyor ama çoğunlukla doğru değil. 154 araştırmanın incelemesinde sakinleşmek işe yaradı: sakin nefes, gevşeme, ara vermek."
+    ],
+    "wandern": [
+     "Zamanın neredeyse yarısında aklımız başka yerdedir.",
+     "2250 kişiyle yapılan bir telefon araştırmasında, uyanık geçen sürenin yüzde 47’siydi. Dalmak normaldir. Testte bile."
+    ],
+    "leer": [
+     "Meditasyonda zihin boş olmalıdır.",
+     "Düşünceler de buna dahildir. Çalışılan şey, daldığını fark etmek ve nazikçe geri dönmektir."
+    ],
+    "beides": [
+     "İnsan aynı anda hem mutlu hem üzgün olabilir.",
+     "Örneğin bir vedada ya da taşınırken. Aynı anda iki duygu çok normaldir."
+    ],
+    "name": [
+     "Bir duyguyu adlandırmak sakinleştirebilir.",
+     "“Bu öfke.” Sadece bu bile duyguyu biraz hafifletebilir. Beyindeki alarm merkezi o zaman daha zayıf tepki verir."
+    ],
+    "stress": [
+     "Stres her zaman kötüdür.",
+     "Kısa stres uyanık tutar ve güç verir. Uzun sürerse ve molalar eksikse zarar verebilir."
+    ],
+    "atem": [
+     "Nefes egzersizleri stresi azaltabilir.",
+     "785 kişiyle yapılan 12 araştırmada stres biraz azaldı. Mucize ilaç değil ama hep yanınızda."
+    ],
+    "lust": [
+     "Depresyonda istek geri gelene kadar beklemek gerekir.",
+     "Çoğu zaman tam tersidir: önce küçük bir şey yapın, sonra istek yavaş yavaş artabilir. Bu tedavi iyi araştırılmıştır."
+    ],
+    "tage21": [
+     "Yeni bir alışkanlık tam 21 gün sürer.",
+     "Bir araştırmada genellikle 66 gün kadardı, bazılarında 18, bazılarında 200’den fazla. Bir gün ara vermek sorun değil."
+    ],
+    "nein": [
+     "“Hayır” demek başkalarını çoğunlukla sandığımızdan daha az rahatsız eder.",
+     "Birçok kişi, reddederse karşısındakini kırmaktan korkar. Birkaç deneyde karşıdaki kişi beklenenden daha az hayal kırıklığı yaşadı."
+    ],
+    "trauma": [
+     "Kötü bir şey yaşayan herkeste TSSB gelişir.",
+     "Çoğu insan zamanla toparlanır. Şiddetten sonra risk daha yüksektir. Şikâyetler bir aydan uzun sürerse yardım almaya değer."
+    ]
+   }
+  },
+  "ar": {
+   "t": "خرافة أم حقيقة؟",
+   "lead": "اختبار قصير. التخمين مسموح. لا يتم حفظ أي شيء.",
+   "m": "خرافة",
+   "f": "حقيقة",
+   "nr": "السؤال {n} من {m}",
+   "ja": [
+    "صحيح!",
+    "بالضبط.",
+    "أحسنتم."
+   ],
+   "nein": [
+    "كثيرون يظنّون ذلك.",
+    "قريب، لكن لا.",
+    "تقريبًا. كثيرون يصدّقون ذلك."
+   ],
+   "am": "هذه خرافة.",
+   "af": "هذه حقيقة.",
+   "mehr": "المزيد: {b}",
+   "ueb": "جرّبوا الآن",
+   "weiter": "التالي",
+   "erg": "الإجابات الصحيحة: {n} من {m}",
+   "e3": "رائع! يمكنكم تقريبًا كتابة الأوراق بأنفسكم.",
+   "e2": "أحسنتم. بعض الخرافات اختبأت جيدًا.",
+   "e1": "هذا أفضل: الآن تعرفون أكثر من قبل.",
+   "noch": "جولة جديدة",
+   "quelle": "المصدر",
+   "q": {
+    "schlaf8": [
+     "كل إنسان يحتاج إلى ثماني ساعات من النوم.",
+     "للبالغين تُعدّ 7 إلى 9 ساعات مقياسًا جيدًا، وابتداءً من 65 عامًا 7 إلى 8. والحاجة تختلف من شخص إلى آخر."
+    ],
+    "kaffee": [
+     "القهوة بعد الظهر قد تزعج النوم ليلًا.",
+     "يتخلّص الجسم من الكافيين ببطء. وعند النوم يبقى جزء منه غالبًا في الجسم. الأفضل التوقّف عنه ابتداءً من الظهر."
+    ],
+    "loesung": [
+     "من يُفرط في التفكير مدّة كافية يجد الحلّ.",
+     "التفكير المفرط يدور في حلقة. في الدراسات وجد أشخاص مزاجهم منخفض بعده حلولًا أسوأ ممّا وجدوه بعد الانشغال بشيء آخر."
+    ],
+    "elefant": [
+     "يمكن إبعاد الأفكار بكل بساطة.",
+     "من فضلكم لا تفكّروا الآن في فيل وردي. أرأيتم؟ الأفكار التي ندفعها بعيدًا تعود غالبًا بقوّة أكبر."
+    ],
+    "grzeit": [
+     "تأجيل القلق إلى ساعة محدّدة قد يساعد.",
+     "يبدو غريبًا، لكنه يساعد قليلًا: في 7 دراسات شملت 999 شخصًا صارت مدّة القلق أقصر بعض الشيء."
+    ],
+    "panik": [
+     "نوبة الهلع خطيرة.",
+     "تبدو مخيفة، لكنها إنذار خاطئ من الجسم وتزول من تلقاء نفسها. لكن: عند ألم شديد في الصدر لأكثر من 5 دقائق اتصلوا دائمًا بالرقم 112."
+    ],
+    "meiden": [
+     "من يتجنّب دائمًا ما يخافه يكبر خوفه مع الوقت.",
+     "التجنّب يساعد لوقت قصير فقط. وهكذا لا نرى أبدًا أننا كنّا سننجح. الخطوات الصغيرة نحو الخوف تساعد أكثر."
+    ],
+    "wut": [
+     "ضرب الوسادة يخفّف الغضب.",
+     "يبدو منطقيًا، لكنه غالبًا غير صحيح. في مراجعة لـ 154 دراسة ساعدت التهدئة: تنفّس هادئ، استرخاء، استراحة."
+    ],
+    "wandern": [
+     "نصف الوقت تقريبًا تكون أفكارنا في مكان آخر.",
+     "في دراسة عبر الهاتف شملت 2250 شخصًا كانت النسبة 47 بالمئة من وقت اليقظة. الشرود طبيعي. حتى أثناء هذا الاختبار."
+    ],
+    "leer": [
+     "في التأمّل يجب أن يكون الرأس فارغًا.",
+     "الأفكار جزء من التمرين. ما نتدرّب عليه هو أن نلاحظ الشرود ونعود بلطف."
+    ],
+    "beides": [
+     "يمكن أن نشعر بالفرح والحزن في الوقت نفسه.",
+     "مثلًا عند الوداع أو الانتقال إلى بيت جديد. شعوران في آنٍ واحد أمر طبيعي جدًا."
+    ],
+    "name": [
+     "تسمية الشعور قد تهدّئه.",
+     "«هذا غضب.» هذا وحده قد يخفّف الشعور قليلًا. عندها تكون ردّة فعل مركز الإنذار في الدماغ أضعف."
+    ],
+    "stress": [
+     "التوتر سيّئ دائمًا.",
+     "التوتر القصير ينشّط ويمنح القوّة. وقد يضرّ عندما يطول وتغيب الاستراحات."
+    ],
+    "atem": [
+     "تمارين التنفّس قد تخفّف التوتر.",
+     "في 12 دراسة شملت 785 شخصًا انخفض التوتر قليلًا. ليست علاجًا سحريًا، لكنها معكم دائمًا."
+    ],
+    "lust": [
+     "في الاكتئاب يجب الانتظار حتى تعود الرغبة.",
+     "غالبًا يكون العكس: نفعل أولًا شيئًا صغيرًا، ثم قد تنمو الرغبة ببطء. هذا العلاج مدروس جيدًا."
+    ],
+    "tage21": [
+     "العادة الجديدة تحتاج إلى 21 يومًا بالضبط.",
+     "في إحدى الدراسات احتاج الأمر غالبًا إلى نحو 66 يومًا، وعند البعض 18، وعند آخرين أكثر من 200. الانقطاع ليوم واحد ليس مشكلة."
+    ],
+    "nein": [
+     "كلمة «لا» تزعج الآخرين عادةً أقلّ ممّا نظن.",
+     "كثيرون يخافون أن يجرحوا الآخرين بالرفض. في عدّة تجارب كانت خيبة أمل الشخص الآخر أقلّ من المتوقّع."
+    ],
+    "trauma": [
+     "من يعش شيئًا فظيعًا يُصَب دائمًا باضطراب ما بعد الصدمة.",
+     "معظم الناس يتعافون مع الوقت. بعد العنف يكون الخطر أكبر. إذا استمرّت الأعراض أكثر من شهر فمن المفيد طلب المساعدة."
+    ]
+   }
+  },
+  "ro": {
+   "t": "Mit sau adevăr?",
+   "lead": "Un scurt quiz. Puteți ghici. Nu se salvează nimic.",
+   "m": "Mit",
+   "f": "Adevăr",
+   "nr": "Întrebarea {n} din {m}",
+   "ja": [
+    "Corect!",
+    "Exact.",
+    "Foarte bine."
+   ],
+   "nein": [
+    "Mulți cred asta.",
+    "Aproape.",
+    "Pe aproape. Mulți cred asta."
+   ],
+   "am": "Este un mit.",
+   "af": "Este adevărat.",
+   "mehr": "Mai mult: {b}",
+   "ueb": "Încercați acum",
+   "weiter": "Mai departe",
+   "erg": "{n} din {m} corecte",
+   "e3": "Excelent! Aproape că ați putea scrie dumneavoastră fișele.",
+   "e2": "Bine lucrat. Câteva mituri s-au ascuns bine.",
+   "e1": "Cu atât mai bine: acum știți mai mult decât înainte.",
+   "noch": "Rundă nouă",
+   "quelle": "Sursa",
+   "q": {
+    "schlaf8": [
+     "Fiecare om are nevoie de opt ore de somn.",
+     "Pentru adulți, 7 până la 9 ore este un reper bun, de la 65 de ani 7 până la 8. Nevoia diferă de la om la om."
+    ],
+    "kaffee": [
+     "Cafeaua de după-amiază poate tulbura somnul de noapte.",
+     "Corpul elimină încet cofeina. Seara, în pat, o parte este adesea încă prezentă. Mai bine fără cafea începând de la prânz."
+    ],
+    "loesung": [
+     "Cine rumegă destul de mult gândurile găsește soluția.",
+     "Ruminația se învârte în cerc. În studii, oamenii cu dispoziție scăzută au găsit după aceea soluții mai slabe decât după o distragere."
+    ],
+    "elefant": [
+     "Gândurile pot fi pur și simplu alungate.",
+     "Vă rugăm să nu vă gândiți acum la un elefant roz. Vedeți? Gândurile alungate se întorc adesea și mai puternic."
+    ],
+    "grzeit": [
+     "Amânarea grijilor pentru o oră fixă poate ajuta.",
+     "Sună ciudat, dar ajută puțin: în 7 studii cu 999 de persoane, grijile au durat ceva mai puțin."
+    ],
+    "panik": [
+     "Un atac de panică este periculos.",
+     "Se simte amenințător, dar este o alarmă falsă a corpului și trece de la sine. Totuși: la dureri puternice în piept de peste 5 minute, sunați întotdeauna la 112."
+    ],
+    "meiden": [
+     "Cine evită mereu ce îl sperie se teme tot mai mult cu timpul.",
+     "Evitarea ajută doar pentru scurt timp. Așa nu vedeți niciodată că ați fi reușit. Pașii mici spre teamă ajută mai mult."
+    ],
+    "wut": [
+     "Dacă loviți o pernă, furia scade.",
+     "Sună logic, dar de cele mai multe ori nu este adevărat. Într-o analiză a 154 de studii a ajutat liniștirea: respirație calmă, relaxare, pauză."
+    ],
+    "wandern": [
+     "Aproape jumătate din timp suntem cu gândurile în altă parte.",
+     "Într-un studiu pe telefon cu 2250 de persoane a fost 47 la sută din timpul de veghe. Este normal să ne fugă gândul. Chiar și la un quiz."
+    ],
+    "leer": [
+     "Când meditați, mintea trebuie să fie goală.",
+     "Gândurile fac parte din exercițiu. Se exersează să observați că au plecat și să reveniți cu blândețe."
+    ],
+    "beides": [
+     "Putem fi veseli și triști în același timp.",
+     "De exemplu la o despărțire sau la o mutare. Două emoții deodată sunt ceva normal."
+    ],
+    "name": [
+     "Numirea unei emoții poate liniști.",
+     "„Aceasta este furie.” Doar atât poate face emoția puțin mai slabă. Centrul de alarmă din creier reacționează atunci mai puțin."
+    ],
+    "stress": [
+     "Stresul este întotdeauna rău.",
+     "Stresul scurt ne trezește și ne dă putere. Poate dăuna când durează mult și lipsesc pauzele."
+    ],
+    "atem": [
+     "Exercițiile de respirație pot reduce stresul.",
+     "În 12 studii cu 785 de persoane, stresul a scăzut puțin. Nu este un remediu-minune, dar îl aveți mereu la dumneavoastră."
+    ],
+    "lust": [
+     "În depresie trebuie să așteptați până revine cheful.",
+     "Adesea este invers: întâi faceți ceva mic, apoi cheful poate crește încet. Acest tratament este bine studiat."
+    ],
+    "tage21": [
+     "Un obicei nou are nevoie de exact 21 de zile.",
+     "Într-un studiu a durat de obicei în jur de 66 de zile, la unii 18, la alții peste 200. O zi de pauză nu este o problemă."
+    ],
+    "nein": [
+     "Un „nu” îi deranjează pe ceilalți de obicei mai puțin decât credem.",
+     "Mulți se tem că rănesc pe cineva dacă refuză. În mai multe experimente, cealaltă persoană a fost mai puțin dezamăgită decât era de așteptat."
+    ],
+    "trauma": [
+     "Cine trece prin ceva cumplit face întotdeauna PTSD.",
+     "Cei mai mulți oameni își revin cu timpul. După violență, riscul este mai mare. Dacă simptomele durează peste o lună, merită să cereți ajutor."
+    ]
+   }
+  },
+  "ru": {
+   "t": "Миф или факт?",
+   "lead": "Короткий тест. Угадывать можно. Ничего не сохраняется.",
+   "m": "Миф",
+   "f": "Факт",
+   "nr": "Вопрос {n} из {m}",
+   "ja": [
+    "Верно!",
+    "Именно так.",
+    "Отлично."
+   ],
+   "nein": [
+    "Многие так думают.",
+    "Близко, но нет.",
+    "Почти. Многие в это верят."
+   ],
+   "am": "Это миф.",
+   "af": "Это факт.",
+   "mehr": "Подробнее: {b}",
+   "ueb": "Попробовать сейчас",
+   "weiter": "Дальше",
+   "erg": "Верно: {n} из {m}",
+   "e3": "Здорово! Вы почти могли бы сами писать эти листки.",
+   "e2": "Хорошо. Некоторые мифы ловко спрятались.",
+   "e1": "Тем лучше: теперь вы знаете больше, чем раньше.",
+   "noch": "Новый раунд",
+   "quelle": "Источник",
+   "q": {
+    "schlaf8": [
+     "Каждому человеку нужно восемь часов сна.",
+     "Для взрослых хороший ориентир – от 7 до 9 часов, с 65 лет – от 7 до 8. Потребность у всех разная."
+    ],
+    "kaffee": [
+     "Кофе после обеда может помешать сну ночью.",
+     "Организм медленно выводит кофеин. Вечером в постели часть его часто ещё остаётся. Лучше отказаться от него с полудня."
+    ],
+    "loesung": [
+     "Кто достаточно долго прокручивает мысли, найдёт решение.",
+     "Прокручивание ходит по кругу. В исследованиях люди в подавленном настроении находили после него худшие решения, чем после отвлечения."
+    ],
+    "elefant": [
+     "Мысли можно просто прогнать.",
+     "Пожалуйста, не думайте сейчас о розовом слоне. Вот видите. Мысли, которые мы прогоняем, часто возвращаются ещё настойчивее."
+    ],
+    "grzeit": [
+     "Отложить беспокойство на определённый час – это может помочь.",
+     "Звучит странно, но немного помогает: в 7 исследованиях с участием 999 человек беспокойство длилось чуть меньше."
+    ],
+    "panik": [
+     "Паническая атака опасна.",
+     "Она кажется угрожающей, но это ложная тревога тела, и она проходит сама. Но: при сильной боли в груди дольше 5 минут всегда звоните 112."
+    ],
+    "meiden": [
+     "Кто всегда избегает того, чего боится, со временем боится сильнее.",
+     "Избегание помогает лишь ненадолго. Так мы не видим, что справились бы. Маленькие шаги навстречу страху помогают больше."
+    ],
+    "wut": [
+     "Если бить подушку, злость уходит.",
+     "Звучит логично, но обычно это не так. В обзоре 154 исследований помогало успокоение: спокойное дыхание, расслабление, пауза."
+    ],
+    "wandern": [
+     "Почти половину времени наши мысли где-то в другом месте.",
+     "В исследовании через телефон с участием 2250 человек это было 47 процентов времени бодрствования. Отвлекаться нормально. Даже во время теста."
+    ],
+    "leer": [
+     "При медитации голова должна быть пустой.",
+     "Мысли – часть упражнения. Мы учимся замечать, что отвлеклись, и доброжелательно возвращаться."
+    ],
+    "beides": [
+     "Можно одновременно радоваться и грустить.",
+     "Например, при прощании или переезде. Два чувства сразу – это совершенно нормально."
+    ],
+    "name": [
+     "Назвать чувство словом – это может успокоить.",
+     "«Это злость». Уже это может немного ослабить чувство. Центр тревоги в мозге тогда реагирует слабее."
+    ],
+    "stress": [
+     "Стресс – это всегда плохо.",
+     "Короткий стресс бодрит и даёт силы. Вредить он может, когда длится долго и не хватает пауз."
+    ],
+    "atem": [
+     "Дыхательные упражнения могут снизить стресс.",
+     "В 12 исследованиях с участием 785 человек стресс немного снизился. Это не чудо-средство, зато всегда с вами."
+    ],
+    "lust": [
+     "При депрессии нужно ждать, пока вернётся желание.",
+     "Часто всё наоборот: сначала сделать что-то маленькое, а потом желание может понемногу расти. Этот метод лечения хорошо изучен."
+    ],
+    "tage21": [
+     "Новая привычка формируется ровно за 21 день.",
+     "В одном исследовании это обычно занимало около 66 дней, у некоторых 18, у других больше 200. Один пропущенный день – не проблема."
+    ],
+    "nein": [
+     "Наше «нет» обычно задевает других меньше, чем мы думаем.",
+     "Многие боятся обидеть отказом. В нескольких экспериментах другой человек был разочарован меньше, чем ожидалось."
+    ],
+    "trauma": [
+     "Кто пережил что-то ужасное, всегда заболевает ПТСР.",
+     "Большинство людей со временем восстанавливаются. После насилия риск выше. Если жалобы длятся дольше месяца, стоит обратиться за помощью."
+    ]
+   }
+  },
+  "uk": {
+   "t": "Міф чи факт?",
+   "lead": "Короткий тест. Вгадувати можна. Нічого не зберігається.",
+   "m": "Міф",
+   "f": "Факт",
+   "nr": "Питання {n} з {m}",
+   "ja": [
+    "Правильно!",
+    "Саме так.",
+    "Чудово."
+   ],
+   "nein": [
+    "Багато хто так думає.",
+    "Близько, але ні.",
+    "Майже. Багато хто в це вірить."
+   ],
+   "am": "Це міф.",
+   "af": "Це факт.",
+   "mehr": "Докладніше: {b}",
+   "ueb": "Спробувати зараз",
+   "weiter": "Далі",
+   "erg": "Правильно: {n} з {m}",
+   "e3": "Чудово! Ви майже могли б самі писати ці листки.",
+   "e2": "Добре. Деякі міфи вправно сховалися.",
+   "e1": "Тим краще: тепер ви знаєте більше, ніж раніше.",
+   "noch": "Новий раунд",
+   "quelle": "Джерело",
+   "q": {
+    "schlaf8": [
+     "Кожній людині потрібно вісім годин сну.",
+     "Для дорослих добрий орієнтир – від 7 до 9 годин, з 65 років – від 7 до 8. Потреба в усіх різна."
+    ],
+    "kaffee": [
+     "Кава після обіду може завадити сну вночі.",
+     "Організм повільно виводить кофеїн. Увечері в ліжку частина його часто ще залишається. Краще відмовитися від нього з полудня."
+    ],
+    "loesung": [
+     "Хто достатньо довго прокручує думки, знайде рішення.",
+     "Прокручування ходить по колу. У дослідженнях люди в пригніченому настрої знаходили після нього гірші рішення, ніж після відволікання."
+    ],
+    "elefant": [
+     "Думки можна просто прогнати.",
+     "Будь ласка, не думайте зараз про рожевого слона. Ось бачите. Думки, які ми проганяємо, часто повертаються ще настирливіше."
+    ],
+    "grzeit": [
+     "Відкласти хвилювання на певну годину – це може допомогти.",
+     "Звучить дивно, але трохи допомагає: у 7 дослідженнях за участю 999 людей хвилювання тривало трохи менше."
+    ],
+    "panik": [
+     "Панічна атака небезпечна.",
+     "Вона здається загрозливою, але це хибна тривога тіла, і вона минає сама. Але: якщо сильний біль у грудях триває понад 5 хвилин, завжди телефонуйте 112."
+    ],
+    "meiden": [
+     "Хто завжди уникає того, чого боїться, з часом боїться сильніше.",
+     "Уникання допомагає лише ненадовго. Так ми не бачимо, що впоралися б. Маленькі кроки назустріч страху допомагають більше."
+    ],
+    "wut": [
+     "Якщо бити подушку, злість минає.",
+     "Звучить логічно, але зазвичай це не так. В огляді 154 досліджень допомагало заспокоєння: спокійне дихання, розслаблення, пауза."
+    ],
+    "wandern": [
+     "Майже половину часу наші думки десь в іншому місці.",
+     "У дослідженні через телефон за участю 2250 людей це було 47 відсотків часу неспання. Відволікатися нормально. Навіть під час тесту."
+    ],
+    "leer": [
+     "Під час медитації голова має бути порожньою.",
+     "Думки – частина вправи. Ми вчимося помічати, що відволіклися, і доброзичливо повертатися."
+    ],
+    "beides": [
+     "Можна одночасно радіти й сумувати.",
+     "Наприклад, під час прощання або переїзду. Два почуття водночас – це цілком нормально."
+    ],
+    "name": [
+     "Назвати почуття словом – це може заспокоїти.",
+     "«Це злість». Уже це може трохи послабити почуття. Центр тривоги в мозку тоді реагує слабше."
+    ],
+    "stress": [
+     "Стрес – це завжди погано.",
+     "Короткий стрес бадьорить і дає сили. Шкодити він може, коли триває довго й бракує пауз."
+    ],
+    "atem": [
+     "Дихальні вправи можуть знизити стрес.",
+     "У 12 дослідженнях за участю 785 людей стрес трохи знизився. Це не чудо-засіб, зате завжди з вами."
+    ],
+    "lust": [
+     "При депресії треба чекати, доки повернеться бажання.",
+     "Часто все навпаки: спершу зробити щось маленьке, а потім бажання може потроху зростати. Цей метод лікування добре вивчений."
+    ],
+    "tage21": [
+     "Нова звичка формується рівно за 21 день.",
+     "В одному дослідженні це зазвичай тривало близько 66 днів, у декого 18, в інших понад 200. Один пропущений день – не проблема."
+    ],
+    "nein": [
+     "Наше «ні» зазвичай зачіпає інших менше, ніж ми думаємо.",
+     "Багато хто боїться образити відмовою. У кількох експериментах інша людина була розчарована менше, ніж очікувалося."
+    ],
+    "trauma": [
+     "Хто пережив щось жахливе, завжди має ПТСР.",
+     "Більшість людей з часом відновлюються. Після насильства ризик вищий. Якщо скарги тривають понад місяць, варто звернутися по допомогу."
+    ]
+   }
+  }
+ }
+}
