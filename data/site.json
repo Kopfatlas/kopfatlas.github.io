@@ -111,7 +111,14 @@
    "h_med": "Ärztlicher Bereitschaftsdienst, Tag und Nacht",
    "h_mehr": null,
    "stand": "Stand",
-   "fehler": "Fehler gefunden?"
+   "fehler": "Fehler gefunden?",
+   "txt": "Handy-Ansicht",
+   "txt_aus": "Diese Seite ist zum Ausfüllen. Drucken Sie sie aus oder schreiben Sie auf ein Blatt Papier.",
+   "txt_seite": "Seite ansehen",
+   "txt_bsp": "Beispiel",
+   "txt_wichtig": "Besonders wichtig",
+   "txt_inhalt": "Inhalt",
+   "txt_blatt": "Blatt ansehen"
   },
   "en": {
    "choose": "Choose your language",
@@ -166,7 +173,14 @@
    "h_med": "Medical on-call service, day and night, in German",
    "h_mehr": null,
    "stand": "Updated",
-   "fehler": "Found a mistake?"
+   "fehler": "Found a mistake?",
+   "txt": "Phone view",
+   "txt_aus": "This page is for filling in. Print it or write on a sheet of paper.",
+   "txt_seite": "View page",
+   "txt_bsp": "Example",
+   "txt_wichtig": "Especially important",
+   "txt_inhalt": "Contents",
+   "txt_blatt": "View the sheet"
   },
   "pl": {
    "choose": "Wybierz język",
@@ -221,7 +235,14 @@
    "h_med": "Dyżur lekarski, całą dobę, po niemiecku",
    "h_mehr": null,
    "stand": "Aktualizacja",
-   "fehler": "Znaleziono błąd?"
+   "fehler": "Znaleziono błąd?",
+   "txt": "Wersja na telefon",
+   "txt_aus": "Ta strona jest do wypełnienia. Wydrukuj ją albo pisz na kartce papieru.",
+   "txt_seite": "Zobacz stronę",
+   "txt_bsp": "Przykład",
+   "txt_wichtig": "Szczególnie ważne",
+   "txt_inhalt": "Spis treści",
+   "txt_blatt": "Zobacz kartę"
   },
   "es": {
    "choose": "Elige tu idioma",
@@ -276,7 +297,14 @@
    "h_med": "Servicio médico de guardia, día y noche, en alemán",
    "h_mehr": null,
    "stand": "Actualizado",
-   "fehler": "¿Ha encontrado un error?"
+   "fehler": "¿Ha encontrado un error?",
+   "txt": "Vista para móvil",
+   "txt_aus": "Esta página es para rellenar. Imprímala o escriba en una hoja de papel.",
+   "txt_seite": "Ver la página",
+   "txt_bsp": "Ejemplo",
+   "txt_wichtig": "Muy importante",
+   "txt_inhalt": "Contenido",
+   "txt_blatt": "Ver la hoja"
   },
   "tr": {
    "choose": "Dilinizi seçin",
@@ -335,7 +363,14 @@
     "MuTeS, Müslüman destek hattı, gece gündüz, istek üzerine Türkçe"
    ],
    "stand": "Güncelleme",
-   "fehler": "Hata mı buldunuz?"
+   "fehler": "Hata mı buldunuz?",
+   "txt": "Telefon görünümü",
+   "txt_aus": "Bu sayfa doldurmak içindir. Yazdırın ya da bir kâğıda yazın.",
+   "txt_seite": "Sayfayı gör",
+   "txt_bsp": "Örnek",
+   "txt_wichtig": "Özellikle önemli",
+   "txt_inhalt": "İçindekiler",
+   "txt_blatt": "Broşürü gör"
   },
   "ar": {
    "choose": "اختر لغتك",
@@ -394,7 +429,14 @@
     "MuTeS، خط الدعم الإسلامي، ليلًا ونهارًا، بالعربية عند الطلب"
    ],
    "stand": "آخر تحديث",
-   "fehler": "هل وجدت خطأ؟"
+   "fehler": "هل وجدت خطأ؟",
+   "txt": "عرض للهاتف",
+   "txt_aus": "هذه الصفحة للتعبئة. اطبعوها أو اكتبوا على ورقة.",
+   "txt_seite": "عرض الصفحة",
+   "txt_bsp": "مثال",
+   "txt_wichtig": "مهم جدًا",
+   "txt_inhalt": "المحتويات",
+   "txt_blatt": "عرض الورقة"
   },
   "ro": {
    "choose": "Alegeți limba",
@@ -449,7 +491,14 @@
    "h_med": "Serviciul medical de gardă, zi și noapte, în germană",
    "h_mehr": null,
    "stand": "Actualizat",
-   "fehler": "Ați găsit o greșeală?"
+   "fehler": "Ați găsit o greșeală?",
+   "txt": "Vizualizare pe telefon",
+   "txt_aus": "Această pagină este de completat. Tipăriți-o sau scrieți pe o foaie de hârtie.",
+   "txt_seite": "Vezi pagina",
+   "txt_bsp": "Exemplu",
+   "txt_wichtig": "Foarte important",
+   "txt_inhalt": "Cuprins",
+   "txt_blatt": "Vezi fișa"
   },
   "ru": {
    "choose": "Выберите язык",
@@ -508,7 +557,14 @@
     "«Доверие» (Doweria), круглосуточно, на русском"
    ],
    "stand": "Обновлено",
-   "fehler": "Нашли ошибку?"
+   "fehler": "Нашли ошибку?",
+   "txt": "Версия для телефона",
+   "txt_aus": "Эта страница для заполнения. Распечатайте её или пишите на листе бумаги.",
+   "txt_seite": "Открыть страницу",
+   "txt_bsp": "Пример",
+   "txt_wichtig": "Особенно важно",
+   "txt_inhalt": "Содержание",
+   "txt_blatt": "Открыть листок"
   },
   "uk": {
    "choose": "Оберіть мову",
@@ -567,7 +623,14 @@
     "«Довіра» (Doweria), цілодобово, російською"
    ],
    "stand": "Оновлено",
-   "fehler": "Знайшли помилку?"
+   "fehler": "Знайшли помилку?",
+   "txt": "Версія для телефону",
+   "txt_aus": "Ця сторінка для заповнення. Роздрукуйте її або пишіть на аркуші паперу.",
+   "txt_seite": "Переглянути сторінку",
+   "txt_bsp": "Приклад",
+   "txt_wichtig": "Особливо важливо",
+   "txt_inhalt": "Зміст",
+   "txt_blatt": "Переглянути листок"
   }
  },
  "sheets": [

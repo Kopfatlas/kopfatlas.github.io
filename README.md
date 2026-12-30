@@ -48,6 +48,11 @@ Drei Mitmach-Seiten in allen 9 Sprachen, Reihe oben auf der Startseite. Adressen
 - Direktlink auf eine Blattseite: `/<sprache>/<slug>/#seite-3` öffnet die große Ansicht auf Seite 3.
 - Bilder mit der gelben Figur: `quellen/gefuehlskurve/web_extras.py`.
 
+## Handy-Ansicht: Blatt als Text (Dez 2026)
+- Jedes Blatt hat eine Textfassung zum Runterscrollen: `/<sprache>/<slug>/text/`. Knopf „Handy-Ansicht“ auf der Blattseite und unten in der großen Ansicht.
+- Die Stücke `data/lesen/<slug>/<sprache>.html` werden **aus den Blättern erzeugt** (Repo `quellen`, `tools/lesen/`, README dort). Nie von Hand ändern. Nach jeder Textänderung an einem Blatt neu erzeugen.
+- Fehlt eine Datei, erscheint der Knopf in dieser Sprache nicht. Aussehen: `assets/lesen.css`, Knopftexte: `txt…` in `ui` (alle 9 Sprachen).
+
 ## Krisennummern, Stand, Rückmeldung (unten auf jeder Seite)
 
 - Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills und Grübeln (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).

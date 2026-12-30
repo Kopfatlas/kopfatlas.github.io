@@ -6,7 +6,7 @@ Aufruf:            python3 tools/build.py
 Erzeugt:           index.html, <sprache>/index.html, <sprache>/<slug>/index.html,
                    Seitenbilder seiten/<slug>/<sprache>-<n>.webp und QR-Codes qr/<sprache>/<slug>.svg/.png
 """
-import hashlib, html, json, os, shutil, subprocess, sys, tempfile
+import hashlib, html, json, os, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,7 +74,7 @@ def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kop
     l = L.get(lang, L["de"])
     ui = UI.get(lang, UI["de"])
     bar = "".join(f'<i style="background:{c}"></i>' for c in PALETTE)
-    ziel = lambda c: f"{up}{c}/" + (f"{blatt}/" if blatt else "")   # andere Sprache: gleiches Blatt
+    ziel = lambda c: f"{up}{c}/" + (f"{blatt}/" if blatt and not (blatt.endswith("/text") and not lesen_da(blatt[:-5], c)) else f"{blatt[:-5]}/" if blatt else "")   # andere Sprache: gleiches Blatt
     menue = "".join(f'<a href="{ziel(x["code"])}" lang="{x["code"]}" dir="{x["dir"]}"{" aria-current=page" if x["code"] == lang else ""}>{e(x["name"])}</a>' for x in LANGS)
     # Kleiner Hinweis neben dem Sprachknopf: app.js zeigt ihn nur, wenn das Gerät eine andere Sprache hat als die Seite
     tipp = "".join(f'<a class="tipp" lang="{x["code"]}" href="{ziel(x["code"])}" aria-label="{e(UI[x["code"]]["read_in"])}" hidden>{e(x["name"])}</a>' for x in LANGS if x["code"] != lang) if hinweis else ""
@@ -160,6 +160,7 @@ def build_lang(lang, start=False):
 QUELLEN = json.loads((ROOT / 'data' / 'quellen.json').read_text(encoding='utf-8')) if (ROOT / 'data' / 'quellen.json').exists() else {}
 
 
+HANDY = '<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M9.5 7h5M9.5 10.500h5M9.500 14h3"/>'
 KANTE = '<svg class="kante" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25V13C38 4 70 3 112 9c46 7 78 11 124 5 44-6 70-13 104-10 26 2 42 7 60 11v10z"/></svg>'
 ZIEHEN = ('<svg viewBox="0 0 48 48" stroke-width="2.6" aria-hidden="true"><g class="l"><circle cx="17" cy="31" r="5"/><path d="M11 37l-5 5M6 36v6h6"/></g>'
           '<g class="r"><circle cx="31" cy="17" r="5"/><path d="M37 11l5-5M36 6h6v6"/></g></svg>')
@@ -244,6 +245,40 @@ def seiten(slug, lang):
     return SEITEN.get(slug, {}).get(lang, {}).get("s", [])
 
 
+def lesen_da(slug, lang):
+    return (ROOT / "data/lesen" / slug / f"{lang}.html").exists() and has_pdf(slug, lang)
+
+
+def build_lesen(s, lang):
+    """Handy-Ansicht /<sprache>/<slug>/text/: ganzes Blatt als Text. Die Textstücke in data/lesen/ erzeugt quellen/tools/lesen/ aus den Blättern, nie von Hand ändern."""
+    ui, slug, up = UI[lang], s["slug"], "../../../"; title = s["title"][lang]
+    if not lesen_da(slug, lang):
+        return
+    t = (ROOT / "data/lesen" / slug / f"{lang}.html").read_text(encoding="utf-8"); S = {str(n): (b, h, v) for n, b, h, v in seiten(slug, lang)}
+    pdf = f"{up}pdf/{slug}/{lang}.pdf"
+
+    def bild(m):
+        n, x, y, w, h, B, H, p = m.groups(); x, y, w, h, B, H, p = (float(v) for v in (x, y, w, h, B, H, p))
+        return (f'<span class="bi" style="width:{p:g}%;aspect-ratio:{w:g}/{h:g}"><img src="{up}seiten/{slug}/{lang}-{n}.webp?v={S[n][2]}" alt="" loading=lazy width="{S[n][0]}" height="{S[n][1]}" '
+                f'style="width:{100 * B / w:.3f}%;left:{-100 * x / w:.3f}%;top:{-100 * y / h:.3f}%"></span>')
+    t = re.sub(r"@@BILD\|(\d+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)\|([\d.]+)@@", bild, t)
+    t = re.sub(r"@@SEITE\|(\d+)@@", lambda m: f'<small>{e(ui["page"].format(n=m[1], m=len(S)))}</small>' if len(S) > 1 else "", t)
+    t = re.sub(r"@@AUS\|(\d+)@@", lambda m: f'<div class="au"><p>{e(ui["txt_aus"])}</p><a class="pill" href="../#seite-{m[1]}">{svg(UI_ICONS["lupe"], 2)}{e(ui["txt_seite"])}</a><a class="pill" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}{e(ui["print"])}</a></div>', t)
+    t = t.replace("@@WICHTIG@@", e(ui["txt_wichtig"])).replace("@@BSP@@", e(ui["txt_bsp"]))
+    assert "@@" not in t, (slug, lang)
+    kap = re.findall(r'<section class="ls" id="s(\d+)">.*?<h2>(.*?)</h2>', t, re.S)
+    inhalt = f'<nav><b>{e(ui["txt_inhalt"])}</b><ol>' + "".join(f'<li><a href="#s{n}"><i>{n}</i>{re.sub("<[^>]+>", "", h)}</a></li>' for n, h in kap) + "</ol></nav>" if len(kap) > 1 else ""
+    quellen = (f'<details class="sources"><summary>{e(ui["sources"])}</summary><ol dir="ltr">' + "".join(f'<li>{e(r)}</li>' for r in QUELLEN[slug]) + "</ol></details>") if QUELLEN.get(slug) else ""
+    url = f"{BASE}/{lang}/{slug}/text/"
+    fuss = (f'<div class="act"><div class="wrap"><a class="b p" href="../">{svg(UI_ICONS["lupe"], 2.2)}{e(ui["txt_blatt"])}</a><a class="b ic" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}<span>{e(ui["print"])}</span></a>'
+            f'<button class="b ic" type="button" data-share="{url}" data-title="{e(title)} – {e(D["brand"])}" data-copied="{e(ui["copied"])}">{svg(UI_ICONS["share"], 2)}<span>{e(ui["share"])}</span></button></div></div>')
+    kb = f"{slug}-w-rtl" if lang == "ar" and (ROOT / "assets/bilder" / f"{slug}-w-rtl.webp").exists() else f"{slug}-w"
+    v = stempel("assets/lesen.css")
+    o = page(lang, f'{title} – {D["brand"]}', f'<div class="lt">{inhalt}{t}{quellen}<p class="note">{e(ui["note"])}</p></div>', 3, s["desc"][lang], bild=slug, pfad=f"{lang}/{slug}/text/",
+             kopf=kopfbild(kb, title, s["desc"][lang], ui["txt_blatt"], "../", up), fuss=fuss, blatt=f"{slug}/text", hinweis=True, stand=s["stand"])
+    write(f"{lang}/{slug}/text/index.html", o.replace("</head>", f'<link rel="stylesheet" href="{up}assets/lesen.css?v={v}">\n</head>', 1).replace("<body>", f'<body style="--c:{s["band"]}">', 1))
+
+
 def build_sheet(s, lang):
     ui = UI[lang]
     slug = s["slug"]
@@ -270,10 +305,11 @@ def build_sheet(s, lang):
                 f'<div class="v" tabindex="-1" role="dialog" aria-modal="true" aria-label="{e(title)}" hidden><img alt="" draggable="false">'
                 f'<div class="vo"><button class="vx" type="button" dir="auto">{svg(UI_ICONS["zu"], 2.2)}{e(ui["close"])}</button><span class="vz" dir="auto"></span></div>'
                 f'<div class="vu"><span>' + (f'<button class="vl" type="button" aria-label="{e(ui["next" if L[lang]["dir"] == "rtl" else "prev"])}">{svg(UI_ICONS["back"], 2.4)}</button><button class="vr" type="button" aria-label="{e(ui["prev" if L[lang]["dir"] == "rtl" else "next"])}">{svg(UI_ICONS["arrow"], 2.4)}</button>') +
-                f'</span><span><button class="vm" type="button" aria-label="{e(ui["smaller"])}">{svg(UI_ICONS["minus"], 2.4)}</button><button class="vp" type="button" aria-label="{e(ui["bigger"])}">{svg(UI_ICONS["plus"], 2.4)}</button></span></div>'
+                f'</span>' + (f'<a class="vt" href="text/" dir="auto">{svg(HANDY, 2)}{e(ui["txt"])}</a>' if lesen_da(slug, lang) else "") + f'<span><button class="vm" type="button" aria-label="{e(ui["smaller"])}">{svg(UI_ICONS["minus"], 2.4)}</button><button class="vp" type="button" aria-label="{e(ui["bigger"])}">{svg(UI_ICONS["plus"], 2.4)}</button></span></div>'
                 f'<div class="hi" dir="auto"><div class="fi">{ZIEHEN}{e(ui["pinch"])}</div><div class="ma">{MAUS}{e(ui["wheel"])}</div></div></div>')
         d = " ".join(f'data-{k}="{e(ui["off_" + k])}"' for k in ("save", "busy", "done", "ok", "removed", "fail"))
-        speichern = f'<div class="reihe"><a class="pill sv" href="{pdf}" download="{e(fname)}">{svg(UI_ICONS["download"], 2)}{e(ui["save"])}</a><div class="off" data-slug="{slug}" {d} hidden><button class="pill offs" type="button">{svg(UI_ICONS["off"], 2)}{svg(UI_ICONS["ok"], 2.6)}<span></span></button><button class="offw" type="button" hidden>{e(ui["off_remove"])}</button></div></div>'
+        text = f'<a class="pill txt" href="text/" data-css="../../assets/lesen.css?v={stempel("assets/lesen.css")}">{svg(HANDY, 2)}{e(ui["txt"])}</a>' if lesen_da(slug, lang) else ""
+        speichern = f'<div class="reihe">{text}<a class="pill sv" href="{pdf}" download="{e(fname)}">{svg(UI_ICONS["download"], 2)}{e(ui["save"])}</a><div class="off" data-slug="{slug}" {d} hidden><button class="pill offs" type="button">{svg(UI_ICONS["off"], 2)}{svg(UI_ICONS["ok"], 2.6)}<span></span></button><button class="offw" type="button" hidden>{e(ui["off_remove"])}</button></div></div>'
     else:
         kopf += f'<div class="empty">{e(ui["soon"])}</div>'
         fuss = speichern = ""
@@ -482,7 +518,7 @@ def main():
         build_lang(l["code"])
         build_ueben(l["code"]); build_quiz(l["code"]); build_wegweiser(l["code"])
         for s in SHEETS:
-            build_sheet(s, l["code"])
+            build_sheet(s, l["code"]); build_lesen(s, l["code"])
     build_pro()
     build_offline()
     for slug in ("impressum", "datenschutz"):

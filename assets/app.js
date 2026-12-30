@@ -90,14 +90,16 @@ window.KK = (function () {
   }
   function ablegen(name) {
     var lang = document.documentElement.lang, blatt = qa('.car img').map(function (i) { return abs(i.getAttribute('src')); }).concat([abs(q('.ban>img').getAttribute('src')), abs(q('.car a').getAttribute('href'))]);
-    var huelle = [q('link[rel=stylesheet]').href, q('link[rel=icon]').href, ROOT + 'assets/bilder/kopf-atlas.webp']
+    var tl = q('a.txt'), text = tl ? [abs(tl.getAttribute('href'))] : [];   // Handy-Ansicht gehört dazu
+    var huelle = [q('link[rel=stylesheet]').href, q('link[rel=icon]').href, ROOT + 'assets/bilder/kopf-atlas.webp'].concat(tl ? [abs(tl.getAttribute('data-css'))] : [])
       .concat(qa('script[src]').map(function (x) { return x.src; }), qa('.mehr img').map(function (i) { return abs(i.getAttribute('src')); }), [ROOT + 'assets/bilder/' + q('.off').getAttribute('data-slug') + '-k.webp'],
         performance.getEntriesByType('resource').map(function (r) { return r.name; }).filter(function (u) { return /\/fonts\/[^/]+\.woff2$/.test(u); }));
     huelle = huelle.filter(function (u, i) { return u.indexOf(location.origin) === 0 && huelle.indexOf(u) === i; });
     return Promise.all([caches.open(name), caches.open('kk-huelle')]).then(function (C) {
       return Promise.all([fuelle(C[0], blatt), fuelle(C[1], huelle), fuelle(C[1], [ROOT + lang + '/', ROOT + 'offline/'], true)])
+        .then(function () { return fuelle(C[0], text, true); })
         .then(function () { return fuelle(C[0], [abs('./')], true); })   // die Seite selbst zuletzt: sie gilt als Zeichen „vollständig“
-        .then(function () { return C[0].keys(); }).then(function (K) { return Promise.all(K.map(function (k) { if (blatt.indexOf(k.url) < 0 && k.url !== abs('./')) return C[0].delete(k); })); });
+        .then(function () { return C[0].keys(); }).then(function (K) { return Promise.all(K.map(function (k) { if (blatt.concat(text).indexOf(k.url) < 0 && k.url !== abs('./')) return C[0].delete(k); })); });
     });
   }
   function offline() {
