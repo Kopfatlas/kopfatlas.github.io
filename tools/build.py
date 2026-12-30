@@ -64,6 +64,10 @@ def has_pdf(slug, lang):
 VERSION = hashlib.sha1((ROOT / 'assets/style.css').read_bytes() + (ROOT / 'assets/app.js').read_bytes()).hexdigest()[:8]
 
 
+# Besucherzähler: GoatCounter-Code aus data/site.json ("zaehler"). Leer = aus, dann wird nichts gesendet.
+ZAEHLER = f' data-zaehler="{e(D["zaehler"])}"' if D.get("zaehler") else ""
+
+
 def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kopf="", fuss="", blatt="", hinweis=False, stand=""):
     """depth = Anzahl Ordnerebenen unter der Wurzel (für relative Pfade). kopf = Vollbreite über dem Inhalt, fuss = Leiste ganz unten."""
     up = "../" * depth
@@ -77,7 +81,7 @@ def page(lang, title, body, depth, desc="", extra="", bild="karte", pfad="", kop
     lang_link = f'<div class="spr">{tipp}<details><summary class="pill" aria-label="{e(ui["other_lang"])}">{svg(UI_ICONS["globe"])}<span>{e(l["name"])}</span></summary><nav>{menue}</nav></details></div>'
     d = e(desc or ui["intro"])
     return f"""<!doctype html>
-<html lang="{lang}" dir="{l['dir']}">
+<html lang="{lang}" dir="{l['dir']}"{ZAEHLER}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -405,7 +409,13 @@ def main():
     for slug in ("impressum", "datenschutz"):
         src = ROOT / "data" / f"{slug}.html"
         if src.exists():
-            legal_page(slug, "Impressum" if slug == "impressum" else "Datenschutz", src.read_text(encoding="utf-8"))
+            t = src.read_text(encoding="utf-8")
+            if slug == "datenschutz" and ZAEHLER:   # Text passend zum eingeschalteten Zähler
+                alt = "Schriften und alle Dateien werden direkt von dieser Website geladen, es werden keine Inhalte von Drittanbietern eingebunden."
+                assert alt in t and "ohne Tracking" in t
+                t = t.replace(alt, "Schriften und alle Dateien werden direkt von dieser Website geladen. Einzige Ausnahme ist die Zählung der Besuche (siehe unten).").replace("ohne Tracking", "ohne Nutzerprofile")
+                t = t.replace("<h2>Teilen-Funktion</h2>", (ROOT / "data/datenschutz_zaehler.html").read_text(encoding="utf-8") + "<h2>Teilen-Funktion</h2>")
+            legal_page(slug, "Impressum" if slug == "impressum" else "Datenschutz", t)
     qrcodes()
     n = sum(has_pdf(s["slug"], l["code"]) for s in SHEETS for l in LANGS)
     print(f"Fertig: {len(SHEETS)} Blätter × {len(LANGS)} Sprachen, {n} PDFs vorhanden.")

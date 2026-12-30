@@ -119,7 +119,17 @@ window.KK = (function () {
       return caches.delete('kk-huelle').then(function () { return navigator.serviceWorker.getRegistration(ROOT); }).then(function (r) { return r && r.unregister(); }); });
   }
 
+  // ---- Besuche zählen (nur wenn in data/site.json "zaehler" steht): ein Aufruf pro Besuch.
+  // Gesendet wird immer nur "/besuch", nie welches Blatt, welche Sprache oder woher jemand kommt. Nichts wird auf dem Gerät gespeichert.
+  function zaehlen() {
+    var z = document.documentElement.getAttribute('data-zaehler');
+    if (!z || location.hostname !== 'kopfatlas.github.io' || navigator.webdriver || document.referrer.indexOf(location.origin) === 0) return;
+    var nav = performance.getEntriesByType('navigation')[0]; if (nav && nav.type !== 'navigate') return;   // Neuladen und Zurück zählen nicht
+    var i = new Image(); i.referrerPolicy = 'no-referrer'; i.src = 'https://' + z + '.goatcounter.com/count?p=%2Fbesuch&t=Besuch&rnd=' + Math.random().toString(36).slice(2, 8);
+  }
+
   function start() {
+    zaehlen();
     var pref = (navigator.languages || [navigator.language || '']).map(function (l) { return (l || '').slice(0, 2).toLowerCase(); });
     rtl = document.documentElement.dir === 'rtl';
     // Kleiner Hinweis neben dem Sprachknopf, wenn das Gerät eine andere Sprache hat als die Seite

@@ -36,3 +36,9 @@ Schriften: Bricolage Grotesque, Atkinson Hyperlegible (SIL OFL 1.1, lokal in `as
 - Texte und Nummern: `data/site.json` (`h_*`) und `hilfe()` in `tools/build.py`. Zuletzt bei den Anbietern geprüft: 23.12.2026. **Mindestens alle 6 Monate prüfen**, auch die Nummern auf den Blättern Skills und Grübeln (die Helpline Ukraine wurde z. B. zum 1.7.2026 eingestellt).
 - `stand` je Blatt und allgemein in `data/site.json` bei inhaltlichen Änderungen anpassen.
 - Adresse für „Fehler gefunden?“: `assets/app.js` (Klasse `.fehler`), dazu Impressum und Datenschutz.
+
+## Besucherzähler (noch aus)
+
+- Einschalten: in `data/site.json` bei `zaehler` den GoatCounter-Code eintragen (der Teil vor `.goatcounter.com`), dann `python3 tools/build.py`. Leer lassen = aus.
+- Gezählt wird nur `/besuch`, einmal je Besuch. Nie Blatt oder Sprache mitsenden: Das könnte etwas über die Gesundheit verraten.
+- Der Datenschutztext (`data/datenschutz_zaehler.html`) erscheint automatisch, sobald der Zähler an ist.
