@@ -271,6 +271,9 @@ def lesen_da(slug, lang):
     return (ROOT / "data/lesen" / slug / f"{lang}.html").exists() and has_pdf(slug, lang)
 
 
+QR_SPIEL = '<path d="M7 4.5l12 7.500-12 7.500z"/>'
+
+
 def build_lesen(s, lang):
     """Handy-Ansicht /<sprache>/<slug>/text/: ganzes Blatt als Text. Die Textstücke in data/lesen/ erzeugt quellen/tools/lesen/ aus den Blättern, nie von Hand ändern."""
     ui, slug, up = UI[lang], s["slug"], "../../../"; title = s["title"][lang]
@@ -288,6 +291,7 @@ def build_lesen(s, lang):
     t = re.sub(r"@@AUS\|(\d+)@@", lambda m: f'<div class="au"><p>{e(ui["txt_aus"])}</p><a class="pill" href="../#seite-{m[1]}">{svg(UI_ICONS["lupe"], 2)}{e(ui["txt_seite"])}</a><a class="pill" href="{pdf}" target="_blank" rel="noopener">{svg(UI_ICONS["view"], 2)}{e(ui["print"])}</a></div>', t)
     # Hilfenummern antippbar und nie umbrechen
     t = re.sub(r"<b>(112|110|116 ?\d{3}|0[\d ]{8,})</b>", lambda m: f'<a class="tel" dir="ltr" href="tel:{m[1].replace(" ", "")}">{m[1]}</a>', t)
+    t = re.sub(r"@@UEB\|(\w+)@@", lambda m: f'<p><a class="pill ub" href="../../ueben/#{UEBEN_QR[m[1]]}">{svg(QR_SPIEL, 2.2)}{e(UEBEN[lang]["link"])}</a></p>', t)
     t = t.replace("@@WICHTIG@@", e(ui["txt_wichtig"])).replace("@@BSP@@", e(ui["txt_bsp"]))
     assert "@@" not in t, (slug, lang)
     kap = re.findall(r'<section class="ls" id="s(\d+)">.*?<h2>(.*?)</h2>', t, re.S)
